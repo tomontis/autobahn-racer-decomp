@@ -1,0 +1,272 @@
+# A snapshot of 2026-11-03, before the first complete link: the globals that no matching source defined then, with the
+# names and object files of that day. Since then every one of them has a definition (matching/symbols.tsv and
+# symbols_vd.tsv have today's names). size = the gap to the next known symbol (an upper bound); zero = all bytes 0
+# in the original, else initialised data. Seven of the addresses have no row there: three are inside an array today
+# (ar.bin 47E744 and 5B409C, d3d.vd 1002BEF0), four are string literals (ar.bin 480038, 4800B0, 5B4C30 and 5B4C34).
+# module	address	size	zero	name	referenced by
+ar.bin	4753B8	240	data	?g_player_tex@@3PAY0DA@DA	gamemain.obj
+ar.bin	4754A8	240	data	?g_opponent_tex@@3PAY0DA@DA	gamemain.obj
+ar.bin	475598	96	data	?g_van2_tex@@3PAY0DA@DA	gamemain.obj
+ar.bin	4755F8	384	data	?g_bus_tex@@3PAY0DA@DA	gamemain.obj
+ar.bin	475778	144	data	?g_volvo_tex@@3PAY0DA@DA	gamemain.obj
+ar.bin	475808	144	data	?g_carmap_tex@@3PAY0DA@DA	gamemain.obj
+ar.bin	475898	144	data	?g_audi_tex@@3PAY0DA@DA	gamemain.obj
+ar.bin	475928	144	data	?g_golf_tex@@3PAY0DA@DA	gamemain.obj
+ar.bin	4759B8	80	data	?g_driver_names@@3PAY0BA@DA	gamemain.obj
+ar.bin	475C18	1292	data	?g_car_pics@@3QAY0EA@$$CBDA	mainmenu.obj
+ar.bin	4772C4	44	data	?g_mip_pixels@@3QBHB	textures3dge.obj
+ar.bin	47B0C0	4	data	?g_steer_flags@@3HA	carphys.obj
+ar.bin	47B0C4	32	data	?g_not_body@@3PAY0BA@DA	carobj.obj
+ar.bin	47B0E4	16	data	?g_dbg_anchor_x@@3QBHB	carmisc.obj
+ar.bin	47B0F4	20	data	?g_dbg_anchor_y@@3QBHB	carmisc.obj
+ar.bin	47B108	864	data	?g_car_light_pos@@3PAUVec3@@A	carmodel.obj
+ar.bin	47B4D4	4	data	?g_comet_vx@@3MA	intro.obj
+ar.bin	47B4D8	4	data	?g_comet_vy@@3MA	intro.obj
+ar.bin	47B4DC	4	data	?g_comet_speed@@3MA	intro.obj
+ar.bin	47B4E0	4	data	?g_comet_accel1@@3MA	intro.obj
+ar.bin	47B4E4	4	data	?g_comet_accel2@@3MA	intro.obj
+ar.bin	47B4EC	188	data	?g_intro_seed@@3MA	intro.obj
+ar.bin	47B5A8	4	data	?g_d3d_ok@@3HA	gamemain.obj
+ar.bin	47B5AC	4	data	?g_section_count@@3HA	gamemain.obj height.obj track.obj trackdist.obj traffic.obj
+ar.bin	47B5B0	4	data	?g_chaos_seed@@3MA	gamemain.obj rain.obj track.obj traffic.obj
+ar.bin	47B5B4	4	data	?g_rand_seed@@3HA	game.obj gamemain.obj
+ar.bin	47B5B8	8	data	?g_view@@3HA	gamemain.obj
+ar.bin	47B5C0	720	data	?g_sky_names@@3PAY0FA@DA	gamemain.obj
+ar.bin	47B890	40	data	?g_sky_colours@@3PAIA	gamemain.obj
+ar.bin	47B8B8	528	data	?g_scenery_kinds@@3PAUSceneryKind@@A	track.obj
+ar.bin	47BAC8	7032	data	?g_scenery_templates@@3PAUSceneryTemplate@@A	gamemain.obj
+ar.bin	47D640	4356	data	?g_section_desc@@3PAUSectionDesc@@A	gamemain.obj
+ar.bin	47E744	4056	data	?g_seq@@3PAUSeqRow@@A	gamemain.obj
+ar.bin	47F718	64	data	?g_limit_tables@@3PAULimitTable@@A	limiter.obj (defined: {id, points}[8], 2026-11-03)
+ar.bin	47F758	388	data	?g_sun_flares@@3PAUFlareRecord@@A	sky.obj
+ar.bin	47F8DC	4	data	?g_rank_tmp@@3PAPAURankRec@@A	traffic.obj
+ar.bin	480038	120	data	?g_font_chars_lo@@3PADA	gamemain.obj
+ar.bin	4800B0	1600	data	?g_font_chars@@3PADA	gamemain.obj
+ar.bin	4806F0	8	data	?g_driver_count@@3HA	mainmenu.obj
+ar.bin	4806F8	2016	data	?g_towns@@3PAY0BO@DA	mainmenu.obj
+ar.bin	480ED8	1024	data	?g_missions@@3PAUMission@@A	mainmenu.obj
+ar.bin	4812D8	900	data	?g_pointer_names@@3PAY0BO@DA	mainmenu.obj
+ar.bin	48165C	4	data	?g_fe_mission_len@@3HA	mainmenu.obj
+ar.bin	481660	4	data	?g_fe_section_count@@3HA	mainmenu.obj
+ar.bin	481664	4	data	?g_fe_from_name@@3PBDB	mainmenu.obj
+ar.bin	481668	4	data	?g_fe_to_name@@3PBDB	mainmenu.obj
+ar.bin	48166C	4	data	?g_fe_car@@3HA	mainmenu.obj
+ar.bin	481670	4	data	?g_fe_car_variant@@3HA	mainmenu.obj
+ar.bin	481674	844	data	?g_fe_music@@3HA	mainmenu.obj
+ar.bin	4819C0	8	data	_g_blend_k	feblend.obj
+ar.bin	4819C8	8	data	_g_blend_mask	feblend.obj
+ar.bin	4819D0	4	data	_g_blend_opacity	feblend.obj
+ar.bin	4819D4	96	data	_g_blend_row	feblend.obj
+ar.bin	481A98	92	data	?g_alibi_copyright@@3PADA	alibiapp.obj alibiobject.obj
+ar.bin	481AF4	172	data	?g_alibi_seed@@3HA	alibiobject.obj
+ar.bin	481BA0	1428	data	?g_sys_palette@@3PAEA	alibiwin.obj
+ar.bin	4846E0	472	data	?g_nq_seed@@3HA	neuquant.obj
+ar.bin	48996C	4	zero	?g_dbg_device@@3PAUDevice@@A	carmisc.obj
+ar.bin	489A68	12	zero	?g_car_489a68@@3HA	carmodel.obj
+ar.bin	489A74	4	zero	?g_dbg_state_device@@3PAUDevice@@A	carmisc.obj
+ar.bin	489A78	4	zero	?g_dbg_draw@@3HA	carphys.obj
+ar.bin	489A7C	4	zero	?g_ground_probe@@3HA	carphys.obj vec3.obj
+ar.bin	489A80	4	zero	?g_phys_wheel@@3HA	carphys.obj
+ar.bin	489A84	4	zero	?g_wheel_dir_flip@@3HA	carmisc.obj carphys.obj
+ar.bin	489A88	76800	zero	?g_intro_mask@@3PAEA	intro.obj
+ar.bin	49C688	4	zero	?g_intro_refl@@3PAUImage@@A	intro.obj
+ar.bin	49C68C	4	zero	?g_intro_glow@@3PAUImage@@A	intro.obj
+ar.bin	49C690	4	zero	?g_intro_cy@@3HA	intro.obj
+ar.bin	49C694	4	zero	?g_intro_cx@@3HA	intro.obj
+ar.bin	49C698	4	zero	?g_intro_flare@@3PAUImage@@A	intro.obj
+ar.bin	49C69C	256	zero	?g_spark_y@@3PAHA	intro.obj
+ar.bin	49C79C	256	zero	?g_spark_x@@3PAHA	intro.obj
+ar.bin	49C89C	4	zero	?g_intro_logo@@3PAUImage@@A	intro.obj
+ar.bin	49C8A0	1024	zero	?g_flash_angles@@3PAMA	intro.obj
+ar.bin	49CCA0	4	zero	?g_intro_clock@@3MA	intro.obj
+ar.bin	49CCA4	260	zero	?g_burst_angles@@3PAMA	intro.obj
+ar.bin	49CDA8	8	zero	?g_fx_frame@@3HA	intro.obj
+ar.bin	49CDF0	128	zero	?g_car_specs@@3PAPAUCarSpec@@A	gamemain.obj
+ar.bin	49CE70	4736	zero	?g_scenery@@3PAPAUScenery@@A	gamemain.obj
+ar.bin	49E208	64	zero	?g_time_text@@3PADA	game.obj
+ar.bin	5B3A98	256	zero	?g_rank_ptrs@@3PAPAURankRec@@A	traffic.obj
+ar.bin	5B3CC8	604	zero	?g_sections@@3PAPAUTrackSection@@A	collide.obj gamemain.obj height.obj track.obj
+ar.bin	5B3F2C	132	zero	?g_cars@@3PAPAUCarState@@A	limitpush.obj
+ar.bin	5B3F2C	132	zero	?g_cars@@3PAPAUTrafficCar@@A	gamemain.obj height.obj traffic.obj
+ar.bin	5B4098	4	zero	?g_brake_sound@@3PAUSound@@A	gamemain.obj
+ar.bin	5B4098	4	zero	?g_sfx_slots@@3PAPAUSound@@A	game.obj
+ar.bin	5B409C	76	zero	?g_engine_sound@@3PAUSound@@A	gamemain.obj traffic.obj
+ar.bin	5B4158	128	zero	?g_rank_order@@3PAHA	gamemain.obj traffic.obj
+ar.bin	5B41D8	256	zero	?g_rank_recs@@3PAURankRec@@A	traffic.obj
+ar.bin	5B4B6C	4	zero	?g_duel@@3HA	gamemain.obj traffic.obj
+ar.bin	5B4B70	4	zero	?g_player_car@@3HA	gamemain.obj traffic.obj
+ar.bin	5B4B74	4	zero	?g_duel_player_car@@3HA	gamemain.obj traffic.obj
+ar.bin	5B4B78	4	zero	?g_offroad@@3HA	height.obj traffic.obj
+ar.bin	5B4B7C	4	zero	?g_attach_lo@@3HA	gamemain.obj
+ar.bin	5B4B80	4	zero	?g_attach_hi@@3HA	gamemain.obj
+ar.bin	5B4B84	4	zero	?g_player_wrecked@@3HA	gamemain.obj traffic.obj
+ar.bin	5B4B88	4	zero	?g_voodoo_ok@@3HA	gamemain.obj
+ar.bin	5B4B8C	4	zero	?g_frame_no@@3HA	gamemain.obj rain.obj traffic.obj trafficupdate.obj
+ar.bin	5B4B90	4	zero	?g_scenery_count@@3HA	gamemain.obj
+ar.bin	5B4B94	8	zero	?g_track_count@@3HA	gamemain.obj track.obj traffic.obj trafficupdate.obj
+ar.bin	5B4B9C	4	zero	?g_traffic_level@@3HA	gamemain.obj traffic.obj
+ar.bin	5B4BA0	4	zero	?g_software@@3HA	gamemain.obj traffic.obj
+ar.bin	5B4BA4	4	zero	?g_chrome_tex@@3PAUTexture@@A	gamemain.obj
+ar.bin	5B4BA4	4	zero	?g_chrome_tex@@3PAXA	traffic.obj trafficupdate.obj
+ar.bin	5B4BA8	4	zero	?g_smoke@@3PAUDamageSmoke@@A	gamemain.obj
+ar.bin	5B4BAC	4	zero	?g_music_menu@@3PAUSound@@A	game.obj
+ar.bin	5B4BB0	4	zero	?g_music_ingame@@3PAUSound@@A	game.obj
+ar.bin	5B4BB4	4	zero	?g_horn_sound@@3PAUSound@@A	game.obj gamemain.obj
+ar.bin	5B4BB8	4	zero	?g_select_sound@@3PAUSound@@A	game.obj
+ar.bin	5B4BBC	16	zero	?g_crash_sounds@@3PAPAUSound@@A	game.obj gamemain.obj
+ar.bin	5B4BCC	4	zero	?g_option_sound@@3PAUSound@@A	game.obj
+ar.bin	5B4BD0	4	zero	?g_race_state@@3HA	gamemain.obj
+ar.bin	5B4BD4	8	zero	?g_anims@@3PAPAULoader3DS@@A	gamemain.obj
+ar.bin	5B4BDC	4	zero	?g_cur_car@@3HA	gamemain.obj
+ar.bin	5B4BE0	4	zero	?g_race_scene@@3PAUNode@@A	gamemain.obj trafficupdate.obj
+ar.bin	5B4BE4	4	zero	?g_car_current@@3HA	gamemain.obj height.obj limitpush.obj
+ar.bin	5B4BE8	4	zero	?g_cur_computer@@3HA	gamemain.obj trafficupdate.obj
+ar.bin	5B4BEC	4	zero	?g_speedo@@3PAUSpriteElem@@A	gamemain.obj
+ar.bin	5B4BF0	4	zero	?g_hand@@3PAUSpriteElem@@A	gamemain.obj
+ar.bin	5B4BF4	8	zero	?g_push_margin@@3MA	gamemain.obj limiter.obj limitpush.obj
+ar.bin	5B4BFC	4	zero	?g_cur_section@@3HA	collide.obj gamemain.obj track.obj
+ar.bin	5B4C00	4	zero	?g_cur_point@@3HA	gamemain.obj
+ar.bin	5B4C04	4	zero	?g_scene_5B4C04@@3PAUScene@@A	gamemain.obj
+ar.bin	5B4C08	4	zero	?g_track_length@@3MA	gamemain.obj traffic.obj
+ar.bin	5B4C0C	4	zero	?g_intro_done@@3HA	gamemain.obj
+ar.bin	5B4C10	4	zero	?g_save_data@@3PAUSaveData@@A	gamemain.obj
+ar.bin	5B4C14	4	zero	?g_5B4C14@@3HA	gamemain.obj
+ar.bin	5B4C18	4	zero	?g_restart@@3HA	gamemain.obj
+ar.bin	5B4C1C	4	zero	?g_debug_hud@@3HA	gamemain.obj
+ar.bin	5B4C20	4	zero	?g_debug_car@@3HA	gamemain.obj
+ar.bin	5B4C24	4	zero	?g_debug_key_prev@@3HA	gamemain.obj
+ar.bin	5B4C28	8	zero	?g_cheat@@3HA	gamemain.obj
+ar.bin	5B4C30	4	zero	?g_cond_open@@3PADA	gamemain.obj
+ar.bin	5B4C34	4	zero	?g_cond_close@@3DA	gamemain.obj
+ar.bin	5B4C38	120	zero	?g_fe_pointer@@3PAPAUImage@@A	mainmenu.obj
+ar.bin	5B4CC0	4	zero	?g_fe_5B4CC0@@3HA	mainmenu.obj
+ar.bin	5B4CC4	4	zero	?g_fe_prev_lmb@@3HA	mainmenu.obj
+ar.bin	5B4CC8	4	zero	?g_fe_glide_ok@@3HA	mainmenu.obj
+ar.bin	5B4CCC	4	zero	?g_fe_d3d_ok@@3HA	mainmenu.obj
+ar.bin	5B4CD0	4	zero	?g_fe_5B4CD0@@3HA	mainmenu.obj
+ar.bin	5B4CD4	4	zero	?g_fe_track_sel@@3HA	mainmenu.obj
+ar.bin	5B4CD8	4	zero	?g_fe_ptr_frame@@3HA	mainmenu.obj
+ar.bin	5B4CDC	4	zero	?g_fe_background@@3PAUImage@@A	mainmenu.obj screen.obj
+ar.bin	5B4CE0	4	zero	?g_fe_weather@@3HA	mainmenu.obj
+ar.bin	5B4CE4	4	zero	?g_fe_time_of_day@@3HA	mainmenu.obj
+ar.bin	5B4CE8	4	zero	?g_fe_level@@3HA	mainmenu.obj
+ar.bin	5B4CEC	4	zero	?g_fe_traffic@@3HA	mainmenu.obj
+ar.bin	5B4CF0	4	zero	?g_fe_driver@@3HA	mainmenu.obj
+ar.bin	5B4CF4	4	zero	?g_fe_input@@3HA	mainmenu.obj
+ar.bin	5B4CF8	4	zero	?g_fe_detail@@3HA	mainmenu.obj
+ar.bin	5B4CFC	8	zero	?g_fe_track_seed@@3MA	mainmenu.obj
+ar.bin	5B4D04	4	zero	?g_fe_track@@3HA	mainmenu.obj
+ar.bin	5B4D08	4	zero	?g_fe_option3@@3HA	mainmenu.obj
+ar.bin	5B4D0C	4	zero	?g_fe_from_prefix@@3PADA	mainmenu.obj
+ar.bin	5B4D10	4	zero	?g_fe_to_prefix@@3PADA	mainmenu.obj
+ar.bin	5BC030	4	zero	_g_png_height	pngglue.obj
+ar.bin	5BC034	4	zero	_g_png_width	pngglue.obj
+ar.bin	5BC038	4	zero	_g_png_bits	pngglue.obj
+ar.bin	5BC03C	4	zero	_g_png_warnings	pngglue.obj
+ar.bin	5BC040	4	zero	_g_png_bpp	pngglue.obj
+ar.bin	5BC044	4	zero	_g_png_pixels	pngglue.obj
+ar.bin	5BC048	4	zero	_g_png_readptr	pngglue.obj
+ar.bin	5BC04C	4	zero	_g_jpeg_height	jpegglue.obj
+ar.bin	5BC050	4	zero	_g_jpeg_width	jpegglue.obj
+ar.bin	5BC054	4	zero	_g_jpeg_warnings	jpegglue.obj
+ar.bin	5BC058	4	zero	_g_jpeg_scale	jpegglue.obj
+ar.bin	5BC05C	4	zero	_g_jpeg_bits	jpegglue.obj
+ar.bin	5BC060	4	zero	_g_jpeg_bpp	jpegglue.obj
+ar.bin	5BC064	4	zero	_g_jpeg_pixels	jpegglue.obj
+ar.bin	47B4CC	4	data	?g_glow_a@@3HA	intro.obj
+ar.bin	47B4D0	4	data	?g_glow_b@@3HA	intro.obj
+ar.bin	5B4BF8	4	zero	?g_height_cache_i@@3HA	height.obj
+ar.bin	49E288	12	zero	?g_height_t@@3PAMA	height.obj
+d3d.vd	100190A0	4	data	?g_logo_width@@3HA	vdexports.obj
+d3d.vd	100190A4	12	data	?g_logo_height@@3HA	vdexports.obj
+d3d.vd	100190B0	4	data	?g_logo_format@@3HA	vdexports.obj
+d3d.vd	100190B4	36884	data	?g_logo_pixels@@3PAEA	vdexports.obj
+d3d.vd	100220C8	256	data	?g_errtext@@3PADA	vddevice.obj
+d3d.vd	100221C8	4	data	?g_src_blend@@3HA	vddraw.obj
+d3d.vd	100221CC	4	data	?g_dst_blend@@3HA	vddraw.obj
+d3d.vd	100221D0	20	data	?g_shademode@@3HA	vdrstate.obj
+d3d.vd	100221E4	4	data	?g_zwrite@@3HA	vdframe.obj vdrstate.obj
+d3d.vd	100221E8	12	data	?g_clear_color@@3PAMA	vdframe.obj vdstate.obj
+d3d.vd	100221F4	4	data	?g_fog_mode@@3HA	vdstate.obj
+d3d.vd	100221F8	12	data	?g_fog_seen@@3PAMA	vdstate.obj
+d3d.vd	10022204	4	data	?g_fog_end@@3MA	vddraw.obj vdimmed.obj vdstate.obj
+d3d.vd	10022208	4	data	?g_fog_density@@3MA	vdstate.obj
+d3d.vd	1002220C	4	data	?g_fog_scale@@3MA	vddraw.obj vdimmed.obj vdstate.obj
+d3d.vd	10022210	4	data	?g_alpha_ref@@3MA	vdrstate.obj
+d3d.vd	10022214	4	data	?g_alpha_func@@3HA	vdrstate.obj
+d3d.vd	10022218	8248	data	?g_depth_func@@3HA	vdrstate.obj
+d3d.vd	10024250	12936	data	?g_image_errors@@3PAPBDA	vdimage.obj
+d3d.vd	100274D8	4	zero	?g_logo_palette@@3PAEA	vdexports.obj
+d3d.vd	100274DC	4	zero	?g_logo@@3PAUImage@@A	vdexports.obj
+d3d.vd	100274E0	8	zero	?g_attached@@3HA	vdexports.obj
+d3d.vd	100274FC	4	zero	?g_project@@3HA	vdclip.obj vddraw.obj vdfrustum.obj vdimmed.obj
+d3d.vd	10027570	64	zero	?g_camera_in_object@@3UMatrix@@A	vddraw.obj vdframe.obj vdimmed.obj
+d3d.vd	10027620	8	zero	?g_tex_mode@@3HA	vddraw.obj vdimmed.obj vdrstate.obj
+d3d.vd	10027798	8	zero	?g_vp_centre@@3PAMA	vddraw.obj vdframe.obj vdimmed.obj
+d3d.vd	100277B8	8	zero	?g_clip_or@@3IA	vddraw.obj vdimmed.obj
+d3d.vd	100277C0	64	zero	?g_projection@@3UMatrix@@A	vdframe.obj
+d3d.vd	10027800	16	zero	?g_unused_27800@@3PAMA	vdframe.obj
+d3d.vd	10027810	64	zero	?g_object_matrix@@3UMatrix@@A	vddraw.obj vdframe.obj
+d3d.vd	10027850	8	zero	?g_shade@@3HA	vddraw.obj vdimmed.obj vdrstate.obj
+d3d.vd	10027858	64	zero	?g_transform@@3UMatrix@@A	vddraw.obj vdframe.obj vdimmed.obj
+d3d.vd	10027898	4	zero	?g_bg_material@@3PAUIDirect3DMaterial@@A	vddevice.obj vdstate.obj
+d3d.vd	1002789C	4	zero	?g_zoom@@3MA	vdframe.obj
+d3d.vd	100278C0	8	zero	?g_vp_max@@3UVec2@@A	vddraw.obj vdframe.obj vdimmed.obj
+d3d.vd	100278C0	8	zero	?g_vp_max_xy@@3PAMA	vdsprite.obj
+d3d.vd	100278C8	12288	zero	?g_batch@@3PAU_D3DTLVERTEX@@A	vddraw.obj vdframe.obj vdimmed.obj vdrstate.obj vdstate.obj
+d3d.vd	1002A8C8	8	zero	?g_tex2_mode@@3HA	vddraw.obj vdrstate.obj
+d3d.vd	1002A8D0	8	zero	?g_vp_min@@3UVec2@@A	vddraw.obj vdframe.obj vdimmed.obj
+d3d.vd	1002A8D0	8	zero	?g_vp_min_xy@@3PAMA	vdsprite.obj
+d3d.vd	1002A910	4	zero	?g_clip_and@@3IA	vddraw.obj vdimmed.obj
+d3d.vd	1002A914	4	zero	?g_clip_far@@3MA	vddraw.obj vdframe.obj vdimmed.obj
+d3d.vd	1002B958	4	zero	?g_poly@@3PAUVertex@@A	vddraw.obj vdimmed.obj
+d3d.vd	1002B95C	4	zero	?g_alpha_mode@@3HA	vddraw.obj vdimmed.obj vdrstate.obj vdsprite.obj
+d3d.vd	1002B960	4	zero	?g_cur_vertex@@3PAUVertex@@A	vddraw.obj vdimmed.obj
+d3d.vd	1002B964	4	zero	?g_tex@@3PAUTexture@@A	vdclip.obj vddraw.obj vdrstate.obj
+d3d.vd	1002B968	8	zero	?g_tex2@@3PAUTexture@@A	vdclip.obj vddraw.obj vdrstate.obj
+d3d.vd	1002B980	4	zero	?g_zscale@@3MA	vddraw.obj vdframe.obj vdimmed.obj
+d3d.vd	1002B984	4	zero	?g_hold_back@@3HA	vddraw.obj vdimmed.obj vdrstate.obj vdsprite.obj
+d3d.vd	1002B990	12	zero	?g_face_color@@3UVec3@@A	vddraw.obj vdimmed.obj
+d3d.vd	1002B99C	4	zero	?g_lit@@3HA	vddraw.obj vdimmed.obj vdrstate.obj
+d3d.vd	1002BA90	64	zero	?g_object_view@@3UMatrix@@A	vdframe.obj
+d3d.vd	1002BB40	8	zero	?g_clip_near@@3MA	vddraw.obj vdframe.obj vdimmed.obj
+d3d.vd	1002BB68	380	zero	?g_caps_hal@@3UDDCAPS6@@A	vddevice.obj vdenum.obj
+d3d.vd	1002BCE8	16	zero	?g_face_normal@@3UVec3@@A	vdimmed.obj
+d3d.vd	1002BCF8	380	zero	?g_caps_hel@@3UDDCAPS6@@A	vddevice.obj vdenum.obj
+d3d.vd	1002BE74	4	zero	?g_perspective@@3HA	vddraw.obj vdframe.obj vdimmed.obj
+d3d.vd	1002BE90	64	zero	?g_camera_matrix@@3UMatrix@@A	vdframe.obj
+d3d.vd	1002BED0	8	zero	?g_vp_scale@@3PAMA	vddraw.obj vdframe.obj vdimmed.obj
+d3d.vd	1002BEDC	4	zero	?g_ddraw_dll@@3PAUHINSTANCE__@@A	vddevice.obj vdenum.obj
+d3d.vd	1002BEE0	8	zero	?g_coop_hwnd@@3PAUHWND__@@A	vddevice.obj vdframe.obj
+d3d.vd	1002BEE8	4	zero	?g_dd@@3PAUIDirectDraw@@A	vddevice.obj vdenum.obj vdstate.obj
+d3d.vd	1002BEEC	4	zero	?g_primary@@3PAUIDirectDrawSurface@@A	vddevice.obj
+d3d.vd	1002BEEC	4	zero	?g_surface@@3PAPAUIDirectDrawSurface@@A	vdframe.obj vdstate.obj
+d3d.vd	1002BEF0	4	zero	?g_back@@3PAUIDirectDrawSurface@@A	vddevice.obj
+d3d.vd	1002BEF4	4	zero	?g_zbuf@@3PAUIDirectDrawSurface@@A	vddevice.obj vdframe.obj
+d3d.vd	1002BEF8	4	zero	?g_clipper@@3PAUIDirectDrawClipper@@A	vddevice.obj
+d3d.vd	1002BEFC	4	zero	?g_d3d@@3PAUIDirect3D@@A	vddevice.obj vdenum.obj
+d3d.vd	1002BF00	4	zero	?g_d3d2@@3PAUIDirect3D2@@A	vddevice.obj vdenum.obj
+d3d.vd	1002BF04	4	zero	?g_dev1@@3PAUIDirect3DDevice@@A	vddevice.obj vdstate.obj
+d3d.vd	1002BF08	4	zero	?g_dev2@@3PAUIDirect3DDevice2@@A	vddevice.obj vddraw.obj vdframe.obj vdimmed.obj vdrstate.obj vdstate.obj
+d3d.vd	1002BF0C	4	zero	?g_viewport@@3PAUIDirect3DViewport2@@A	vddevice.obj vdstate.obj
+d3d.vd	1002BF10	4	zero	?g_pitch@@3JA	vddevice.obj vdstate.obj
+d3d.vd	1002BF14	4	zero	?g_writeonly@@3HA	vddevice.obj vdstate.obj
+d3d.vd	1002BF18	4	zero	?g_wireframe@@3HA	vddraw.obj vdimmed.obj vdrstate.obj vdstate.obj
+d3d.vd	1002BF1C	4	zero	?g_draw_off@@3HA	vddraw.obj vdimmed.obj vdstate.obj
+d3d.vd	1002BF20	4	zero	?g_open_count@@3HA	vddevice.obj
+d3d.vd	1002BF24	4	zero	?g_blending@@3HA	vddraw.obj
+d3d.vd	1002BF28	4	zero	?g_cur_filter@@3HA	vdrstate.obj
+d3d.vd	1002BF2C	4	zero	?g_shade_none@@3HA	vdrstate.obj
+d3d.vd	1002BF30	8	zero	?g_cur_tex@@3PAUTexture@@A	vddraw.obj vdimmed.obj vdrstate.obj
+d3d.vd	1002BF38	4	zero	?g_batch_count@@3HA	vddraw.obj vdframe.obj vdimmed.obj vdrstate.obj vdstate.obj
+d3d.vd	1002BF3C	4	zero	?g_cur_mode@@3PAUMode@@A	vddevice.obj vdstate.obj
+d3d.vd	1002BF40	4	zero	?g_cur_rec@@3PAUDevRec@@A	vddevice.obj vddraw.obj vdframe.obj vdimmed.obj vdrstate.obj vdstate.obj vdutil.obj
+d3d.vd	1002BF44	4	zero	?g_cur_drv@@3PAUDrvRec@@A	vddevice.obj vdstate.obj
+d3d.vd	1002BF48	4	zero	?g_texmgr@@3PAUTexMgr@@A	vddevice.obj
+d3d.vd	1002BF4C	4	zero	?g_window_shown@@3HA	vdstate.obj
+d3d.vd	1002BF50	4	zero	?g_fog_on@@3HA	vddraw.obj vdimmed.obj vdstate.obj
+d3d.vd	1002BF54	8	zero	?g_fog_start@@3MA	vddraw.obj vdimmed.obj vdstate.obj
+d3d.vd	1002BF5C	4	zero	?g_clamp_u@@3HA	vdrstate.obj
+d3d.vd	1002BF60	8	zero	?g_clamp_v@@3HA	vdrstate.obj
+d3d.vd	1002BF68	4	zero	?g_empty@@3PADA	vdenum.obj vdwindow.obj
+d3d.vd	1002BF6C	804	zero	?g_fan@@3PAPAUVertex@@A	vdsprite.obj

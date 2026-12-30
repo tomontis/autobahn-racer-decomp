@@ -1,0 +1,73 @@
+# address	kind	old symbol	new name (bssscopes.py: GrowS step 0, scope deltas DrawLineStrip+1 DrawLines+0 DrawPoints+1 DrawTriFan+7 DrawTriStrip+3 FillRect+1)
+100274E8	guard	_?$S82@?3??DrawLines@Device@@UAEXPBUGVertex@@H@Z@4EA	_?$S83@?3??DrawLines@Device@@UAEXPBUGVertex@@H@Z@4EA	39
+100274F0	global	?g_all_devices@@3U?$List@UDevice@@@@A	g_enum_device_list	69
+100274FC	global	?g_project@@3HA	g_homogeneous_on	72
+10027500	global	?g_default_material@@3UMaterial@@A	g_zero_mat	79
+10027540	local	_?uv@?1??DrawSprite@Device@@UAEXPBX@Z@4PAY01MA	tex_uv	83
+10027550	local	_?p@?1??DrawSprite@Device@@UAEXPBX@Z@4PAY02MA	sp	135
+10027568	slot		g_unreferenced_10027568	148
+10027570	global	?g_camera_in_object@@3UMatrix@@A	g_viewer_to_object	150
+100275B0	local	_?last_@?O@??DrawTriFan@Device@@UAEXPBUGVertex@@H@Z@4UFanVertex@@A	prev_vert	155
+100275E8	local	_?prev@?4??DrawLineStrip@Device@@UAEXPBUGVertex@@H@Z@4UVertex@@A	first	176
+10027620	global	?g_tex_mode@@3HA	g_tex_mode	178
+10027624	spot		g_dummy_27624	183
+10027628	local	_?lines@?3??DrawLines@Device@@UAEXPBUGVertex@@H@Z@4PAUVertex@@A	line_pair	200
+10027698	local	_?v@?4??FillRect@Device@@UAEXHHHH@Z@4PAUVertex@@A	pts	227
+10027778	global	?g_fog@@3UFog@@A	g_haze_params	231
+10027794	slot		g_unknown_10027794	266
+10027798	global	?g_vp_centre@@3PAMA	g_view_centre_xy	267
+100277A0	global	?g_alpha_list@@3UAlphaList@@A	g_trans_store	272
+100277B8	global	?g_clip_or@@3IA	g_cull_either_mask	276
+100277BC	spot		g_dummy_277BC	279
+100277C0	global	?g_projection@@3UMatrix@@A	g_projection_xform	283
+10027800	global	?g_unused_27800@@3PAMA	g_unused_floats	286
+1002780C	spot		g_unref_2780C	287
+10027810	global	?g_object_matrix@@3UMatrix@@A	g_world_mat	294
+10027850	global	?g_shade@@3HA	g_effective_shading	307
+10027858	global	?g_transform@@3UMatrix@@A	g_object_to_screen	322
+10027898	global	?g_bg_material@@3PAUIDirect3DMaterial@@A	g_backdrop_material	335
+1002789C	global	?g_zoom@@3MA	g_magnify	354
+100278A0	global	?g_frustum_planes@@3UPlaneSet@@A	g_frustum_plane_set	358
+100278B0	global	?g_screen_planes@@3UPlaneSet@@A	g_edge_planes	381
+100278C0	global	?g_vp_max@@3UPoint2@@A	g_window_upper	389
+100278C8	global	?g_batch@@3PAU_D3DTLVERTEX@@A	g_tris	409
+1002A8C8	global	?g_tex2_mode@@3HA	g_texture2_mode	448
+1002A8CC	spot		g_unreferenced_2A8CC	462
+1002A8D0	global	?g_vp_min@@3UPoint2@@A	g_window_min	466
+1002A8D8	local	_?center@?O@??DrawTriFan@Device@@UAEXPBUGVertex@@H@Z@4UVertex@@A	pivot	525
+1002A910	global	?g_clip_and@@3IA	g_clip_both	556
+1002A914	global	?g_clip_far@@3MA	g_clip_max_z	564
+1002A918	local	_?line@?1??DrawLine@@YAXPBUVertex@@0@Z@4PAU_D3DTLVERTEX@@A	line	569
+1002A958	block		g_reserved2A958	571
+1002B958	global	?g_poly@@3PAUVertex@@A	g_current_chain	591
+1002B95C	global	?g_alpha_mode@@3HA	g_alpha_type	596
+1002B960	global	?g_cur_vertex@@3PAUVertex@@A	g_work_v	608
+1002B964	global	?g_tex@@3PAUTexture@@A	g_material_tex	611
+1002B968	global	?g_tex2@@3PAUTexture@@A	g_material_second_tex	614
+1002B970	global	?g_drivers@@3U?$List@UDrvRec@@@@A	g_listed_drvs	628
+1002B97C	guard	_?$S89@?6??DrawTriFan@Device@@UAEXPBUGVertex@@H@Z@4EA	_?$S90@?O@??DrawTriFan@Device@@UAEXPBUGVertex@@H@Z@4EA	654
+1002B980	global	?g_zscale@@3MA	g_depth_coef_f	662
+1002B984	global	?g_hold_back@@3HA	g_defer_alpha	682
+1002B988	guard	_?$S84@?3??DrawLineStrip@Device@@UAEXPBUGVertex@@H@Z@4EA	_?$S85@?4??DrawLineStrip@Device@@UAEXPBUGVertex@@H@Z@4EA	688
+1002B990	global	?g_face_color@@3UVec3@@A	g_this_face_colour	698
+1002B99C	global	?g_lit@@3HA	g_drop_back_faces_on	700
+1002B9A0	local	_?in@?1??AddTriangle@@YAHPBUVertex@@00@Z@4PAPBU2@A	tri_in	708
+1002B9B0	local	_?seg@?4??DrawLineStrip@Device@@UAEXPBUGVertex@@H@Z@4PAUSegVertex@@A	segment	724
+1002BA20	local	_?point@?4??DrawPoints@Device@@UAEXPBUGVertex@@H@Z@4UVertex@@A	pt_out	736
+1002BA58	global	?g_vertex_pool@@3UVertexPool@@A	g_vtx_pool_obj	737
+1002BA80	global	?g_dev_list@@3U?$List@UDevice@@@@A	g_idev_matches	738
+1002BA90	global	?g_object_view@@3UMatrix@@A	g_object_view_tm	739
+1002BAD0	local	_?cache@?9??DrawTriStrip@Device@@UAEXPBUGVertex@@H@Z@4PAUSegVertex@@A	cache	745
+1002BB40	global	?g_clip_near@@3MA	g_clip_near_z_plane	748
+1002BB48	global	?g_window_mode@@3UMode@@A	g_wnd_mode_info	758
+1002BB68	global	?g_caps_hal@@3UDDCAPS6@@A	g_caps_device_info	765
+1002BCE4	guard	_?$S80@?3??DrawPoints@Device@@UAEXPBUGVertex@@H@Z@4EA	_?$S81@?4??DrawPoints@Device@@UAEXPBUGVertex@@H@Z@4EA	780
+1002BCE8	global	?g_face_normal@@3UVec3@@A	g_face_normal_vec	783
+1002BCF8	global	?g_caps_hel@@3UDDCAPS6@@A	g_draw_caps_software_info	792
+1002BE74	global	?g_perspective@@3HA	g_perspective_proj	793
+1002BE78	guard	_?$S87@?6??DrawTriStrip@Device@@UAEXPBUGVertex@@H@Z@4EA	_?$S88@?9??DrawTriStrip@Device@@UAEXPBUGVertex@@H@Z@4EA	836
+1002BE7C	slot		g_unused2BE7C	846
+1002BE80	local	_?out@?1??AddTriangle@@YAHPBUVertex@@00@Z@4PAPAU_D3DTLVERTEX@@A	to	853
+1002BE90	global	?g_camera_matrix@@3UMatrix@@A	g_camera_world_frame	862
+1002BED0	global	?g_vp_scale@@3PAMA	g_viewport_half	867
+1002BED8	guard	_?$S73@?3??FillRect@Device@@UAEXHHHH@Z@4EA	_?$S74@?4??FillRect@Device@@UAEXHHHH@Z@4EA	873

@@ -1,0 +1,650 @@
+module	addr	name	size	state	result	library member	library symbol
+ar.bin	004652a0	crt_ostream_put_char	124	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostrchar.obj	??6ostream@@QAEAAV0@E@Z
+ar.bin	0046531c	crt_streambuf_sputc	34	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?sputc@streambuf@@QAEHH@Z
+ar.bin	0046533e	crt_ostream_opfx	41	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream.obj	?opfx@ostream@@QAEHXZ
+ar.bin	00465367	crt_ostream_osfx	128	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream.obj	?osfx@ostream@@QAEXXZ
+ar.bin	004653e7	crt_ostream_put_str	41	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream.obj	??6ostream@@QAEAAV0@PBD@Z
+ar.bin	00465410	crt_ostream_flush	40	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream.obj	?flush@ostream@@QAEAAV1@XZ
+ar.bin	00465438	crt_ostream_vdtor	43	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream.obj	??_Gostream@@UAEPAXI@Z
+ar.bin	00465463	crt_ostream_ctor	101	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream.obj	??0ostream@@QAE@PAVstreambuf@@@Z
+ar.bin	004654c8	crt_ostream_dtor	15	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream.obj	??1ostream@@UAE@XZ
+ar.bin	004654d7	crt_ostream_wa_vdtor	43	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ofstream.obj	??_Gofstream@@UAEPAXI@Z
+ar.bin	00465502	crt_ostream_wa_ctor	94	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream.obj	??0ostream_withassign@@QAE@PAVstreambuf@@@Z
+ar.bin	00465560	crt_ostream_wa_dtor	19	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream.obj	??1ostream_withassign@@UAE@XZ
+ar.bin	00465573	crt_ostream_writepad	364	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream.obj	?writepad@ostream@@AAEAAV1@PBD0@Z
+ar.bin	004656df	crt_cout_xc	10	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E18
+ar.bin	004656e9	crt_cout_init	69	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E15
+ar.bin	0046572e	crt_cout_atexit	12	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E17
+ar.bin	0046573a	crt_cout_fini	22	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E16
+ar.bin	00465750	crt_iostream_init_xc	10	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E23
+ar.bin	0046575a	crt_iostream_init_cout	35	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E20
+ar.bin	0046577d	crt_iostream_init_atexit	12	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E22
+ar.bin	00465789	crt_iostream_init_fini	10	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E21
+ar.bin	00465793	crt_iostream_init_ctor	36	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	??0Iostream_init@@QAE@AAVios@@H@Z
+ar.bin	004657b7	FUN_004657b7	1	kept original	identical	LIBC.LIB:..\build\intel\st_obj\fpinit.obj	__fpclear
+ar.bin	004657b8	crt_ostream_put_long	177	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostrint.obj	??6ostream@@QAEAAV0@H@Z
+ar.bin	00465869	crt_ios_ctor	50	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\_ios.obj	??0ios@@IAE@XZ
+ar.bin	0046589b	crt_ios_sdtor	28	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\_ios.obj	??_Gios@@UAEPAXI@Z
+ar.bin	004658b7	crt_ios_dtor	41	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\_ios.obj	??1ios@@UAE@XZ
+ar.bin	004658e0	crt_ios_init	47	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\_ios.obj	?init@ios@@IAEXPAVstreambuf@@@Z
+ar.bin	0046590f	crt_fstream_ctor	150	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\fstream.obj	??0fstream@@QAE@XZ
+ar.bin	004659a5	crt_fstream_vdtor	43	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\fstream.obj	??_Gfstream@@UAEPAXI@Z
+ar.bin	004659d0	crt_fstream_ctor_open	201	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\fstream.obj	??0fstream@@QAE@PBDHH@Z
+ar.bin	00465a99	crt_fstream_dtor	19	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\fstream.obj	??1fstream@@UAE@XZ
+ar.bin	00465aac	crt_fstream_close	68	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\fstream.obj	?close@fstream@@QAEXXZ
+ar.bin	00465af0	crt_istream_read	65	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\istrget.obj	?read@istream@@QAEAAV1@PADH@Z
+ar.bin	00465b31	crt_istream_seekg	52	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream1.obj	?seekp@ostream@@QAEAAV1@JW4seek_dir@ios@@@Z
+ar.bin	00465b65	crt_istream_tellg	44	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream1.obj	?tellp@ostream@@QAEJXZ
+ar.bin	00465b91	crt_filebuf_ctor	26	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	??0filebuf@@QAE@XZ
+ar.bin	00465bab	crt_filebuf_sdtor	28	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	??_Gfilebuf@@UAEPAXI@Z
+ar.bin	00465bc7	crt_filebuf_ctor_fd	31	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	??0filebuf@@QAE@H@Z
+ar.bin	00465be6	crt_filebuf_dtor	69	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	??1filebuf@@UAE@XZ
+ar.bin	00465c2b	crt_filebuf_close	49	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?close@filebuf@@QAEPAV1@XZ
+ar.bin	00465c5c	crt_filebuf_overflow	113	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?overflow@filebuf@@UAEHH@Z
+ar.bin	00465ccd	crt_filebuf_underflow	144	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?underflow@filebuf@@UAEHXZ
+ar.bin	00465d5d	crt_streambuf_in_avail	16	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?in_avail@streambuf@@QBEHXZ
+ar.bin	00465d6d	crt_filebuf_seekoff	68	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?seekoff@filebuf@@UAEJJW4seek_dir@ios@@H@Z
+ar.bin	00465db1	crt_filebuf_sync	216	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?sync@filebuf@@UAEHXZ
+ar.bin	00465e89	crt_filebuf_setbuf	63	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?setbuf@filebuf@@UAEPAVstreambuf@@PADH@Z
+ar.bin	00465ec8	crt_ostream_write	67	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostrput.obj	?write@ostream@@QAEAAV1@PBDH@Z
+ar.bin	00465f0b	crt_iostream_vdtor	43	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\_iostrea.obj	??_Giostream@@UAEPAXI@Z
+ar.bin	00465f36	crt_iostream_ctor	117	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\_iostrea.obj	??0iostream@@QAE@PAVstreambuf@@@Z
+ar.bin	00465fab	crt_iostream_dtor	77	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\_iostrea.obj	??1iostream@@UAE@XZ
+ar.bin	00465ff8	crt_filebuf_open	329	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf1.obj	?open@filebuf@@QAEPAV1@PBDHH@Z
+ar.bin	00466141	crt_streambuf_snextc	76	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb1.obj	?snextc@streambuf@@QAEHXZ
+ar.bin	0046618d	crt_streambuf_sgetc	37	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb1.obj	?sgetc@streambuf@@QAEHXZ
+ar.bin	004661b2	crt_istream_vdtor	43	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\istream.obj	??_Gistream@@UAEPAXI@Z
+ar.bin	004661dd	crt_istream_ctor	118	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\istream.obj	??0istream@@QAE@PAVstreambuf@@@Z
+ar.bin	00466253	crt_istream_dtor	15	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\istream.obj	??1istream@@UAE@XZ
+ar.bin	00466262	crt_istream_ipfx	130	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\istream.obj	?ipfx@istream@@QAEHH@Z
+ar.bin	004662e4	crt_streambuf_sputbackc	37	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?sputbackc@streambuf@@QAEHD@Z
+ar.bin	00466309	crt_istream_eatwhite	65	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\istream.obj	?eatwhite@istream@@QAEXXZ
+ar.bin	0046634a	crt_streambuf_ctor	45	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	??0streambuf@@IAE@XZ
+ar.bin	00466377	crt_streambuf_sdtor	28	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	??_Gstreambuf@@UAEPAXI@Z
+ar.bin	00466393	crt_streambuf_dtor	36	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	??1streambuf@@UAE@XZ
+ar.bin	004663b7	crt_streambuf_setbuf	52	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?setbuf@streambuf@@UAEPAV1@PADH@Z
+ar.bin	004663eb	crt_streambuf_xsputn	86	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?xsputn@streambuf@@UAEHPBDH@Z
+ar.bin	00466441	crt_streambuf_xsgetn	151	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?xsgetn@streambuf@@UAEHPADH@Z
+ar.bin	004664d8	crt_streambuf_sync	23	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?sync@streambuf@@UAEHXZ
+ar.bin	004664ef	crt_streambuf_allocate	30	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?allocate@streambuf@@IAEHXZ
+ar.bin	0046650d	crt_streambuf_doallocate	45	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?doallocate@streambuf@@MAEHXZ
+ar.bin	0046653a	crt_streambuf_setb	48	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?setb@streambuf@@IAEXPAD0H@Z
+ar.bin	0046656a	crt_streambuf_seekoff	6	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?seekoff@streambuf@@UAEJJW4seek_dir@ios@@H@Z
+ar.bin	00466570	crt_streambuf_seekpos	18	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?seekpos@streambuf@@UAEJJH@Z
+ar.bin	00466582	crt_streambuf_pbackfail	92	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?pbackfail@streambuf@@UAEHH@Z
+ar.bin	004665de	crt_fpmath	23	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\fpinit.obj	__fpmath
+ar.bin	004665f5	crt_cfltcvt_init	56	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\fpinit.obj	__cfltcvt_init
+ar.bin	0046662d	FUN_0046662d	45	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?_JumpToContinuation@@YGXPAXPAUEHRegistrationNode@@@Z
+ar.bin	00466661	FUN_00466661	7	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?_CallMemberFunction0@@YGXPAX0@Z
+ar.bin	00466668	FUN_00466668	7	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?_CallMemberFunction2@@YGXPAX00H@Z
+ar.bin	0046666f	FUN_0046666f	79	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?_UnwindNestedFrames@@YGXPAUEHRegistrationNode@@PAUEHExceptionRecord@@@Z
+ar.bin	004666be	FUN_004666be	54	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	___CxxFrameHandler
+ar.bin	004666f4	FUN_004666f4	84	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?_CallCatchBlock2@@YAPAXPAUEHRegistrationNode@@PBU_s_FuncInfo@@PAXHK@Z
+ar.bin	00466748	FUN_00466748	37	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?CatchGuardHandler@@YA?AW4_EXCEPTION_DISPOSITION@@PAUEHExceptionRecord@@PAUCatchGuardRN@@PAX2@Z
+ar.bin	0046676d	FUN_0046676d	180	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?_CallSETranslator@@YAHPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAX2PBU_s_FuncInfo@@H1@Z
+ar.bin	00466821	FUN_00466821	114	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?TranslatorGuardHandler@@YA?AW4_EXCEPTION_DISPOSITION@@PAUEHExceptionRecord@@PAUTranslatorGuardRN@@PAX2@Z
+ar.bin	00466896	FUN_00466896	123	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?_GetRangeOfTrysToCheck@@YAPBU_s_TryBlockMapEntry@@PBU_s_FuncInfo@@HHPAI1@Z
+ar.bin	00466914	__global_unwind2	32	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup.obj	__global_unwind2
+ar.bin	00466934	FUN_00466934	34	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup.obj	__unwind_handler
+ar.bin	00466956	__local_unwind2	104	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup.obj	__local_unwind2
+ar.bin	004669be	__abnormal_termination	35	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup.obj	__abnormal_termination
+ar.bin	004669e1	__NLG_Notify1	9	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup.obj	__NLG_Notify1
+ar.bin	004669ea	FUN_004669ea	24	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup.obj	__NLG_Notify
+ar.bin	00466a02	crt_operator_delete	11	rebuilt	identical	LIBC.LIB:build\intel\st_obj\delete.obj	??3@YAXPAX@Z
+ar.bin	00466a0d	crt_operator_new	14	rebuilt	identical	LIBC.LIB:build\intel\st_obj\new.obj	??2@YAPAXI@Z
+ar.bin	00466a1b	crt_rand	30	rebuilt	identical	LIBC.LIB:build\intel\st_obj\rand.obj	_rand
+ar.bin	00466a3c	crt_ftol	39	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\ftol.obj	__ftol
+ar.bin	00466a63	crt_onexit	109	rebuilt	identical	LIBC.LIB:build\intel\st_obj\onexit.obj	__onexit
+ar.bin	00466ad0	crt_atexit	18	rebuilt	identical	LIBC.LIB:build\intel\st_obj\onexit.obj	_atexit
+ar.bin	00466ae2	crt_onexitinit	47	rebuilt	identical	LIBC.LIB:build\intel\st_obj\onexit.obj	___onexitinit
+ar.bin	00466b20	crt_strstr	133	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strstr.obj	_strstr
+ar.bin	00466ba0	FUN_00466ba0	106	kept original	identical	LIBC.LIB:build\intel\st_obj\ehvecctr.obj	??_L@YGXPAXIHP6EX0@Z1@Z
+ar.bin	00466c0a	FUN_00466c0a	24	kept original	identical	LIBC.LIB:build\intel\st_obj\ehvecctr.obj	
+ar.bin	00466c22	FUN_00466c22	104	kept original	identical	LIBC.LIB:build\intel\st_obj\ehvecdtr.obj	??_M@YGXPAXIHP6EX0@Z@Z
+ar.bin	00466c8a	FUN_00466c8a	24	kept original	identical	LIBC.LIB:build\intel\st_obj\ehvecdtr.obj	
+ar.bin	00466ca2	FUN_00466ca2	81	kept original	identical	LIBC.LIB:build\intel\st_obj\ehvecdtr.obj	?__ArrayUnwind@@YGXPAXIHP6EX0@Z@Z
+ar.bin	00466d00	FUN_00466d00	22	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?FrameUnwindFilter@@YAHPAU_EXCEPTION_POINTERS@@@Z
+ar.bin	00466d20	FUN_00466d20	20	kept original	identical	LIBC.LIB:..\build\intel\st_obj\acos.obj	__CIacos
+ar.bin	00466d3d	FUN_00466d3d	174	kept original	identical	LIBC.LIB:..\build\intel\st_obj\acos.obj	
+ar.bin	00466dfa	FUN_00466dfa	10	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87fmod.obj	__CIfmod
+ar.bin	00466e04	FUN_00466e04	30	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87fmod.obj	fFMOD
+ar.bin	00466e30	crt_alldiv	170	rebuilt	identical	LIBC.LIB:build\intel\st_obj\lldiv.obj	__alldiv
+ar.bin	00466ee0	crt_allmul	52	rebuilt	identical	LIBC.LIB:build\intel\st_obj\llmul.obj	__allmul
+ar.bin	00466f20	crt_chkstk	47	rebuilt	identical	LIBC.LIB:build\intel\st_obj\chkstk.obj	__alloca_probe
+ar.bin	00466f4f	crt_purecall	9	rebuilt	identical	LIBC.LIB:build\intel\st_obj\purevirt.obj	__purecall
+ar.bin	00466f60	crt_allshl	31	rebuilt	identical	LIBC.LIB:build\intel\st_obj\llshl.obj	__allshl
+ar.bin	00466f7f	crt_vsprintf	81	rebuilt	identical	LIBC.LIB:build\intel\st_obj\vsprintf.obj	_vsprintf
+ar.bin	00466fd0	crt_atof	77	rebuilt	identical	LIBC.LIB:build\intel\st_obj\atof.obj	_atof
+ar.bin	0046701d	crt_entry	215	rebuilt	identical	LIBC.LIB:build\intel\st_obj\wincrt0.obj	_WinMainCRTStartup
+ar.bin	00467108	FUN_00467108	11	kept original	identical	LIBC.LIB:build\intel\st_obj\wincrt0.obj	
+ar.bin	00467113	crt_amsg_exit	34	rebuilt	identical	LIBC.LIB:build\intel\st_obj\wincrt0.obj	__amsg_exit
+ar.bin	00467138	crt_fast_error_exit	35	rebuilt	identical	LIBC.LIB:build\intel\st_obj\wincrt0.obj	_fast_error_exit
+ar.bin	00467164	__except_handler3	189	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup3.obj	__except_handler3
+ar.bin	00467221	__seh_longjmp_unwind@4	27	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup3.obj	__seh_longjmp_unwind@4
+ar.bin	0046723c	crt_cinit	45	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crt0dat.obj	__cinit
+ar.bin	00467269	crt_exit	17	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crt0dat.obj	_exit
+ar.bin	0046727a	crt_exit_quick	17	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crt0dat.obj	__exit
+ar.bin	0046728b	crt_doexit	153	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crt0dat.obj	_doexit
+ar.bin	00467324	crt_initterm	26	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crt0dat.obj	__initterm
+ar.bin	0046733e	crt_atol	139	rebuilt	identical	LIBC.LIB:build\intel\st_obj\atox.obj	_atol
+ar.bin	004673c9	crt_atoi	11	rebuilt	identical	LIBC.LIB:build\intel\st_obj\atox.obj	_atoi
+ar.bin	004673e0	crt_strncmp	56	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strncmp.obj	_strncmp
+ar.bin	00467418	__setjmp3	123	kept original	identical	LIBC.LIB:build\intel\st_obj\setjmp3.obj	__setjmp3
+ar.bin	00467493	crt_fclose	86	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fclose.obj	_fclose
+ar.bin	004674e9	crt_fsopen	32	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fopen.obj	__fsopen
+ar.bin	00467509	crt_fopen	19	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fopen.obj	_fopen
+ar.bin	00467520	FUN_00467520	25	kept original	identical	LIBC.LIB:..\build\intel\st_obj\pow.obj	__CIpow
+ar.bin	00467542	FUN_00467542	467	kept original	identical	LIBC.LIB:..\build\intel\st_obj\pow.obj	
+ar.bin	00467715	FUN_00467715	40	kept original	identical	LIBC.LIB:..\build\intel\st_obj\pow.obj	
+ar.bin	0046773d	crt_sprintf	82	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sprintf.obj	_sprintf
+ar.bin	0046778f	crt_fread	232	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fread.obj	_fread
+ar.bin	00467878	_longjmp	120	kept original	identical	LIBC.LIB:build\intel\st_obj\longjmp.obj	_longjmp
+ar.bin	004678f1	crt_fwrite	266	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fwrite.obj	_fwrite
+ar.bin	004679fb	crt_fflush	59	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fflush.obj	_fflush
+ar.bin	00467a36	crt_flush	92	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fflush.obj	__flush
+ar.bin	00467a92	crt_flushall	9	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fflush.obj	__flushall
+ar.bin	00467a9b	crt_flsall	109	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fflush.obj	_flsall
+ar.bin	00467b10	crt_memcpy	664	rebuilt	identical	LIBC.LIB:build\intel\st_obj\memcpy.obj	_memcpy
+ar.bin	00467e50	crt_memset	88	rebuilt	identical	LIBC.LIB:build\intel\st_obj\memset.obj	_memset
+ar.bin	00467ea8	crt_malloc	18	rebuilt	identical	LIBC.LIB:build\intel\st_obj\malloc.obj	_malloc
+ar.bin	00467eba	crt_nh_malloc	44	rebuilt	identical	LIBC.LIB:build\intel\st_obj\malloc.obj	__nh_malloc
+ar.bin	00467ee6	crt_heap_alloc	116	rebuilt	identical	LIBC.LIB:build\intel\st_obj\malloc.obj	__heap_alloc
+ar.bin	00467f5a	crt_free	105	rebuilt	identical	LIBC.LIB:build\intel\st_obj\free.obj	_free
+ar.bin	00467fc3	crt_sscanf	52	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sscanf.obj	_sscanf
+ar.bin	00467ff7	crt_getenv	125	rebuilt	identical	LIBC.LIB:build\intel\st_obj\getenv.obj	_getenv
+ar.bin	00468074	crt_calloc	177	rebuilt	identical	LIBC.LIB:build\intel\st_obj\calloc.obj	_calloc
+ar.bin	00468125	FUN_00468125	207	kept original	identical	LIBC.LIB:..\build\intel\st_obj\ceil.obj	_ceil
+ar.bin	00468200	FUN_00468200	20	kept original	identical	LIBC.LIB:..\build\intel\st_obj\asin.obj	__CIasin
+ar.bin	0046821d	FUN_0046821d	174	kept original	identical	LIBC.LIB:..\build\intel\st_obj\asin.obj	
+ar.bin	004682cb	crt_initstdio	165	rebuilt	identical	LIBC.LIB:build\intel\st_obj\_file.obj	___initstdio
+ar.bin	00468370	crt_endstdio	20	rebuilt	identical	LIBC.LIB:build\intel\st_obj\_file.obj	___endstdio
+ar.bin	00468384	crt_type_info_dtor	21	rebuilt	identical	LIBC.LIB:build\intel\st_obj\typinfo.obj	??1type_info@@UAE@XZ
+ar.bin	00468399	crt_type_info_sdtor	28	rebuilt	identical	LIBC.LIB:build\intel\st_obj\typinfo.obj	??_Gtype_info@@UAEPAXI@Z
+ar.bin	004683b8	FUN_004683b8	31	kept original	identical	LIBC.LIB:build\intel\st_obj\ehprolog.obj	__EH_prolog
+ar.bin	004683e0	crt_strlen	123	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strlen.obj	_strlen
+ar.bin	0046845b	crt_close	179	rebuilt	identical	LIBC.LIB:build\intel\st_obj\close.obj	__close
+ar.bin	0046850e	crt_write	429	rebuilt	identical	LIBC.LIB:build\intel\st_obj\write.obj	__write
+ar.bin	004686bb	crt_read	502	rebuilt	identical	LIBC.LIB:build\intel\st_obj\read.obj	__read
+ar.bin	004688b1	crt_lseek	154	rebuilt	identical	LIBC.LIB:build\intel\st_obj\lseek.obj	__lseek
+ar.bin	0046894b	crt_ioinit	427	rebuilt	identical	LIBC.LIB:build\intel\st_obj\ioinit.obj	__ioinit
+ar.bin	00468b00	crt_memmove	664	rebuilt	identical	LIBC.LIB:build\intel\st_obj\memmove.obj	_memmove
+ar.bin	00468e35	crt_sopen	697	rebuilt	identical	LIBC.LIB:build\intel\st_obj\open.obj	__sopen
+ar.bin	004690ee	crt_setmode	118	rebuilt	identical	LIBC.LIB:build\intel\st_obj\setmode.obj	__setmode
+ar.bin	00469164	crt_isspace	40	rebuilt	identical	LIBC.LIB:build\intel\st_obj\_ctype.obj	_isspace
+ar.bin	0046918c	crt_setdefaultprecision	18	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fp8.obj	__setdefaultprecision
+ar.bin	0046919e	crt_ms_p5_test_fdiv	62	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\testfdiv.obj	__ms_p5_test_fdiv
+ar.bin	004691dc	crt_ms_p5_mp_test_fdiv	41	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\testfdiv.obj	__ms_p5_mp_test_fdiv
+ar.bin	00469205	crt_forcdecpt	90	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__forcdecpt
+ar.bin	0046925f	crt_cropzeros	78	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__cropzeros
+ar.bin	004692ad	crt_positive	24	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__positive
+ar.bin	004692c5	crt_fassign	62	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__fassign
+ar.bin	00469303	crt_cftoe	260	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__cftoe
+ar.bin	00469407	crt_cftof	222	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__cftof
+ar.bin	004694e5	crt_cftog	155	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__cftog
+ar.bin	00469580	crt_cftoe_g	39	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__cftoe_g
+ar.bin	004695a7	crt_cftof_g	35	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__cftof_g
+ar.bin	004695ca	crt_cfltcvt	81	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__cfltcvt
+ar.bin	0046961b	crt_shift	37	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__shift
+ar.bin	00469640	FUN_00469640	155	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	___InternalCxxFrameHandler
+ar.bin	004696db	FUN_004696db	423	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?FindHandler@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@EH1@Z
+ar.bin	00469882	FUN_00469882	168	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?FindHandlerForForeignException@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@HH1@Z
+ar.bin	0046992a	FUN_0046992a	93	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?TypeMatch@@YAHPBU_s_HandlerType@@PBU_s_CatchableType@@PBU_s_ThrowInfo@@@Z
+ar.bin	00469987	FUN_00469987	132	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	___FrameUnwindToState
+ar.bin	00469a25	FUN_00469a25	123	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?CatchIt@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@PBU_s_HandlerType@@PBU_s_CatchableType@@PBU_s_TryBlockMapEntry@@H1E@Z
+ar.bin	00469aa0	FUN_00469aa0	156	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?CallCatchBlock@@YAPAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PBU_s_FuncInfo@@PAXHK@Z
+ar.bin	00469b3c	FUN_00469b3c	10	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+ar.bin	00469b46	FUN_00469b46	24	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+ar.bin	00469b5e	FUN_00469b5e	8	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+ar.bin	00469b66	FUN_00469b66	70	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+ar.bin	00469bac	FUN_00469bac	42	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?ExFilterRethrow@@YAHPAU_EXCEPTION_POINTERS@@@Z
+ar.bin	00469bd6	FUN_00469bd6	440	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?BuildCatchObject@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PBU_s_HandlerType@@PBU_s_CatchableType@@@Z
+ar.bin	00469d8e	FUN_00469d8e	4	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+ar.bin	00469d92	FUN_00469d92	8	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+ar.bin	00469d9a	FUN_00469d9a	86	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?_DestructExceptionObject@@YAXPAUEHExceptionRecord@@E@Z
+ar.bin	00469df0	FUN_00469df0	9	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+ar.bin	00469df9	FUN_00469df9	8	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+ar.bin	00469e01	FUN_00469e01	35	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?AdjustPointer@@YAPAXPAXABUPMD@@@Z
+ar.bin	00469e30	__CallSettingFrame@12	76	kept original	identical	LIBC.LIB:build\intel\st_obj\lowhelpr.obj	__CallSettingFrame@12
+ar.bin	00469e7c	FUN_00469e7c	79	kept original	identical	LIBC.LIB:build\intel\st_obj\hooks.obj	?terminate@@YAXXZ
+ar.bin	00469ed2	FUN_00469ed2	79	kept original	identical	LIBC.LIB:build\intel\st_obj\hooks.obj	?_inconsistency@@YAXXZ
+ar.bin	00469f28	crt_realloc	672	rebuilt	identical	LIBC.LIB:build\intel\st_obj\realloc.obj	_realloc
+ar.bin	0046a1c8	crt_msize	97	rebuilt	identical	LIBC.LIB:build\intel\st_obj\msize.obj	__msize
+ar.bin	0046a240	crt_strchr	188	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strchr.obj	_strchr
+ar.bin	0046a300	__trandisp1	103	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87disp.obj	__trandisp1
+ar.bin	0046a367	__trandisp2	140	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87disp.obj	__trandisp2
+ar.bin	0046a3f8	FUN_0046a3f8	5	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87disp.obj	__rttospop
+ar.bin	0046a404	FUN_0046a404	7	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87disp.obj	__rtzeropop
+ar.bin	0046a40d	FUN_0046a40d	5	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87disp.obj	__rtonenpop
+ar.bin	0046a412	FUN_0046a412	43	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87disp.obj	__tosnan1
+ar.bin	0046a43d	FUN_0046a43d	2	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87disp.obj	__nosnan2
+ar.bin	0046a43f	FUN_0046a43f	40	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87disp.obj	__tosnan2
+ar.bin	0046a467	__nan2	63	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87disp.obj	__nan2
+ar.bin	0046a4a6	FUN_0046a4a6	29	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87disp.obj	__rtindfpop
+ar.bin	0046a4d0	FUN_0046a4d0	23	kept original	identical	LIBC.LIB:..\build\intel\st_obj\genexcep.obj	__startTwoArgErrorHandling
+ar.bin	0046a4e7	__startOneArgErrorHandling	60	kept original	identical	LIBC.LIB:..\build\intel\st_obj\genexcep.obj	__startOneArgErrorHandling
+ar.bin	0046a530	FUN_0046a530	21	kept original	identical	LIBC.LIB:..\build\intel\st_obj\common.obj	__twoToTOS
+ar.bin	0046a545	FUN_0046a545	23	kept original	identical	LIBC.LIB:..\build\intel\st_obj\common.obj	__load_CW
+ar.bin	0046a55c	FUN_0046a55c	25	kept original	identical	LIBC.LIB:..\build\intel\st_obj\common.obj	__convertTOStoQNaN
+ar.bin	0046a575	__fload_withFB	67	kept original	identical	LIBC.LIB:..\build\intel\st_obj\common.obj	__fload_withFB
+ar.bin	0046a5b8	FUN_0046a5b8	22	kept original	identical	LIBC.LIB:..\build\intel\st_obj\common.obj	__checkTOS_withFB
+ar.bin	0046a5ce	FUN_0046a5ce	13	kept original	identical	LIBC.LIB:..\build\intel\st_obj\common.obj	__fast_exit
+ar.bin	0046a5db	__math_exit	42	kept original	identical	LIBC.LIB:..\build\intel\st_obj\common.obj	__math_exit
+ar.bin	0046a619	FUN_0046a619	163	kept original	identical	LIBC.LIB:..\build\intel\st_obj\common.obj	__check_range_exit
+ar.bin	0046a6c0	__cintrindisp2	62	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87cdisp.obj	__cintrindisp2
+ar.bin	0046a6fe	__cintrindisp1	54	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87cdisp.obj	__cintrindisp1
+ar.bin	0046a734	__ctrandisp2	58	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87cdisp.obj	__ctrandisp2
+ar.bin	0046a76e	FUN_0046a76e	7	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87cdisp.obj	
+ar.bin	0046a775	FUN_0046a775	304	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87cdisp.obj	
+ar.bin	0046a8a5	__ctrandisp1	44	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87cdisp.obj	__ctrandisp1
+ar.bin	0046a8d1	__fload	60	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87cdisp.obj	__fload
+ar.bin	0046a910	FUN_0046a910	279	kept original	identical	LIBC.LIB:..\build\intel\st_obj\adj_fdiv.obj	_fdiv_main_routine
+ar.bin	0046aec6	__fdivp_sti_st	19	kept original	identical	LIBC.LIB:..\build\intel\st_obj\adj_fdiv.obj	__fdivp_sti_st
+ar.bin	0046aed9	FUN_0046aed9	19	kept original	identical	LIBC.LIB:..\build\intel\st_obj\adj_fdiv.obj	__fdivrp_sti_st
+ar.bin	0046aeec	__adj_fdiv_m32	76	kept original	identical	LIBC.LIB:..\build\intel\st_obj\adj_fdiv.obj	__adj_fdiv_m32
+ar.bin	0046af38	__adj_fdiv_m64	76	kept original	identical	LIBC.LIB:..\build\intel\st_obj\adj_fdiv.obj	__adj_fdiv_m64
+ar.bin	0046b101	FUN_0046b101	21	kept original	identical	LIBC.LIB:..\build\intel\st_obj\adj_fdiv.obj	__safe_fdivr
+ar.bin	0046b116	FUN_0046b116	518	kept original	identical	LIBC.LIB:..\build\intel\st_obj\adj_fdiv.obj	__fprem_common
+ar.bin	0046b31c	FUN_0046b31c	178	kept original	identical	LIBC.LIB:..\build\intel\st_obj\adj_fdiv.obj	__adj_fprem
+ar.bin	0046b3ce	FUN_0046b3ce	518	kept original	identical	LIBC.LIB:..\build\intel\st_obj\adj_fdiv.obj	__fprem1_common
+ar.bin	0046b5d4	FUN_0046b5d4	181	kept original	identical	LIBC.LIB:..\build\intel\st_obj\adj_fdiv.obj	__adj_fprem1
+ar.bin	0046b69b	crt_flsbuf	277	rebuilt	identical	LIBC.LIB:build\intel\st_obj\_flsbuf.obj	__flsbuf
+ar.bin	0046b7b0	crt_output	1825	rebuilt	identical	LIBC.LIB:build\intel\st_obj\output.obj	__output
+ar.bin	0046bef1	crt_write_char	53	rebuilt	identical	LIBC.LIB:build\intel\st_obj\output.obj	_write_char
+ar.bin	0046bf26	crt_write_multi_char	49	rebuilt	identical	LIBC.LIB:build\intel\st_obj\output.obj	_write_multi_char
+ar.bin	0046bf57	crt_write_string	56	rebuilt	identical	LIBC.LIB:build\intel\st_obj\output.obj	_write_string
+ar.bin	0046bf8f	crt_get_int_arg	13	rebuilt	identical	LIBC.LIB:build\intel\st_obj\output.obj	_get_int_arg
+ar.bin	0046bf9c	crt_get_int64_arg	16	rebuilt	identical	LIBC.LIB:build\intel\st_obj\output.obj	_get_int64_arg
+ar.bin	0046bfac	crt_get_short_arg	14	rebuilt	identical	LIBC.LIB:build\intel\st_obj\output.obj	_get_short_arg
+ar.bin	0046bfba	crt_fltin	145	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cfin.obj	__fltin
+ar.bin	0046c04b	crt_isctype	117	rebuilt	identical	LIBC.LIB:build\intel\st_obj\isctype.obj	__isctype
+ar.bin	0046c0c0	crt_XcptFilter	321	rebuilt	identical	LIBC.LIB:build\intel\st_obj\winxfltr.obj	__XcptFilter
+ar.bin	0046c201	crt_xcptlookup	67	rebuilt	identical	LIBC.LIB:build\intel\st_obj\winxfltr.obj	_xcptlookup
+ar.bin	0046c244	crt_wincmdln	88	rebuilt	identical	LIBC.LIB:build\intel\st_obj\wincmdln.obj	__wincmdln
+ar.bin	0046c29c	crt_setenvp	185	rebuilt	identical	LIBC.LIB:build\intel\st_obj\stdenvp.obj	__setenvp
+ar.bin	0046c355	crt_setargv	153	rebuilt	identical	LIBC.LIB:build\intel\st_obj\stdargv.obj	__setargv
+ar.bin	0046c3ee	crt_parse_cmdline	436	rebuilt	identical	LIBC.LIB:build\intel\st_obj\stdargv.obj	_parse_cmdline
+ar.bin	0046c5a2	crt_GetEnvironmentStringsA	306	rebuilt	identical	LIBC.LIB:build\intel\st_obj\a_env.obj	___crtGetEnvironmentStringsA
+ar.bin	0046c6d4	crt_GetLinkerVersion	45	rebuilt	identical	LIBC.LIB:build\intel\st_obj\heapinit.obj	__GetLinkerVersion
+ar.bin	0046c701	crt_heap_select	328	rebuilt	identical	LIBC.LIB:build\intel\st_obj\heapinit.obj	___heap_select
+ar.bin	0046c849	crt_heap_init	93	rebuilt	identical	LIBC.LIB:build\intel\st_obj\heapinit.obj	__heap_init
+ar.bin	0046c8a6	crt_FF_MSGBANNER	57	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crt0msg.obj	__FF_MSGBANNER
+ar.bin	0046c8df	crt_NMSG_WRITE	339	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crt0msg.obj	__NMSG_WRITE
+ar.bin	0046ca32	crt_freebuf	43	rebuilt	identical	LIBC.LIB:build\intel\st_obj\_freebuf.obj	__freebuf
+ar.bin	0046ca5d	crt_openfile	368	rebuilt	identical	LIBC.LIB:build\intel\st_obj\_open.obj	__openfile
+ar.bin	0046cbcd	crt_getstream	120	rebuilt	identical	LIBC.LIB:build\intel\st_obj\stream.obj	__getstream
+ar.bin	0046cc61	FUN_0046cc61	69	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87tran.obj	__fFEXP
+ar.bin	0046cda1	FUN_0046cda1	18	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87tran.obj	_rtforexpinf
+ar.bin	0046cdae	FUN_0046cdae	67	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87tran.obj	__ffexpm1
+ar.bin	0046ce57	FUN_0046ce57	304	kept original	identical	LIBC.LIB:..\build\intel\st_obj\powhlp.obj	__powhlp
+ar.bin	0046cf87	FUN_0046cf87	101	kept original	identical	LIBC.LIB:..\build\intel\st_obj\powhlp.obj	__d_inttype
+ar.bin	0046cfec	crt_filbuf	217	rebuilt	identical	LIBC.LIB:build\intel\st_obj\_filbuf.obj	__filbuf
+ar.bin	0046d0c5	FUN_0046d0c5	76	kept original	identical	LIBC.LIB:build\intel\st_obj\sehsupp.obj	__rt_probe_read4@4
+ar.bin	0046d12a	crt_commit	87	rebuilt	identical	LIBC.LIB:build\intel\st_obj\commit.obj	__commit
+ar.bin	0046d181	crt_callnewh	27	rebuilt	identical	LIBC.LIB:build\intel\st_obj\handler.obj	__callnewh
+ar.bin	0046d19c	crt_sbh_heap_init	72	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___sbh_heap_init
+ar.bin	0046d1e4	crt_sbh_find_block	43	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___sbh_find_block
+ar.bin	0046d20f	crt_sbh_free_block	809	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___sbh_free_block
+ar.bin	0046d538	crt_sbh_alloc_block	777	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___sbh_alloc_block
+ar.bin	0046d841	crt_sbh_alloc_new_region	177	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___sbh_alloc_new_region
+ar.bin	0046d8f2	crt_sbh_alloc_new_group	251	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___sbh_alloc_new_group
+ar.bin	0046d9ed	crt_sbh_resize_block	758	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___sbh_resize_block
+ar.bin	0046dce3	crt_old_sbh_new_region	324	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_new_region
+ar.bin	0046de27	crt_old_sbh_release_region	86	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_release_region
+ar.bin	0046de7d	crt_old_sbh_decommit_pages	194	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_decommit_pages
+ar.bin	0046df3f	crt_old_sbh_find_block	87	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_find_block
+ar.bin	0046df96	crt_old_sbh_free_block	69	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_free_block
+ar.bin	0046dfdb	crt_old_sbh_alloc_block	520	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_alloc_block
+ar.bin	0046e1e3	crt_old_sbh_alloc_block_from_page	292	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_alloc_block_from_page
+ar.bin	0046e307	crt_old_sbh_resize_block	169	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_resize_block
+ar.bin	0046e3b0	crt_input	2597	rebuilt	identical	LIBC.LIB:build\intel\st_obj\input.obj	__input
+ar.bin	0046edd5	crt_hextodec	55	rebuilt	identical	LIBC.LIB:build\intel\st_obj\input.obj	__hextodec
+ar.bin	0046ee0c	crt_inc	26	rebuilt	identical	LIBC.LIB:build\intel\st_obj\input.obj	__inc
+ar.bin	0046ee26	crt_un_inc	23	rebuilt	identical	LIBC.LIB:build\intel\st_obj\input.obj	__un_inc
+ar.bin	0046ee3d	crt_whiteout	36	rebuilt	identical	LIBC.LIB:build\intel\st_obj\input.obj	__whiteout
+ar.bin	0046ee61	crt_mbsnbicoll	63	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbsnbico.obj	__mbsnbicoll
+ar.bin	0046eea0	crt_wtomb_environ	110	rebuilt	identical	LIBC.LIB:build\intel\st_obj\wtombenv.obj	___wtomb_environ
+ar.bin	0046ef0e	FUN_0046ef0e	83	kept original	identical	LIBC.LIB:..\build\intel\st_obj\fpexcept.obj	__handle_qnan1
+ar.bin	0046ef61	FUN_0046ef61	152	kept original	identical	LIBC.LIB:..\build\intel\st_obj\fpexcept.obj	__except1
+ar.bin	0046eff9	FUN_0046eff9	691	kept original	identical	LIBC.LIB:..\build\intel\st_obj\fpexcept.obj	__raise_exc
+ar.bin	0046f2ac	FUN_0046f2ac	535	kept original	identical	LIBC.LIB:..\build\intel\st_obj\fpexcept.obj	__handle_exc
+ar.bin	0046f4c3	FUN_0046f4c3	136	kept original	identical	LIBC.LIB:..\build\intel\st_obj\fpexcept.obj	__umatherr
+ar.bin	0046f54b	FUN_0046f54b	38	kept original	identical	LIBC.LIB:..\build\intel\st_obj\fpexcept.obj	__set_errno
+ar.bin	0046f571	FUN_0046f571	37	kept original	identical	LIBC.LIB:..\build\intel\st_obj\fpexcept.obj	__get_fname
+ar.bin	0046f596	FUN_0046f596	45	kept original	identical	LIBC.LIB:..\build\intel\st_obj\fpexcept.obj	__errcode
+ar.bin	0046f5c3	__frnd	18	kept original	identical	LIBC.LIB:..\build\intel\st_obj\frnd.obj	__frnd
+ar.bin	0046f5d5	FUN_0046f5d5	41	kept original	identical	LIBC.LIB:..\build\intel\st_obj\util.obj	__set_exp
+ar.bin	0046f5fe	FUN_0046f5fe	90	kept original	identical	LIBC.LIB:..\build\intel\st_obj\util.obj	__sptype
+ar.bin	0046f658	FUN_0046f658	193	kept original	identical	LIBC.LIB:..\build\intel\st_obj\util.obj	__decomp
+ar.bin	0046f719	FUN_0046f719	14	kept original	identical	LIBC.LIB:..\build\intel\st_obj\fpctrl.obj	__statfp
+ar.bin	0046f727	FUN_0046f727	15	kept original	identical	LIBC.LIB:..\build\intel\st_obj\fpctrl.obj	__clrfp
+ar.bin	0046f736	FUN_0046f736	35	kept original	identical	LIBC.LIB:..\build\intel\st_obj\fpctrl.obj	__ctrlfp
+ar.bin	0046f759	FUN_0046f759	86	kept original	identical	LIBC.LIB:..\build\intel\st_obj\fpctrl.obj	__set_statfp
+ar.bin	0046f7af	crt_fcloseall	88	rebuilt	identical	LIBC.LIB:build\intel\st_obj\closeall.obj	__fcloseall
+ar.bin	0046f810	crt_strcmp	129	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strcmp.obj	_strcmp
+ar.bin	0046f894	crt_dosmaperr	103	rebuilt	identical	LIBC.LIB:build\intel\st_obj\dosmap.obj	__dosmaperr
+ar.bin	0046f8fb	crt_alloc_osfhnd	149	rebuilt	identical	LIBC.LIB:build\intel\st_obj\osfinfo.obj	__alloc_osfhnd
+ar.bin	0046f990	crt_set_osfhnd	119	rebuilt	identical	LIBC.LIB:build\intel\st_obj\osfinfo.obj	__set_osfhnd
+ar.bin	0046fa07	crt_free_osfhnd	122	rebuilt	identical	LIBC.LIB:build\intel\st_obj\osfinfo.obj	__free_osfhnd
+ar.bin	0046fa81	crt_get_osfhandle	61	rebuilt	identical	LIBC.LIB:build\intel\st_obj\osfinfo.obj	__get_osfhandle
+ar.bin	0046fabe	crt_chsize	326	rebuilt	identical	LIBC.LIB:build\intel\st_obj\chsize.obj	__chsize
+ar.bin	0046fc04	crt_control87	53	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\ieee87.obj	__control87
+ar.bin	0046fc39	crt_controlfp	22	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\ieee87.obj	__controlfp
+ar.bin	0046fc4f	crt_abstract_cw	146	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\ieee87.obj	__abstract_cw
+ar.bin	0046fce1	crt_hw_cw	137	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\ieee87.obj	__hw_cw
+ar.bin	0046fd6a	crt_tolower	203	rebuilt	identical	LIBC.LIB:build\intel\st_obj\tolower.obj	_tolower
+ar.bin	0046fe35	crt_ZeroTail	73	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__ZeroTail
+ar.bin	0046fe7e	crt_IncMan	86	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__IncMan
+ar.bin	0046fed4	crt_RoundMan	140	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__RoundMan
+ar.bin	0046ff60	crt_CopyMan	27	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__CopyMan
+ar.bin	0046ff7b	crt_ZeroMan	12	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__FillZeroMan
+ar.bin	0046ff87	crt_IsZeroMan	27	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__IsZeroMan
+ar.bin	0046ffa2	crt_ShrMan	141	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__ShrMan
+ar.bin	0047002f	crt_ld12cvt	364	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__ld12cvt
+ar.bin	0047019b	crt_ld12tod	22	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__ld12tod
+ar.bin	004701b1	crt_ld12tof	22	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__ld12tof
+ar.bin	004701c7	crt_atodbl	45	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__atodbl
+ar.bin	004701f4	crt_atoflt	45	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__atoflt
+ar.bin	00470230	crt_strcpy	7	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strcat.obj	_strcpy
+ar.bin	00470240	crt_strcat	224	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strcat.obj	_strcat
+ar.bin	00470320	crt_fptostr	119	rebuilt	identical	LIBC.LIB:build\intel\st_obj\_fptostr.obj	__fptostr
+ar.bin	00470397	crt_fltout	100	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cfout.obj	__fltout
+ar.bin	004703fb	crt_dtold	182	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cfout.obj	___dtold
+ar.bin	004704b1	FUN_004704b1	9	kept original	identical	LIBC.LIB:build\intel\st_obj\crt0fp.obj	__fptrap
+ar.bin	004704ba	FUN_004704ba	70	kept original	identical	LIBC.LIB:build\intel\st_obj\unhandld.obj	?__CxxUnhandledExceptionFilter@@YGJPAU_EXCEPTION_POINTERS@@@Z
+ar.bin	00470500	FUN_00470500	17	kept original	identical	LIBC.LIB:build\intel\st_obj\unhandld.obj	?__CxxSetUnhandledExceptionFilter@@YAXXZ
+ar.bin	00470511	FUN_00470511	13	kept original	identical	LIBC.LIB:build\intel\st_obj\unhandld.obj	?__CxxRestoreUnhandledExceptionFilter@@YAXXZ
+ar.bin	0047051e	FUN_0047051e	28	kept original	identical	LIBC.LIB:build\intel\st_obj\validate.obj	?_ValidateRead@@YAHPBXI@Z
+ar.bin	0047053a	FUN_0047053a	28	kept original	identical	LIBC.LIB:build\intel\st_obj\validate.obj	?_ValidateWrite@@YAHPAXI@Z
+ar.bin	00470556	FUN_00470556	24	kept original	identical	LIBC.LIB:build\intel\st_obj\validate.obj	?_ValidateExecute@@YAHP6GHXZ@Z
+ar.bin	0047056e	FUN_0047056e	23	kept original	identical	LIBC.LIB:build\intel\st_obj\abort.obj	_abort
+ar.bin	00470585	FUN_00470585	208	kept original	identical	LIBC.LIB:..\build\intel\st_obj\87except.obj	__87except
+ar.bin	00470655	crt_getbuf	68	rebuilt	identical	LIBC.LIB:build\intel\st_obj\_getbuf.obj	__getbuf
+ar.bin	00470699	crt_isatty	38	rebuilt	identical	LIBC.LIB:build\intel\st_obj\isatty.obj	__isatty
+ar.bin	004706bf	crt_wctomb	104	rebuilt	identical	LIBC.LIB:build\intel\st_obj\wctomb.obj	_wctomb
+ar.bin	00470730	crt_aulldiv	104	rebuilt	identical	LIBC.LIB:build\intel\st_obj\ulldiv.obj	__aulldiv
+ar.bin	004707a0	crt_aullrem	117	rebuilt	identical	LIBC.LIB:build\intel\st_obj\ullrem.obj	__aullrem
+ar.bin	00470815	crt_strgtold12	1185	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\strgtold.obj	___strgtold12
+ar.bin	00470ce6	crt_GetStringTypeA	318	rebuilt	identical	LIBC.LIB:build\intel\st_obj\a_str.obj	___crtGetStringTypeA
+ar.bin	00470e2f	crt_ismbblead	17	rebuilt	identical	LIBC.LIB:build\intel\st_obj\ismbbyte.obj	__ismbblead
+ar.bin	00470e40	crt_x_ismbbtype	49	rebuilt	identical	LIBC.LIB:build\intel\st_obj\ismbbyte.obj	_x_ismbbtype
+ar.bin	00470e71	crt_setmbcp	409	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbctype.obj	__setmbcp
+ar.bin	0047100a	crt_getSystemCP	74	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbctype.obj	_getSystemCP
+ar.bin	00471054	crt_CPtoLCID	51	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbctype.obj	_CPtoLCID
+ar.bin	00471087	crt_setSBCS	41	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbctype.obj	_setSBCS
+ar.bin	004710b0	crt_setSBUpLow	389	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbctype.obj	_setSBUpLow
+ar.bin	00471235	crt_initmbctable	28	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbctype.obj	___initmbctable
+ar.bin	00471251	crt_strtol	23	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strtol.obj	_strtol
+ar.bin	00471268	crt_strtoxl	520	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strtol.obj	_strtoxl
+ar.bin	00471470	crt_MessageBoxA	137	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crtmbox.obj	___crtMessageBoxA
+ar.bin	00471500	crt_strncpy	254	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strncpy.obj	_strncpy
+ar.bin	004715fe	FUN_004715fe	146	kept original	identical	LIBC.LIB:..\build\intel\st_obj\ieeemisc.obj	__fpclass
+ar.bin	00471690	crt_mbtowc	200	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbtowc.obj	_mbtowc
+ar.bin	00471758	crt_ungetc	110	rebuilt	identical	LIBC.LIB:build\intel\st_obj\ungetc.obj	_ungetc
+ar.bin	004717c6	crt_CompareStringA	597	rebuilt	identical	LIBC.LIB:build\intel\st_obj\a_cmp.obj	___crtCompareStringA
+ar.bin	00471a43	crt_strncnt	43	rebuilt	identical	LIBC.LIB:build\intel\st_obj\a_cmp.obj	_strncnt
+ar.bin	00471a6e	crt_crtsetenv	391	rebuilt	identical	LIBC.LIB:build\intel\st_obj\setenv.obj	___crtsetenv
+ar.bin	00471bf5	crt_findenv	88	rebuilt	identical	LIBC.LIB:build\intel\st_obj\setenv.obj	_findenv
+ar.bin	00471c4d	crt_copy_environ	103	rebuilt	identical	LIBC.LIB:build\intel\st_obj\setenv.obj	_copy_environ
+ar.bin	00471cb4	FUN_00471cb4	3	kept original	identical	LIBC.LIB:..\build\intel\st_obj\matherr.obj	__matherr
+ar.bin	00471cb7	crt_LCMapStringA	511	rebuilt	identical	LIBC.LIB:build\intel\st_obj\a_map.obj	___crtLCMapStringA
+ar.bin	00471edb	crt_addl	33	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\mantold.obj	___addl
+ar.bin	00471efc	crt_add_12	94	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\mantold.obj	___add_12
+ar.bin	00471f5a	crt_shl_12	46	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\mantold.obj	___shl_12
+ar.bin	00471f88	crt_shr_12	45	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\mantold.obj	___shr_12
+ar.bin	00471fb5	crt_mtold12	199	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\mantold.obj	___mtold12
+ar.bin	0047207c	crt_I10_OUTPUT	659	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\x10fout.obj	_$I10_OUTPUT
+ar.bin	0047230f	FUN_0047230f	301	kept original	identical	LIBC.LIB:build\intel\st_obj\winsig.obj	_raise
+ar.bin	0047243c	FUN_0047243c	69	kept original	identical	LIBC.LIB:build\intel\st_obj\winsig.obj	_siglookup
+ar.bin	00472481	crt_ld12mul	544	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\tenpow.obj	___ld12mul
+ar.bin	004726a1	crt_multtenpow12	124	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\tenpow.obj	___multtenpow12
+ar.bin	0047271d	crt_toupper	204	rebuilt	identical	LIBC.LIB:build\intel\st_obj\toupper.obj	_toupper
+ar.bin	004727e9	crt_mbschr	115	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbschr.obj	__mbschr
+ar.bin	0047285c	crt_strdup	43	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbsdup.obj	__mbsdup
+ar.bin	00472890	RtlUnwind	6	kept original	identical	LIBC.LIB:build\intel\st_obj\drivemap.obj	__getdrives
+ar.bin	00473130	crt_itoa	45	rebuilt	identical	LIBC.LIB:build\intel\st_obj\xtoa.obj	__itoa
+ar.bin	0047315d	crt_xtoa	92	rebuilt	identical	LIBC.LIB:build\intel\st_obj\xtoa.obj	_xtoa
+ar.bin	004731c0	crt_strnicmp	173	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strnicmp.obj	__strnicmp
+ar.bin	00473270	crt_stricmp	140	rebuilt	identical	LIBC.LIB:build\intel\st_obj\stricmp.obj	__strcmpi
+d3d.vd	1000de10	vdcrt_ostream_vdtor	43	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream.obj	??_Gostream@@UAEPAXI@Z
+d3d.vd	1000de3b	vdcrt_ostream_ctor	101	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream.obj	??0ostream@@QAE@PAVstreambuf@@@Z
+d3d.vd	1000dea0	vdcrt_ostream_dtor	15	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream.obj	??1ostream@@UAE@XZ
+d3d.vd	1000deaf	vdcrt_ostream_wa_vdtor	43	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ofstream.obj	??_Gofstream@@UAEPAXI@Z
+d3d.vd	1000deda	vdcrt_ostream_wa_ctor	94	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream.obj	??0ostream_withassign@@QAE@PAVstreambuf@@@Z
+d3d.vd	1000df38	vdcrt_ostream_wa_dtor	19	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\ostream.obj	??1ostream_withassign@@UAE@XZ
+d3d.vd	1000df4b	vdcrt_streambuf_sputc	34	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?sputc@streambuf@@QAEHH@Z
+d3d.vd	1000df6d	vdcrt_cout_xc	10	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E18
+d3d.vd	1000df77	vdcrt_cout_init	69	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E15
+d3d.vd	1000dfbc	vdcrt_cout_atexit	12	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E17
+d3d.vd	1000dfc8	vdcrt_cout_fini	22	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E16
+d3d.vd	1000dfde	vdcrt_iostream_init_xc	10	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E23
+d3d.vd	1000dfe8	vdcrt_iostream_init_cout	35	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E20
+d3d.vd	1000e00b	vdcrt_iostream_init_atexit	12	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E22
+d3d.vd	1000e017	vdcrt_iostream_init_fini	11	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	_$E21
+d3d.vd	1000e021	vdcrt_iostream_init_ctor	36	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\iostrini.obj	??0Iostream_init@@QAE@AAVios@@H@Z
+d3d.vd	1000e046	vdcrt_ios_ctor	50	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\_ios.obj	??0ios@@IAE@XZ
+d3d.vd	1000e078	vdcrt_ios_sdtor	28	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\_ios.obj	??_Gios@@UAEPAXI@Z
+d3d.vd	1000e094	vdcrt_ios_dtor	41	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\_ios.obj	??1ios@@UAE@XZ
+d3d.vd	1000e0bd	vdcrt_ios_init	47	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\_ios.obj	?init@ios@@IAEXPAVstreambuf@@@Z
+d3d.vd	1000e0ec	vdcrt_filebuf_sdtor	28	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	??_Gfilebuf@@UAEPAXI@Z
+d3d.vd	1000e108	vdcrt_filebuf_ctor_fd	31	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	??0filebuf@@QAE@H@Z
+d3d.vd	1000e127	vdcrt_filebuf_dtor	69	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	??1filebuf@@UAE@XZ
+d3d.vd	1000e16c	vdcrt_filebuf_close	49	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?close@filebuf@@QAEPAV1@XZ
+d3d.vd	1000e19d	vdcrt_filebuf_overflow	113	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?overflow@filebuf@@UAEHH@Z
+d3d.vd	1000e20e	vdcrt_filebuf_underflow	144	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?underflow@filebuf@@UAEHXZ
+d3d.vd	1000e29e	vdcrt_streambuf_in_avail	16	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?in_avail@streambuf@@QBEHXZ
+d3d.vd	1000e2ae	vdcrt_filebuf_seekoff	68	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?seekoff@filebuf@@UAEJJW4seek_dir@ios@@H@Z
+d3d.vd	1000e2f2	vdcrt_filebuf_sync	216	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?sync@filebuf@@UAEHXZ
+d3d.vd	1000e3ca	vdcrt_filebuf_setbuf	63	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\filebuf.obj	?setbuf@filebuf@@UAEPAVstreambuf@@PADH@Z
+d3d.vd	1000e409	vdcrt_streambuf_ctor	45	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	??0streambuf@@IAE@XZ
+d3d.vd	1000e436	vdcrt_streambuf_sdtor	28	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	??_Gstreambuf@@UAEPAXI@Z
+d3d.vd	1000e452	vdcrt_streambuf_dtor	36	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	??1streambuf@@UAE@XZ
+d3d.vd	1000e476	vdcrt_streambuf_setbuf	52	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?setbuf@streambuf@@UAEPAV1@PADH@Z
+d3d.vd	1000e4aa	vdcrt_streambuf_xsputn	86	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?xsputn@streambuf@@UAEHPBDH@Z
+d3d.vd	1000e500	vdcrt_streambuf_xsgetn	151	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?xsgetn@streambuf@@UAEHPADH@Z
+d3d.vd	1000e597	vdcrt_streambuf_sync	23	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?sync@streambuf@@UAEHXZ
+d3d.vd	1000e5ae	vdcrt_streambuf_allocate	30	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?allocate@streambuf@@IAEHXZ
+d3d.vd	1000e5cc	vdcrt_streambuf_doallocate	45	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?doallocate@streambuf@@MAEHXZ
+d3d.vd	1000e5f9	vdcrt_streambuf_setb	48	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?setb@streambuf@@IAEXPAD0H@Z
+d3d.vd	1000e629	vdcrt_streambuf_seekoff	6	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?seekoff@streambuf@@UAEJJW4seek_dir@ios@@H@Z
+d3d.vd	1000e62f	vdcrt_streambuf_seekpos	18	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?seekpos@streambuf@@UAEJJH@Z
+d3d.vd	1000e641	vdcrt_streambuf_pbackfail	92	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?pbackfail@streambuf@@UAEHH@Z
+d3d.vd	1000e69d	vdcrt_streambuf_sputbackc	37	rebuilt	identical	LIBCI_RTM.LIB:build\intel\st_obj\streamb.obj	?sputbackc@streambuf@@QAEHD@Z
+d3d.vd	1000e6c2	vdcrt_operator_delete	11	rebuilt	identical	LIBC.LIB:build\intel\st_obj\delete.obj	??3@YAXPAX@Z
+d3d.vd	1000e6cd	vdcrt_fpmath	23	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\fpinit.obj	__fpmath
+d3d.vd	1000e6e4	vdcrt_cfltcvt_init	56	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\fpinit.obj	__cfltcvt_init
+d3d.vd	1000e71c	vdcrt_operator_new	14	rebuilt	identical	LIBC.LIB:build\intel\st_obj\new.obj	??2@YAPAXI@Z
+d3d.vd	1000e72a	vdcrt_CRT_INIT	184	rebuilt	identical	LIBC.LIB:build\intel\st_obj\dllcrt0.obj	__CRT_INIT@12
+d3d.vd	1000e7e2	vdcrt_DllMainCRTStartup	157	rebuilt	identical	LIBC.LIB:build\intel\st_obj\dllcrt0.obj	__DllMainCRTStartup@12
+d3d.vd	1000e87f	vdcrt_amsg_exit	48	rebuilt	identical	LIBC.LIB:build\intel\st_obj\dllcrt0.obj	__amsg_exit
+d3d.vd	1000e8b2	vdcrt_onexit	109	rebuilt	identical	LIBC.LIB:build\intel\st_obj\onexit.obj	__onexit
+d3d.vd	1000e91f	vdcrt_atexit	18	rebuilt	identical	LIBC.LIB:build\intel\st_obj\onexit.obj	_atexit
+d3d.vd	1000e931	vdcrt_onexitinit	47	rebuilt	identical	LIBC.LIB:build\intel\st_obj\onexit.obj	___onexitinit
+d3d.vd	1000e960	__global_unwind2	32	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup.obj	__global_unwind2
+d3d.vd	1000e980	FUN_1000e980	34	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup.obj	__unwind_handler
+d3d.vd	1000e9a2	__local_unwind2	104	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup.obj	__local_unwind2
+d3d.vd	1000ea0a	__abnormal_termination	35	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup.obj	__abnormal_termination
+d3d.vd	1000ea2d	__NLG_Notify1	9	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup.obj	__NLG_Notify1
+d3d.vd	1000ea36	FUN_1000ea36	24	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup.obj	__NLG_Notify
+d3d.vd	1000ea58	FUN_1000ea58	189	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup3.obj	__except_handler3
+d3d.vd	1000eb15	FUN_1000eb15	27	kept original	identical	LIBC.LIB:build\intel\st_obj\exsup3.obj	__seh_longjmp_unwind@4
+d3d.vd	1000eb30	vdcrt_purecall	9	rebuilt	identical	LIBC.LIB:build\intel\st_obj\purevirt.obj	__purecall
+d3d.vd	1000eb3c	vdcrt_ftol	39	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\ftol.obj	__ftol
+d3d.vd	1000eb63	vdcrt_cinit	45	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crt0dat.obj	__cinit
+d3d.vd	1000eb90	vdcrt_exit_quick	17	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crt0dat.obj	__exit
+d3d.vd	1000eba1	vdcrt_cexit	15	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crt0dat.obj	__cexit
+d3d.vd	1000ebb0	vdcrt_doexit	153	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crt0dat.obj	_doexit
+d3d.vd	1000ec49	vdcrt_initterm	26	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crt0dat.obj	__initterm
+d3d.vd	1000ec63	vdcrt_fflush	59	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fflush.obj	_fflush
+d3d.vd	1000ec9e	vdcrt_flush	92	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fflush.obj	__flush
+d3d.vd	1000ecfa	vdcrt_flushall	9	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fflush.obj	__flushall
+d3d.vd	1000ed03	vdcrt_flsall	109	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fflush.obj	_flsall
+d3d.vd	1000ed70	vdcrt_initstdio	165	rebuilt	identical	LIBC.LIB:build\intel\st_obj\_file.obj	___initstdio
+d3d.vd	1000ee15	vdcrt_endstdio	108	rebuilt	identical	LIBC.LIB:build\intel\st_obj\_file.obj	___endstdio
+d3d.vd	1000ee29	vdcrt_type_info_dtor	21	rebuilt	identical	LIBC.LIB:build\intel\st_obj\typinfo.obj	??1type_info@@UAE@XZ
+d3d.vd	1000ee3e	vdcrt_type_info_sdtor	28	rebuilt	identical	LIBC.LIB:build\intel\st_obj\typinfo.obj	??_Gtype_info@@UAEPAXI@Z
+d3d.vd	1000ee5a	FUN_1000ee5a	45	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?_JumpToContinuation@@YGXPAXPAUEHRegistrationNode@@@Z
+d3d.vd	1000ee8e	FUN_1000ee8e	7	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?_CallMemberFunction0@@YGXPAX0@Z
+d3d.vd	1000ee95	FUN_1000ee95	7	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?_CallMemberFunction2@@YGXPAX00H@Z
+d3d.vd	1000ee9c	FUN_1000ee9c	79	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?_UnwindNestedFrames@@YGXPAUEHRegistrationNode@@PAUEHExceptionRecord@@@Z
+d3d.vd	1000eeeb	FUN_1000eeeb	54	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	___CxxFrameHandler
+d3d.vd	1000ef21	FUN_1000ef21	84	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?_CallCatchBlock2@@YAPAXPAUEHRegistrationNode@@PBU_s_FuncInfo@@PAXHK@Z
+d3d.vd	1000ef75	FUN_1000ef75	37	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?CatchGuardHandler@@YA?AW4_EXCEPTION_DISPOSITION@@PAUEHExceptionRecord@@PAUCatchGuardRN@@PAX2@Z
+d3d.vd	1000ef9a	FUN_1000ef9a	180	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?_CallSETranslator@@YAHPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAX2PBU_s_FuncInfo@@H1@Z
+d3d.vd	1000f04e	FUN_1000f04e	114	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?TranslatorGuardHandler@@YA?AW4_EXCEPTION_DISPOSITION@@PAUEHExceptionRecord@@PAUTranslatorGuardRN@@PAX2@Z
+d3d.vd	1000f0c3	FUN_1000f0c3	123	kept original	identical	LIBC.LIB:build\intel\st_obj\trnsctrl.obj	?_GetRangeOfTrysToCheck@@YAPBU_s_TryBlockMapEntry@@PBU_s_FuncInfo@@HHPAI1@Z
+d3d.vd	1000f140	FUN_1000f140	31	kept original	identical	LIBC.LIB:build\intel\st_obj\ehprolog.obj	__EH_prolog
+d3d.vd	1000f160	vdcrt_strlen	123	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strlen.obj	_strlen
+d3d.vd	1000f1db	vdcrt_close	179	rebuilt	identical	LIBC.LIB:build\intel\st_obj\close.obj	__close
+d3d.vd	1000f28e	vdcrt_write	429	rebuilt	identical	LIBC.LIB:build\intel\st_obj\write.obj	__write
+d3d.vd	1000f43b	vdcrt_read	502	rebuilt	identical	LIBC.LIB:build\intel\st_obj\read.obj	__read
+d3d.vd	1000f631	vdcrt_lseek	154	rebuilt	identical	LIBC.LIB:build\intel\st_obj\lseek.obj	__lseek
+d3d.vd	1000f6cb	vdcrt_ioinit	427	rebuilt	identical	LIBC.LIB:build\intel\st_obj\ioinit.obj	__ioinit
+d3d.vd	1000f876	vdcrt_ioterm	35	rebuilt	identical	LIBC.LIB:build\intel\st_obj\ioinit.obj	__ioterm
+d3d.vd	1000f8a0	vdcrt_memmove	664	rebuilt	identical	LIBC.LIB:build\intel\st_obj\memmove.obj	_memmove
+d3d.vd	1000fbe0	vdcrt_memcpy	664	rebuilt	identical	LIBC.LIB:build\intel\st_obj\memcpy.obj	_memcpy
+d3d.vd	1000ff15	vdcrt_free	105	rebuilt	identical	LIBC.LIB:build\intel\st_obj\free.obj	_free
+d3d.vd	1000ff7e	vdcrt_setdefaultprecision	18	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fp8.obj	__setdefaultprecision
+d3d.vd	1000ff90	vdcrt_ms_p5_test_fdiv	62	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\testfdiv.obj	__ms_p5_test_fdiv
+d3d.vd	1000ffce	vdcrt_ms_p5_mp_test_fdiv	41	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\testfdiv.obj	__ms_p5_mp_test_fdiv
+d3d.vd	1000fff7	vdcrt_forcdecpt	90	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__forcdecpt
+d3d.vd	10010051	vdcrt_cropzeros	78	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__cropzeros
+d3d.vd	1001009f	vdcrt_positive	24	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__positive
+d3d.vd	100100b7	vdcrt_fassign	62	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__fassign
+d3d.vd	100100f5	vdcrt_cftoe	260	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__cftoe
+d3d.vd	100101f9	vdcrt_cftof	222	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__cftof
+d3d.vd	100102d7	vdcrt_cftog	155	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__cftog
+d3d.vd	10010372	vdcrt_cftoe_g	39	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__cftoe_g
+d3d.vd	10010399	vdcrt_cftof_g	35	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__cftof_g
+d3d.vd	100103bc	vdcrt_cfltcvt	81	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__cfltcvt
+d3d.vd	1001040d	vdcrt_shift	37	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cvt.obj	__shift
+d3d.vd	10010432	vdcrt_malloc	18	rebuilt	identical	LIBC.LIB:build\intel\st_obj\malloc.obj	_malloc
+d3d.vd	10010444	vdcrt_nh_malloc	44	rebuilt	identical	LIBC.LIB:build\intel\st_obj\malloc.obj	__nh_malloc
+d3d.vd	10010470	vdcrt_heap_alloc	116	rebuilt	identical	LIBC.LIB:build\intel\st_obj\malloc.obj	__heap_alloc
+d3d.vd	100104e4	vdcrt_GetLinkerVersion	45	rebuilt	identical	LIBC.LIB:build\intel\st_obj\heapinit.obj	__GetLinkerVersion
+d3d.vd	10010511	vdcrt_heap_select	328	rebuilt	identical	LIBC.LIB:build\intel\st_obj\heapinit.obj	___heap_select
+d3d.vd	10010659	vdcrt_heap_init	93	rebuilt	identical	LIBC.LIB:build\intel\st_obj\heapinit.obj	__heap_init
+d3d.vd	100106b6	vdcrt_heap_term	168	rebuilt	identical	LIBC.LIB:build\intel\st_obj\heapinit.obj	__heap_term
+d3d.vd	1001075e	vdcrt_setenvp	185	rebuilt	identical	LIBC.LIB:build\intel\st_obj\stdenvp.obj	__setenvp
+d3d.vd	10010817	vdcrt_setargv	153	rebuilt	identical	LIBC.LIB:build\intel\st_obj\stdargv.obj	__setargv
+d3d.vd	100108b0	vdcrt_parse_cmdline	436	rebuilt	identical	LIBC.LIB:build\intel\st_obj\stdargv.obj	_parse_cmdline
+d3d.vd	10010a64	vdcrt_GetEnvironmentStringsA	306	rebuilt	identical	LIBC.LIB:build\intel\st_obj\a_env.obj	___crtGetEnvironmentStringsA
+d3d.vd	10010b96	vdcrt_FF_MSGBANNER	57	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crt0msg.obj	__FF_MSGBANNER
+d3d.vd	10010bcf	vdcrt_NMSG_WRITE	339	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crt0msg.obj	__NMSG_WRITE
+d3d.vd	10010d22	vdcrt_realloc	672	rebuilt	identical	LIBC.LIB:build\intel\st_obj\realloc.obj	_realloc
+d3d.vd	10010fc2	vdcrt_msize	97	rebuilt	identical	LIBC.LIB:build\intel\st_obj\msize.obj	__msize
+d3d.vd	10011023	vdcrt_commit	87	rebuilt	identical	LIBC.LIB:build\intel\st_obj\commit.obj	__commit
+d3d.vd	1001107a	vdcrt_calloc	177	rebuilt	identical	LIBC.LIB:build\intel\st_obj\calloc.obj	_calloc
+d3d.vd	10011190	vdcrt_strcmp	129	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strcmp.obj	_strcmp
+d3d.vd	10011214	FUN_10011214	155	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	___InternalCxxFrameHandler
+d3d.vd	100112af	FUN_100112af	423	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?FindHandler@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@EH1@Z
+d3d.vd	10011456	FUN_10011456	168	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?FindHandlerForForeignException@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@HH1@Z
+d3d.vd	100114fe	FUN_100114fe	93	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?TypeMatch@@YAHPBU_s_HandlerType@@PBU_s_CatchableType@@PBU_s_ThrowInfo@@@Z
+d3d.vd	1001155b	FUN_1001155b	132	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	___FrameUnwindToState
+d3d.vd	1001160f	FUN_1001160f	123	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?CatchIt@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@PBU_s_HandlerType@@PBU_s_CatchableType@@PBU_s_TryBlockMapEntry@@H1E@Z
+d3d.vd	1001168a	FUN_1001168a	156	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?CallCatchBlock@@YAPAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PBU_s_FuncInfo@@PAXHK@Z
+d3d.vd	10011726	FUN_10011726	10	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+d3d.vd	10011730	FUN_10011730	24	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+d3d.vd	10011748	FUN_10011748	8	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+d3d.vd	10011750	FUN_10011750	70	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+d3d.vd	10011796	FUN_10011796	42	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?ExFilterRethrow@@YAHPAU_EXCEPTION_POINTERS@@@Z
+d3d.vd	100117c0	FUN_100117c0	440	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?BuildCatchObject@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PBU_s_HandlerType@@PBU_s_CatchableType@@@Z
+d3d.vd	10011978	FUN_10011978	4	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+d3d.vd	1001197c	FUN_1001197c	8	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+d3d.vd	10011984	FUN_10011984	86	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?_DestructExceptionObject@@YAXPAUEHExceptionRecord@@E@Z
+d3d.vd	100119da	FUN_100119da	9	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+d3d.vd	100119e3	FUN_100119e3	8	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	
+d3d.vd	100119eb	FUN_100119eb	35	kept original	identical	LIBC.LIB:build\intel\st_obj\frame.obj	?AdjustPointer@@YAPAXPAXABUPMD@@@Z
+d3d.vd	10011a10	__CallSettingFrame@12	76	kept original	identical	LIBC.LIB:build\intel\st_obj\lowhelpr.obj	__CallSettingFrame@12
+d3d.vd	10011a5c	FUN_10011a5c	79	kept original	identical	LIBC.LIB:build\intel\st_obj\hooks.obj	?terminate@@YAXXZ
+d3d.vd	10011ab2	FUN_10011ab2	79	kept original	identical	LIBC.LIB:build\intel\st_obj\hooks.obj	?_inconsistency@@YAXXZ
+d3d.vd	10011b08	vdcrt_dosmaperr	103	rebuilt	identical	LIBC.LIB:build\intel\st_obj\dosmap.obj	__dosmaperr
+d3d.vd	10011b6f	vdcrt_free_osfhnd	122	rebuilt	identical	LIBC.LIB:build\intel\st_obj\osfinfo.obj	__free_osfhnd
+d3d.vd	10011be9	vdcrt_get_osfhandle	61	rebuilt	identical	LIBC.LIB:build\intel\st_obj\osfinfo.obj	__get_osfhandle
+d3d.vd	10011c26	vdcrt_sbh_heap_init	72	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___sbh_heap_init
+d3d.vd	10011c6e	vdcrt_sbh_find_block	43	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___sbh_find_block
+d3d.vd	10011c99	vdcrt_sbh_free_block	809	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___sbh_free_block
+d3d.vd	10011fc2	vdcrt_sbh_alloc_block	777	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___sbh_alloc_block
+d3d.vd	100122cb	vdcrt_sbh_alloc_new_region	177	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___sbh_alloc_new_region
+d3d.vd	1001237c	vdcrt_sbh_alloc_new_group	251	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___sbh_alloc_new_group
+d3d.vd	10012477	vdcrt_sbh_resize_block	758	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___sbh_resize_block
+d3d.vd	1001276d	vdcrt_old_sbh_new_region	324	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_new_region
+d3d.vd	100128b1	vdcrt_old_sbh_release_region	86	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_release_region
+d3d.vd	10012907	vdcrt_old_sbh_decommit_pages	194	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_decommit_pages
+d3d.vd	100129c9	vdcrt_old_sbh_find_block	87	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_find_block
+d3d.vd	10012a20	vdcrt_old_sbh_free_block	69	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_free_block
+d3d.vd	10012a65	vdcrt_old_sbh_alloc_block	520	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_alloc_block
+d3d.vd	10012c6d	vdcrt_old_sbh_alloc_block_from_page	292	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_alloc_block_from_page
+d3d.vd	10012d91	vdcrt_old_sbh_resize_block	169	rebuilt	identical	LIBC.LIB:build\intel\st_obj\sbheap.obj	___old_sbh_resize_block
+d3d.vd	10012e3a	vdcrt_control87	53	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\ieee87.obj	__control87
+d3d.vd	10012e6f	vdcrt_controlfp	22	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\ieee87.obj	__controlfp
+d3d.vd	10012e85	vdcrt_abstract_cw	146	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\ieee87.obj	__abstract_cw
+d3d.vd	10012f17	vdcrt_hw_cw	137	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\ieee87.obj	__hw_cw
+d3d.vd	10012fa0	vdcrt_isctype	117	rebuilt	identical	LIBC.LIB:build\intel\st_obj\isctype.obj	__isctype
+d3d.vd	10013015	vdcrt_tolower	203	rebuilt	identical	LIBC.LIB:build\intel\st_obj\tolower.obj	_tolower
+d3d.vd	100130e0	vdcrt_ZeroTail	73	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__ZeroTail
+d3d.vd	10013129	vdcrt_IncMan	86	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__IncMan
+d3d.vd	1001317f	vdcrt_RoundMan	140	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__RoundMan
+d3d.vd	1001320b	vdcrt_CopyMan	27	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__CopyMan
+d3d.vd	10013226	vdcrt_ZeroMan	12	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__FillZeroMan
+d3d.vd	10013232	vdcrt_IsZeroMan	27	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__IsZeroMan
+d3d.vd	1001324d	vdcrt_ShrMan	141	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__ShrMan
+d3d.vd	100132da	vdcrt_ld12cvt	364	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__ld12cvt
+d3d.vd	10013446	vdcrt_ld12tod	22	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__ld12tod
+d3d.vd	1001345c	vdcrt_ld12tof	22	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__ld12tof
+d3d.vd	10013472	vdcrt_atodbl	45	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__atodbl
+d3d.vd	1001349f	vdcrt_atoflt	45	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\intrncvt.obj	__atoflt
+d3d.vd	100134d0	vdcrt_strcpy	7	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strcat.obj	_strcpy
+d3d.vd	100134e0	vdcrt_strcat	224	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strcat.obj	_strcat
+d3d.vd	100135c0	vdcrt_fptostr	119	rebuilt	identical	LIBC.LIB:build\intel\st_obj\_fptostr.obj	__fptostr
+d3d.vd	10013637	vdcrt_fltout	100	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cfout.obj	__fltout
+d3d.vd	1001369b	vdcrt_dtold	182	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\cfout.obj	___dtold
+d3d.vd	10013760	vdcrt_memset	88	rebuilt	identical	LIBC.LIB:build\intel\st_obj\memset.obj	_memset
+d3d.vd	100137b8	FUN_100137b8	9	kept original	identical	LIBC.LIB:build\intel\st_obj\crt0fp.obj	__fptrap
+d3d.vd	100137c1	vdcrt_callnewh	27	rebuilt	identical	LIBC.LIB:build\intel\st_obj\handler.obj	__callnewh
+d3d.vd	100137dc	vdcrt_strtol	23	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strtol.obj	_strtol
+d3d.vd	100137f3	vdcrt_strtoxl	520	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strtol.obj	_strtoxl
+d3d.vd	10013a10	vdcrt_strchr	193	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strchr.obj	_strchr
+d3d.vd	10013ad0	vdcrt_strstr	128	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strstr.obj	_strstr
+d3d.vd	10013b50	vdcrt_strncmp	56	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strncmp.obj	_strncmp
+d3d.vd	10013b90	vdcrt_chkstk	47	rebuilt	identical	LIBC.LIB:build\intel\st_obj\chkstk.obj	__alloca_probe
+d3d.vd	10013bbf	vdcrt_setmbcp	409	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbctype.obj	__setmbcp
+d3d.vd	10013d58	vdcrt_getSystemCP	74	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbctype.obj	_getSystemCP
+d3d.vd	10013da2	vdcrt_CPtoLCID	51	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbctype.obj	_CPtoLCID
+d3d.vd	10013dd5	vdcrt_setSBCS	41	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbctype.obj	_setSBCS
+d3d.vd	10013dfe	vdcrt_setSBUpLow	389	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbctype.obj	_setSBUpLow
+d3d.vd	10013f83	vdcrt_initmbctable	28	rebuilt	identical	LIBC.LIB:build\intel\st_obj\mbctype.obj	___initmbctable
+d3d.vd	10013f9f	vdcrt_MessageBoxA	137	rebuilt	identical	LIBC.LIB:build\intel\st_obj\crtmbox.obj	___crtMessageBoxA
+d3d.vd	10014030	vdcrt_strncpy	254	rebuilt	identical	LIBC.LIB:build\intel\st_obj\strncpy.obj	_strncpy
+d3d.vd	1001412e	vdcrt_fclose	86	rebuilt	identical	LIBC.LIB:build\intel\st_obj\fclose.obj	_fclose
+d3d.vd	10014184	FUN_10014184	70	kept original	identical	LIBC.LIB:build\intel\st_obj\unhandld.obj	?__CxxUnhandledExceptionFilter@@YGJPAU_EXCEPTION_POINTERS@@@Z
+d3d.vd	100141ca	FUN_100141ca	17	kept original	identical	LIBC.LIB:build\intel\st_obj\unhandld.obj	?__CxxSetUnhandledExceptionFilter@@YAXXZ
+d3d.vd	100141db	FUN_100141db	13	kept original	identical	LIBC.LIB:build\intel\st_obj\unhandld.obj	?__CxxRestoreUnhandledExceptionFilter@@YAXXZ
+d3d.vd	100141e8	FUN_100141e8	28	kept original	identical	LIBC.LIB:build\intel\st_obj\validate.obj	?_ValidateRead@@YAHPBXI@Z
+d3d.vd	10014204	FUN_10014204	28	kept original	identical	LIBC.LIB:build\intel\st_obj\validate.obj	?_ValidateWrite@@YAHPAXI@Z
+d3d.vd	10014220	FUN_10014220	24	kept original	identical	LIBC.LIB:build\intel\st_obj\validate.obj	?_ValidateExecute@@YAHP6GHXZ@Z
+d3d.vd	10014238	FUN_10014238	23	kept original	identical	LIBC.LIB:build\intel\st_obj\abort.obj	_abort
+d3d.vd	1001424f	vdcrt_GetStringTypeA	318	rebuilt	identical	LIBC.LIB:build\intel\st_obj\a_str.obj	___crtGetStringTypeA
+d3d.vd	10014398	vdcrt_LCMapStringA	511	rebuilt	identical	LIBC.LIB:build\intel\st_obj\a_map.obj	___crtLCMapStringA
+d3d.vd	100145bc	vdcrt_strncnt	43	rebuilt	identical	LIBC.LIB:build\intel\st_obj\a_map.obj	_strncnt
+d3d.vd	100145e7	vdcrt_addl	33	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\mantold.obj	___addl
+d3d.vd	10014608	vdcrt_add_12	94	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\mantold.obj	___add_12
+d3d.vd	10014666	vdcrt_shl_12	46	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\mantold.obj	___shl_12
+d3d.vd	10014694	vdcrt_shr_12	45	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\mantold.obj	___shr_12
+d3d.vd	100146c1	vdcrt_mtold12	199	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\mantold.obj	___mtold12
+d3d.vd	10014788	vdcrt_strgtold12	1185	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\strgtold.obj	___strgtold12
+d3d.vd	10014c59	vdcrt_I10_OUTPUT	659	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\x10fout.obj	_$I10_OUTPUT
+d3d.vd	10014eec	vdcrt_toupper	204	rebuilt	identical	LIBC.LIB:build\intel\st_obj\toupper.obj	_toupper
+d3d.vd	10014fb8	vdcrt_freebuf	43	rebuilt	identical	LIBC.LIB:build\intel\st_obj\_freebuf.obj	__freebuf
+d3d.vd	10014fe3	FUN_10014fe3	301	kept original	identical	LIBC.LIB:build\intel\st_obj\winsig.obj	_raise
+d3d.vd	10015110	FUN_10015110	69	kept original	identical	LIBC.LIB:build\intel\st_obj\winsig.obj	_siglookup
+d3d.vd	10015155	vdcrt_ld12mul	544	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\tenpow.obj	___ld12mul
+d3d.vd	10015375	vdcrt_multtenpow12	124	rebuilt	identical	LIBC.LIB:..\build\intel\st_obj\tenpow.obj	___multtenpow12
+d3d.vd	100160d0	RtlUnwind	6	kept original	identical	LIBC.LIB:build\intel\st_obj\drivemap.obj	__getdrives
+d3d.vd	100160d6	vdcrt_itoa	45	rebuilt	identical	LIBC.LIB:build\intel\st_obj\xtoa.obj	__itoa
+d3d.vd	10016103	vdcrt_xtoa	92	rebuilt	identical	LIBC.LIB:build\intel\st_obj\xtoa.obj	_xtoa
+d3d.vd	10016160	vdcrt_aulldiv	104	rebuilt	identical	LIBC.LIB:build\intel\st_obj\ulldiv.obj	__aulldiv
+d3d.vd	100161d0	vdcrt_aullrem	117	rebuilt	identical	LIBC.LIB:build\intel\st_obj\ullrem.obj	__aullrem
+d3d.vd	10016262	FUN_10016262	10	kept original	not-found		
+d3d.vd	10016286	FUN_10016286	10	kept original	not-found		
+d3d.vd	1001629a	FUN_1001629a	10	kept original	not-found		
+d3d.vd	100162ac	FUN_100162ac	10	kept original	not-found		

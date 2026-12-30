@@ -1,0 +1,81 @@
+addr	name	verified_by	notes
+00438580	JpegCodec_Load	both	thiscall; menu loads 30 jpgs through it; test_jpeg_codec_load (7 files x opts variants, missing file)
+00438730	JpegCodec_Save	selftest	thiscall; 24-bit and clone+convert paths, file bytes compared
+004387e0	JpegCodec_ctor	selftest	thiscall
+00439b20	JpegGetPixels	both	cdecl getter
+00439b30	JpegGetWidth	both	cdecl getter
+00439b40	JpegGetHeight	both	cdecl getter
+00439b50	JpegGetBpp	both	cdecl getter
+00439b60	JpegGetBits	both	cdecl getter
+00439b70	JpegGetScale	both	cdecl getter
+00439b80	JpegGetWarnings	both	cdecl getter
+00439b90	JpegDecodeMem	both	cdecl; libjpeg 6a glue via ORIG, setjmp bridge (imgb_setjmp3); modes 0/1/2, truncated, error longjmp paths
+00439e70	JpegWriteFile	selftest	cdecl; libjpeg compress glue, output files compared
+00438800	NeuQuant_srand	selftest	cdecl
+00438810	NeuQuant_rand	selftest	cdecl; LCG with own seed 0x4846E0
+004388f0	NeuQuant_initnet	selftest	cdecl
+00438960	NeuQuant_unbiasnet	selftest	cdecl
+00438990	NeuQuant_writecolourmap	selftest	cdecl
+004389c0	NeuQuant_inxbuild	selftest	cdecl
+00438ad0	NeuQuant_inxsearch	selftest	cdecl; 60k random queries
+00438bd0	NeuQuant_learn	selftest	cdecl; all prime-step branches + empty-sample return value
+00438840	NeuQuant_QuantizeImage	selftest	cdecl; 24->8 bit (called by 0x429A70 for format 8)
+00439020	Remap_ToPalette	selftest	cdecl; Morton-sorted palette search, dither, random alpha
+004393f0	Remap_ImageToPalette	selftest	cdecl; mip chain, format 0x0B
+00435750	TgaCodec_Load	both	thiscall; menu pointer tgas; types 1/2/9/10, 8/16/24/32 bit, 64K chunking quirks kept
+00435ff0	TgaCodec_Save	selftest	returns 0
+00436000	TgaCodec_ctor	selftest	thiscall
+00436020	Pcx_Decode8	selftest	thiscall on header
+00436120	Pcx_Decode24	selftest	thiscall on header
+004362b0	PcxCodec_Load	selftest	thiscall
+004363d0	PcxCodec_Save	selftest	returns 0
+004363e0	PcxCodec_ctor	selftest	thiscall
+00434350	Ppm_Parse	selftest	cdecl; incremental P3/P6 tokenizer, fed in random pieces
+004348f0	PpmCodec_Load	selftest	thiscall
+00434d30	PpmCodec_ctor	selftest	thiscall
+00437b50	ImageCodec_sdtor	selftest	thiscall; base codec scalar deleting dtor
+00434330	BmpCodec_ctor	selftest	thiscall
+00435730	IffCodec_ctor	selftest	thiscall
+00436840	CelCodec_ctor	selftest	thiscall
+00436e10	XbmCodec_ctor	selftest	thiscall (codec never registered)
+00436e60	XpmCodec_ctor	selftest	thiscall (never registered)
+00436eb0	XwdCodec_ctor	selftest	thiscall (never registered)
+00437b30	RasCodec_ctor	selftest	thiscall
+00437d50	PngCodec_ctor	selftest	thiscall
+00437d80	GifCodec_ctor	selftest	thiscall
+00435720	ImageCodec_Unsupported	selftest	IFF Save (return 0)
+00436e00	ImageCodec_Unsupported	selftest	XBM Save
+00436e30	ImageCodec_Unsupported	selftest	XPM Load placeholder
+00436e50	ImageCodec_Unsupported	selftest	XPM Save
+00436e80	ImageCodec_Unsupported	selftest	XWD Load placeholder
+00436ea0	ImageCodec_Unsupported	selftest	XWD Save
+00437d40	ImageCodec_Unsupported	selftest	PNG Save
+00437d70	ImageCodec_Unsupported	selftest	GIF Save
+004394e0	Zip_Compress	selftest	cdecl wrapper over compress2 (0x439FD0)
+0043951c	Zip_Uncompress	both	cdecl wrapper over uncompress (0x43A0E0); used by the ar.dat reader
+00439560	PngGetPixels	selftest	cdecl getter
+00439570	PngGetWidth	selftest	cdecl getter
+00439580	PngGetHeight	selftest	cdecl getter
+00439590	PngGetBpp	selftest	cdecl getter
+004395a0	PngGetBits	selftest	cdecl getter
+004395b0	PngGetWarnings	selftest	cdecl getter
+00439ad0	Png_ReadMem	selftest	libpng read callback
+00439b10	Png_Warning	selftest	libpng warning callback
+00437440	Ras_ReadRle	selftest	cdecl; Sun RLE with carried run state; arg slot doubles as read buffer
+00437560	Ras_ExpandBits	selftest	cdecl
+004375a0	Ras_ReadBE32	selftest	cdecl
+00437640	Ras_SwapRB	selftest	cdecl
+00437a70	Ras_WriteBE32	selftest	cdecl; real CRT fstream on a temp file + failed stream
+00437da0	Gif_ReadLE16	selftest	cdecl
+00437de0	Gif_ReadSubBlock	selftest	cdecl; length byte read into the stream arg slot (kept)
+00437e40	Gif_DecodeLZW	selftest	cdecl; test LZW encoder, clears, truncation, corruption; uninit min-code-size on failed read -> 0 (deviation)
+004395c0	PngDecodeMem	selftest	cdecl; synthetic PNGs (grey/rgb/rgba/palette+tRNS/16-bit/gAMA, bg+gamma opts, corrupt IDAT); bg index/gray and pre-alloc row pointer zeroed (deviation, uninit in original)
+00437b70	PngCodec_Load	selftest	thiscall ret 0xC; imgb_cmp_codec_load with/without opts, missing file
+00434aa0	Ppm_Save	selftest	thiscall ret 0xC; files compared byte for byte (24-bit direct, 8/15/16/32 via clone+convert, rejects)
+004366c0	Cel_Save	selftest	thiscall ret 0xC; files compared (grey direct, clone+convert, rejects); writes npixels bytes only (kept)
+00438160	GifCodec_Load	selftest	thiscall ret 0xC; synthetic GIFs (global/local tables, extensions, 2 images, no image, bad header, zero size, truncated LZW)
+00436400	Cel_Load	selftest	thiscall ret 0xC; KiSS 8/4/2-bit + old 4-bit cels, truncated; operator new redirected (3x, pattern) because the 4-bit path overflows the pixel buffer (kept)
+00437670	Ras_Save	selftest	thiscall ret 0xC; files compared (grey ramp map, palette map, 24-bit, clone+convert, height 0); always returns 0 (kept)
+00436ed0	Ras_Load	selftest	thiscall ret 0xC; 16 synthetic rasters (depth 1/8/24/32, types 0-3 incl. byte-encoded, maps none/RGB/raw, bad headers, truncated); operator new redirected (depth 1 -> 0-byte buffer overflow, format 9 never written: kept)
+00434d50	Iff_Load	selftest	thiscall ret 0xC; 28 synthetic ILBMs (1-9/24 planes, ByteRun1 incl. 0x80 no-ops/truncated, EHB, HAM6, HAM8, CMAP >256, stale/NULL palette, chunk order errors) + alloc-size sequence; operator new redirected (3x, pattern): kept palette overflows, EHB halves entries 32-63, HAM8 green keeps red low bits
+00436860	Xbm_Load	selftest	thiscall ret 0xC; always fails in the original (atoi on the last char of "_width"/"_height" -> 0): text/NUL-line/restart-bug/chunked files compared; unreachable decoder tested with CRT atoi 0x4673C9 JMP-stubbed and files ending at the 0x skip (pixel reads at EOF, so the kept read((void*)c,1) bug never writes)

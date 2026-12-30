@@ -1,0 +1,54 @@
+# The game, the compilers and everything that is built stay out of the repository.
+
+# The game, disc images, compilers and anything made from them
+/disc.iso
+/original_extracted/
+# the driver's logo, made by tools/setup.py
+/matching/vdlogo.h
+*.iso
+*.mdf
+*.mds
+*.exe
+*.dll
+*.EXE
+*.DLL
+*.LIB
+*.lib
+*.vd
+/ar.*
+
+# Screenshots and traces of the checkpoints
+/compare/
+
+# Build output
+/build*/
+/status/build/
+/status/build.out
+/status/build.time
+*.obj
+*.cod
+*.o
+*.a
+
+# Ghidra's project and what it exports from the original programs (tools/ghidra makes them again); the tables stay
+/analysis/ghidra_proj/
+/analysis/export*/**/*.c
+/analysis/export_d3d/*.asm
+/analysis/*.log
+/analysis/export*/*.log
+/analysis/*.err
+/analysis/ar_bin.snapshot
+/analysis/ar_bin.analyze.json
+/analysis/procedures.json
+
+# Leftovers of experiments
+/matching/.work/
+/build*.log
+/f[0-9]c[0-9].log
+/dm.lst
+/pos
+/unsigned char*
+*.orig
+
+__pycache__/
+.DS_Store

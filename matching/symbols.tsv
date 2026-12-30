@@ -1,0 +1,2139 @@
+# Decorated names in the matching objects -> the original's address (ar.bin), for tools/matching/cmpfn.py's
+# relocation check. Columns: name, address (hex), what it is.
+??GVec3@@QBE?AU0@ABU0@@Z	401C90	Vec3::operator-(const Vec3 &) const
+??0Vec3@@QAE@XZ	409470	Vec3::Vec3() (out-of-line copy for the EH vector constructor)
+??1Vec3@@QAE@XZ	409480	Vec3::~Vec3() (out-of-line copy)
+?g_section_count@@3HA	47B5AC	g_section_count
+?g_route@@3PAUTrackPoint@@A	49E298	g_route
+__ftol	466A3C	runtime: float to int
+??_L@YGXPAXIHP6EX0@Z1@Z	466BA0	runtime: eh vector constructor iterator
+??_M@YGXPAXIHP6EX0@Z@Z	466C22	runtime: eh vector destructor iterator
+?TrackDist@TrafficCar@@QAEMPBUVec3@@@Z	4122F0	TrafficCar::TrackDist
+__except_list	0	thread information block: exception list (fs:0)
+??HVec3@@QBE?AU0@ABU0@@Z	401C60	Vec3::operator+(const Vec3 &) const
+??DVec3@@QBE?AU0@M@Z	401CC0	Vec3::operator*(float) const
+?LenSq@@YAMABUVec3@@@Z	401CF0	LenSq (cdecl)
+?PhysicsStep@Car@@QAEXMMMH@Z	402F20	Car::PhysicsStep
+?Car_SetEnvMap@@YAHHPAUCarSpec@@PAX@Z	408210	Car_SetEnvMap (cdecl)
+?Set@Vec3@@QAEXABU1@@Z	409390	Vec3::Set(const Vec3 &)
+??XVec3@@QAEXM@Z	409560	Vec3::operator*=(float)
+?Cross@@YA?AUVec3@@ABU1@0@Z	409640	Cross (cdecl)
+?SetScale@Matrix@@QAEXMMM@Z	409830	Matrix::SetScale
+??DVec3@@QBE?AU0@ABUMatrix@@@Z	4099D0	Vec3::operator*(const Matrix &) const
+?GroundHeight@@YAMMM@Z	4101B0	GroundHeight (cdecl)
+?SideDelta@@YAMPBUVec3@@00@Z	411FB0	SideDelta (cdecl)
+?UpdateDist@TrafficCar@@QAEMXZ	412960	TrafficCar::UpdateDist
+?LinePosAt@TrafficCar@@QAE?AUVec3@@MH@Z	412980	TrafficCar::LinePosAt
+?PointAt@TrafficCar@@QAEHM@Z	412B50	TrafficCar::PointAt
+?SectionAt@TrafficCar@@QAEHM@Z	412C20	TrafficCar::SectionAt
+?Recycle@TrafficCar@@QAEXXZ	412CF0	TrafficCar::Recycle
+?UpdateIndicators@TrafficCar@@QAEXXZ	412FE0	TrafficCar::UpdateIndicators
+?KeyDrive@TrafficCar@@QAEXPAUKeyboard@@@Z	414FB0	TrafficCar::KeyDrive
+?ResetControls@TrafficCar@@QAEXXZ	415550	TrafficCar::ResetControls
+?Fe_GetDetail@@YAHXZ	422D00	Fe_GetDetail (front end: detail level)
+?AttachTo@Node@@QAEHPAU1@@Z	45B480	Node::AttachTo
+?Detach@Node@@QAEHXZ	45B4F0	Node::Detach
+?FromEuler@@YA?AUMatrix@@MMM@Z	45E0E0	FromEuler (cdecl)
+?Update@TrafficCar@@QAEXPAUKeyboard@@HPAUNode@@M@Z	4130C0	TrafficCar::Update
+?g_frame_no@@3HA	5B4B8C	g_frame_no (race frame counter)
+?g_track_count@@3HA	5B4B94	g_track_count
+?g_race_scene@@3PAUNode@@A	5B4BE0	g_race_scene
+?g_cur_computer@@3HA	5B4BE8	g_cur_computer
+??0Matrix@@QAE@ABU0@@Z	45EF30	Matrix::Matrix(const Matrix &) (engine)
+??1Matrix@@QAE@XZ	409480	Matrix::~Matrix() (empty; the linker folded the empty destructors into one)
+??1Ray@@QAE@XZ	409480	Ray::~Ray() (empty; folded)
+??XVec3@@QAEXABUMatrix@@@Z	409590	Vec3::operator*=(const Matrix &) (point times matrix)
+?HitDist@Ray@@QAEMXZ	461450	Ray::HitDist (|hit - org|)
+?HitFace@Ray@@QAEHPBUMeshFace@@@Z	460E20	Ray::HitFace
+?HitSphere@Ray@@QAEHPBUSphere@@@Z	460CE0	Ray::HitSphere
+?InverseOf@@YA?AUMatrix@@ABU1@@Z	45E7D0	InverseOf (cdecl, returns a Matrix)
+?Mul3@Matrix@@QAEXABU1@@Z	45B830	Matrix::Mul3 (rotation part times another's)
+?Mul3@NodeMatrix@@QAEXABU1@@Z	45B830	NodeMatrix::Mul3 (nodes3dge.cpp's name for it)
+?Set@Vec3@@QAEAAU1@MMM@Z	409490	Vec3::Set(float, float, float) (returns *this)
+??0Vec2@@QAE@XZ	409470	Vec2::Vec2() (out-of-line copy for the EH vector constructor)
+??1Vec2@@QAE@XZ	409480	Vec2::~Vec2() (empty; folded)
+??1Color@@QAE@XZ	409480	Color::~Color() (empty; folded)
+?ScaleMatrix@@YA?AUMatrix@@MMM@Z	409890	ScaleMatrix(float, float, float)
+?TranslationMatrix@@YA?AUMatrix@@MMM@Z	409910	TranslationMatrix(float, float, float)
+?IdentityMatrix@@YA?AUMatrix@@XZ	4099A0	IdentityMatrix()
+_seed	47B4E8	the game's random seed (intro.cpp, static)
+?ScreenDir@@YAPAUVec3@@PAU1@PBUViewport@@PBUNode@@HH@Z	460BA0	ScreenDir (camera-space direction through a screen point)
+?FromScreen@Ray@@QAEXPBUViewport@@PBUNode@@HH@Z	460BF0	Ray::FromScreen
+_atexit	466AD0	atexit (CRT)
+pick.cpp:_$E4	460B20	pick.cpp: dynamic initialiser of the first global object (construct, then register the destructor)
+pick.cpp:_$E1	460B30	pick.cpp: first global object's constructor call (empty)
+pick.cpp:_$E3	460B40	pick.cpp: atexit registration of the first object's destructor
+pick.cpp:_$E2	460B50	pick.cpp: first global object's destructor call (empty)
+pick.cpp:_$E9	460B60	pick.cpp: dynamic initialiser of the second global object
+pick.cpp:_$E6	460B70	pick.cpp: second global object's constructor call (empty)
+pick.cpp:_$E8	460B80	pick.cpp: atexit registration of the second object's destructor
+pick.cpp:_$E7	460B90	pick.cpp: second global object's destructor call (empty)
+?g_software@@3HA	5B4BA0	g_software (1 = software renderer)
+?g_placing_recs@@3PAURankRec@@A	5B41D8	g_placing_recs (race position records)
+?g_sorted_pointers@@3PAPAURankRec@@A	5B3A98	g_sorted_pointers (sorted order)
+?g_rank_tmp@@3PAPAURankRec@@A	47F8DC	g_rank_tmp (scratch array pointer)
+?g_place_order@@3PAHA	5B4158	g_place_order (car index per position)
+?g_track_length@@3MA	5B4C08	g_track_length
+?RankSort@@YAXXZ	411AF0	RankSort (radix sort of the race positions)
+??0Node@@QAE@XZ	45B330	Node::Node
+?g_duel@@3HA	5B4B6C	g_duel
+?g_duel_player_car@@3HA	5B4B74	g_duel_player_car
+?g_chaos_seed@@3MA	47B5B0	g_chaos_seed (random numbers of the track, scenery, traffic and rain)
+_rand	466A1B	rand (CRT)
+__CIfmod	466DFA	fmod (CRT intrinsic form)
+?ProjectXZ@@YA?AUVec3@@PBU1@00@Z	4100C0	ProjectXZ
+?g_traffic_level@@3HA	5B4B9C	g_traffic_level
+?g_racers@@3PAPAUTrafficCar@@A	5B3F2C	g_racers (TrafficCar *[32])
+?Race_Rand@@YAHXZ	40BB40	Race_Rand
+?ControlDigital@TrafficCar@@QAEXMMMM@Z	4148D0	TrafficCar::ControlDigital (keyboard controller)
+?Play@Sound@@QAEHXZ	42DDA0	Sound::Play (ALIBI)
+?SetVolume@Sound@@QAEXM@Z	42E220	Sound::SetVolume
+?SetLoop@Sound@@QAEXH@Z	42E2D0	Sound::SetLoop
+?SetFrequency@Sound@@QAEXH@Z	42E3A0	Sound::SetFrequency
+?IsPlaying@Sound@@QAEHXZ	42E460	Sound::IsPlaying
+?g_player_wrecked@@3HA	5B4B84	g_player_wrecked
+?g_offroad@@3HA	5B4B78	g_offroad
+?g_player_car@@3HA	5B4B70	g_player_car (car model)
+?Value1@GameConfig@@QBEMXZ	428200	GameConfig::Value1
+?Value2@GameConfig@@QBEMXZ	428210	GameConfig::Value2
+?Value4@GameConfig@@QBEMXZ	428230	GameConfig::Value4
+?Value5@GameConfig@@QBEMXZ	428240	GameConfig::Value5
+?GetConfig@@YAPBUGameConfig@@XZ	428260	GetConfig (the game's parameters)
+?GetButtons@Mouse@@QAEIXZ	42EB20	Mouse::GetButtons (ALIBI)
+?GetX@Mouse@@QAEHXZ	42EB50	Mouse::GetX
+?GetX@Joystick@@QAEMXZ	42F5B0	Joystick::GetX (ALIBI)
+?GetY@Joystick@@QAEMXZ	42F5E0	Joystick::GetY
+?Fe_GetInputDevice@@YAHXZ	422CF0	Fe_GetInputDevice
+?g_track_across@@3UVec3@@A	5B3B98	g_track_across
+??_7Scenery@@6B@	475A44	Scenery's vtable
+?UploadAll@TexCache@@QAEXPAUDevice@@@Z	45C950	TexCache::UploadAll
+??1Node@@UAE@XZ	45B460	Node::~Node (virtual form)
+?MidpointAt@@YA?AUVec3@@HM@Z	410C00	MidpointAt
+?TrackAcross@@YA?AUVec3@@XZ	410DF0	TrackAcross
+game.cpp:_$E40	410BC0	game.cpp: dynamic initialiser of g_track_across
+game.cpp:_$E37	410BD0	game.cpp: g_track_across's constructor call (empty)
+game.cpp:_$E39	410BE0	game.cpp: atexit registration of g_track_across's destructor
+game.cpp:_$E38	410BF0	game.cpp: g_track_across's destructor call (empty)
+?g_cur_section@@3HA	5B4BFC	g_cur_section
+??0GVertex@@QAE@XZ	409420	GVertex::GVertex
+??1GVertex@@QAE@XZ	4093D0	GVertex::~GVertex
+_?v@?1??Debug_DrawLaneLines@@YAXPAUDevice@@PAUCameraNode@@PBUMatrix@@@Z@4PAUGVertex@@A	5B4A20	Debug_DrawLaneLines' static GVertex[2]
+_?$S42@?1??Debug_DrawLaneLines@@YAXPAUDevice@@PAUCameraNode@@PBUMatrix@@@Z@4EA	5B42DA	Debug_DrawLaneLines' static-init guard
+game.cpp:_$E43	411AD0	game.cpp: atexit destructor of Debug_DrawLaneLines' static vertices [v]
+?g_avg_camera_history@@3PAUVec3@@A	5B4AA0	Vec3[17] (the camera history; GameMain uses 16)
+?g_floor_lookups@@3PAUVec3@@A	5B3BA8	g_floor_lookups (Vec3[24])
+?LineDistXZ@@YAMPBUVec3@@00@Z	410040	LineDistXZ
+game.cpp:_$E23	40FF80	game.cpp: dynamic initialiser of the Vec3[17] [g_avg_camera_history]
+game.cpp:_$E20	40FF90	game.cpp: its vector constructor call [g_avg_camera_history]
+game.cpp:_$E22	40FFB0	game.cpp: its atexit registration [g_avg_camera_history]
+game.cpp:_$E21	40FFC0	game.cpp: its vector destructor call [g_avg_camera_history]
+game.cpp:_$E28	40FFE0	game.cpp: dynamic initialiser of g_floor_lookups
+game.cpp:_$E25	40FFF0	game.cpp: its vector constructor call [g_floor_lookups]
+game.cpp:_$E27	410010	game.cpp: its atexit registration [g_floor_lookups]
+game.cpp:_$E26	410020	game.cpp: its vector destructor call [g_floor_lookups]
+game.cpp:_$E33	410170	game.cpp: dynamic initialiser of its unknown global
+game.cpp:_$E30	410180	game.cpp: constructor call (empty)
+game.cpp:_$E32	410190	game.cpp: atexit registration
+game.cpp:_$E31	4101A0	game.cpp: destructor call (empty)
+?g_sections@@3PAPAUTrackSection@@A	5B3CC8	g_sections
+??_7LensFlare@@6B@	4751D0	LensFlare's vtable
+??1LensFlare@@UAE@XZ	4011A0	LensFlare::~LensFlare
+??_GLensFlare@@UAEPAXI@Z	401C40	LensFlare's scalar deleting destructor
+??3@YAXPAX@Z	466A02	operator delete (CRT)
+?g_ground_probe@@3HA	489A7C	g_ground_probe
+car.cpp:_$E12	401D30	car.cpp: dynamic initialiser of its unknown global
+car.cpp:_$E9	401D40	car.cpp: constructor call (empty)
+car.cpp:_$E11	401D50	car.cpp: atexit registration
+car.cpp:_$E10	401D60	car.cpp: destructor call (empty)
+?c_str@String@@QBEPBDXZ	45B1F0	String::c_str (ALIBI)
+?g_not_body@@3PAY0BA@DA	47B0C4	g_not_body ("UNDER", "SPOILER")
+_strstr	466B20	strstr (CRT)
+??2@YAPAXI@Z	466A0D	operator new (CRT)
+??0ObjectNode@@QAE@XZ	45CA50	ObjectNode::ObjectNode
+?Instance@ObjectNode@@QAEXPBU1@@Z	45CB90	ObjectNode::Instance
+??0Mesh@@QAE@XZ	45D200	Mesh::Mesh
+?CopyFrom@Mesh@@QAEXPBU1@@Z	45D360	Mesh::CopyFrom
+?ProjectOut@@YA?AUVec3@@ABU1@0@Z	402660	ProjectOut (v without its component along n)
+??1CarLimiter@@QAE@XZ	402220	CarLimiter::~CarLimiter
+??1CarGear@@QAE@XZ	4022B0	CarGear::~CarGear
+??1CarBrake@@QAE@XZ	402470	CarBrake::~CarBrake
+??0WheelMark@@QAE@XZ	409360	WheelMark::WheelMark
+??1WheelMark@@QAE@XZ	409380	WheelMark::~WheelMark
+??_7Wheel@@6B@	475200	Wheel's vtable
+??1Wheel@@UAE@XZ	4025B0	Wheel::~Wheel
+??0CarLimiter@@QAE@XZ	402200	CarLimiter::CarLimiter
+??0CarGear@@QAE@XZ	4022A0	CarGear::CarGear
+??0CarBrake@@QAE@XZ	402450	CarBrake::CarBrake
+??0Wheel@@QAE@XZ	4024D0	Wheel::Wheel
+?g_wheel_dir_flip@@3HA	489A84	g_wheel_dir_flip (set by the physics step)
+?Get@CarBrake@@QAEMXZ	4024C0	CarBrake::Get
+??_7Car@@6B@	475218	Car's vtable
+??0CarHullPoint@@QAE@XZ	409470	CarHullPoint::CarHullPoint() (folded)
+??1CarHullPoint@@QAE@XZ	409480	CarHullPoint::~CarHullPoint() (folded)
+??0CarPart6FE4@@QAE@XZ	402970	CarPart6FE4::CarPart6FE4
+??1CarPart6FE4@@QAE@XZ	402980	CarPart6FE4::~CarPart6FE4
+?g_dbg_target@@3PAUDevice@@A	48996C	g_dbg_target (Begin / Vertex)
+?g_dbg_state_device@@3PAUDevice@@A	489A74	g_dbg_state_device (SetState)
+_?gv@?1??DebugCircle@@YAXH@Z@4UGVertex@@A	489A28	DebugCircle's static GVertex
+_?$S14@?1??DebugCircle@@YAXH@Z@4EA	489968	DebugCircle's static-init guard (bit 0)
+car.cpp:_$E15	402D70	car.cpp: atexit destructor of DebugCircle's static vertex [gv]
+_?ends@?1??DebugVector@@YAXHUVec3@@0@Z@4PAUGVertex@@A	4899B8	DebugVector's static GVertex[2]
+_?$S16@?1??DebugVector@@YAXHUVec3@@0@Z@4EA	489970	DebugVector's static-init guard
+car.cpp:_$E17	402F00	car.cpp: atexit destructor of DebugVector's static vertices [ends]
+??0Material@@QAE@XZ	45BE90	Material::Material
+??1Material@@QAE@XZ	45BEF0	Material::~Material
+?g_cars_material@@3UMaterial@@A	489978	g_cars_material (use unknown)
+car.cpp:_$E21	4048B0	car.cpp: dynamic initialiser of g_cars_material
+car.cpp:_$E18	4048C0	car.cpp: g_cars_material's constructor call
+car.cpp:_$E20	4048D0	car.cpp: atexit registration of g_cars_material's destructor
+car.cpp:_$E19	4048E0	car.cpp: g_cars_material's destructor call
+??6ostream@@QAEAAV0@E@Z	4652A0	runtime: ostream::operator<<(unsigned char) (char goes through it)
+??6ostream@@QAEAAV0@P6AAAV0@AAV0@@Z@Z	409310	ostream::operator<<(manipulator) (the header inline's out-of-line copy)
+??6ostream@@QAEAAV0@PBD@Z	4653E7	runtime: ostream::operator<<(const char *)
+?IsBodyMaterial@@YAHPBUMaterial@@@Z	401E40	IsBodyMaterial
+?ListMaterials@Mesh@@QAEPAPAUMaterial@@XZ	45D960	Mesh::ListMaterials
+?Load@TexCache@@QAEPAUTexture@@PBDH@Z	45C850	TexCache::Load
+?cout@@3Vostream_withassign@@A	5D4560	runtime: cout
+?flush@@YAAAVostream@@AAV1@@Z	409330	flush (the header inline's out-of-line copy)
+??0Loader3DS@@QAE@PBD0@Z	4640F0	Loader3DS::Loader3DS(file, texpath)
+?CalcNormals@Mesh@@QAEXXZ	45D5B0	Mesh::CalcNormals
+?GetObject@SceneLoader@@QAEPAUObjectNode@@H@Z	461630	SceneLoader::GetObject
+?ObjectCount@SceneLoader@@QAEHXZ	461620	SceneLoader::ObjectCount
+?Scale@Mesh@@QAEXM@Z	45D7F0	Mesh::Scale
+?Unknown410E20@@YAXXZ	410E20	0x410E20 (empty; name unknown)
+?Weld@Mesh@@QAEHM@Z	45DE00	Mesh::Weld
+?g_scenery_kinds@@3PAUSceneryKind@@A	47B8B8	g_scenery_kinds (0x21C-byte entries)
+??4Matrix@@QAEXABU0@@Z	409700	Matrix::operator=
+game.cpp:_$E36	410BA0	game.cpp: atexit destructor of Debug_Nearest's static vertices [marker_vtx]
+_?$S35@?P@??Debug_Nearest@@YAXPAUDevice@@PAUCameraNode@@PBUMatrix@@UVec3@@@Z@4EA	5B3BA4	Debug_Nearest's static-init guard
+_?marker_vtx@?P@??Debug_Nearest@@YAXPAUDevice@@PAUCameraNode@@PBUMatrix@@UVec3@@@Z@4PAUGVertex@@A	5B40E8	Debug_Nearest's static GVertex[2]
+??0Car@@QAE@XZ	4029A0	Car::Car
+??1Car@@UAE@XZ	402A70	Car::~Car
+?SetDriven@Wheel@@QAEXH@Z	402650	Wheel::SetDriven
+?flush@ostream@@QAEAAV1@XZ	465410	runtime: ostream::flush
+?g_rand_seed@@3HA	47B5B4	g_rand_seed (the race random numbers' seed)
+??0AppInfo@@QAE@XZ	42C2A0	AppInfo::AppInfo (ALIBI application object)
+?Alibi_SetInstance@@YAXPAUAppInfo@@@Z	42BFB0	Alibi_SetInstance
+?GameMain@AppInfo@@QAEHXZ	417AC0	GameMain (thiscall on the application object)
+?Cmd_Parse@@YAPAPADPAHPAD@Z	42BD90	Cmd_Parse (command line to argv)
+??0Sound@@QAE@PBD@Z	42D880	Sound::Sound(file) (ALIBI)
+??1Sound@@QAE@XZ	42DAB0	Sound::~Sound
+?IsOk@Sound@@QAEHXZ	42DB20	Sound::IsOk
+?Fe_GetMusic@@YAHXZ	422D80	Fe_GetMusic (the music option)
+?g_music_menu@@3PAUSound@@A	5B4BAC	g_music_menu
+?g_music_ingame@@3PAUSound@@A	5B4BB0	g_music_ingame
+?IsError@Sound@@QAEHXZ	42DB40	Sound::IsError
+?g_horn_sound@@3PAUSound@@A	5B4BB4	g_horn_sound
+?g_select_sound@@3PAUSound@@A	5B4BB8	g_select_sound
+?g_crash_sounds@@3PAPAUSound@@A	5B4BBC	g_crash_sounds[4]
+?g_option_sound@@3PAUSound@@A	5B4BCC	g_option_sound
+?g_wav_bank@@3PAPAUSound@@A	5B4098	g_wav_bank[20] (brakes, engine, unused)
+?g_timing_text@@3PADA	49E208	g_timing_text (Race_FormatTime's buffer)
+_itoa	473130	runtime: _itoa
+game.cpp:_$E12	40C460	game.cpp: dynamic initialiser of g_course_defs
+game.cpp:_$E9	40C470	game.cpp: g_course_defs' vector constructor call
+game.cpp:_$E11	40C490	game.cpp: atexit registration of g_course_defs' destructor
+game.cpp:_$E10	40C4A0	game.cpp: g_course_defs' vector destructor call
+?g_course_defs@@3PAUSectionTemplate@@A	5B48C0	g_course_defs[8]
+??0SectionTemplate@@QAE@XZ	420850	SectionTemplate::SectionTemplate
+??1SectionTemplate@@QAE@XZ	420870	SectionTemplate::~SectionTemplate
+game.cpp:_$E15	40C650	game.cpp: dynamic initialiser of g_global_timing
+game.cpp:_$E14	40C660	game.cpp: g_global_timing's constructor call
+?g_global_timing@@3UGameTimer@@A	5B4A90	g_global_timing
+??0GameTimer@@QAE@XZ	40C4C0	GameTimer::GameTimer
+__allmul	466EE0	runtime: __allmul
+__alldiv	466E30	runtime: __alldiv
+?g_limit_tables@@3PAULimitTable@@A	47F718	g_limit_tables (the limiters' point lists: id, points)
+?g_limit_points8@@3PAULimitPoint@@A	47F4C8	g_limit_points8 (the eighth limiter's points)
+_?border_pts@?1??DebugDraw@TrackLimiter@@QAEXPAUDevice@@PAUCameraNode@@PBUMatrix@@@Z@4PAUGVertex@@A	5B4028	TrackLimiter::DebugDraw's static GVertex[2]
+_?$S18@?1??DebugDraw@TrackLimiter@@QAEXPAUDevice@@PAUCameraNode@@PBUMatrix@@@Z@4EA	5B42D9	TrackLimiter::DebugDraw's static-init guard
+game.cpp:_$E19	40C930	game.cpp: atexit destructor of DebugDraw's static vertices [border_pts]
+?FindNode@@YAPAUNode@@PAU1@PBD@Z	40DCB0	FindNode
+?FindNode@TrackSection@@QAEPAUNode@@PAU2@PBD@Z	40DD10	TrackSection::FindNode
+_strnicmp	4731C0	runtime: _strnicmp
+?Propagate@TrackSection@@QAEXXZ	40F790	TrackSection::Propagate
+??1TrackLimiter@@QAE@XZ	40C780	TrackLimiter::~TrackLimiter
+??_7TrackSection@@6B@	475A08	TrackSection's vtable
+?ClearFailed@TrackSection@@QAEXHHHH@Z	40DD70	TrackSection::ClearFailed
+??DMatrix@@QBE?AU0@ABU0@@Z	409740	Matrix::operator*
+??0CameraNode@@QAE@XZ	45F450	CameraNode::CameraNode
+??0LensFlare@@QAE@PAUNode@@@Z	401050	LensFlare::LensFlare(occluder)
+??0Scene@@QAE@XZ	45EA70	Scene::Scene
+??0Texture@@QAE@PBDHH@Z	45C030	Texture::Texture(file, format, flags)
+??KVec3@@QBE?AU0@M@Z	420A60	Vec3::operator/(float) const
+?Cull@Scene@@QAEHPAUCameraNode@@@Z	45F1B0	Scene::Cull
+?Load@LensFlare@@QAEXPBUFlareRecord@@HPAUDevice@@@Z	4011B0	LensFlare::Load
+?Draw@Scene@@QAEHPAUDevice@@PAUCameraNode@@@Z	45F2B0	Scene::Draw
+?SetFar@CameraNode@@QAEXM@Z	45F650	CameraNode::SetFar
+?SetNear@CameraNode@@QAEXM@Z	45F610	CameraNode::SetNear
+?SetShade@Material@@QAEXH@Z	45BF70	Material::SetShade
+?SetZoom@CameraNode@@QAEXM@Z	45F700	CameraNode::SetZoom
+?Update@Scene@@QAEHXZ	45EB00	Scene::Update
+?Upload@Texture@@QAEHPAUDevice@@@Z	45C1F0	Texture::Upload
+?g_sun_flares@@3PAUFlareRecord@@A	47F758	g_sun_flares (the sun's 8 lens-flare elements)
+?SetBlend@Material@@QAEXHH@Z	45BF90	Material::SetBlend
+game.cpp:_$E45	415DD0	game.cpp: atexit destructor of Rain::Show's static vertices [drop_line_v]
+_?$S44@?1??Show@Rain@@QAEXPAUDevice@@PAUCameraNode@@PBUMatrix@@@Z@4EA	5B3F28	Rain::Show's static-init guard
+_?drop_line_v@?1??Show@Rain@@QAEXPAUDevice@@PAUCameraNode@@PBUMatrix@@@Z@4PAUGVertex@@A	5B3FB0	Rain::Show's static GVertex[2]
+??1TrackSection@@UAE@XZ	40DBF0	TrackSection::~TrackSection
+??1Scenery@@UAE@XZ	411170	Scenery::~Scenery
+??1Light@@UAE@XZ	420B70	Light::~Light
+??_7Light@@6B@	475C0C	Light's vtable
+?g_push_margin@@3MA	5B4BF4	g_push_margin (the smallest side-test margin)
+??1SaveData@@QAE@XZ	427E70	SaveData::~SaveData (writes the save file)
+??4String@@QAEXPBD@Z	45B1A0	String::operator=(const char *)
+?Init@LensFlare@@QAEXXZ	401000	LensFlare::Init
+??0SpriteQuad@@QAE@PAUMaterial@@@Z	45BE20	SpriteQuad::SpriteQuad(material)
+?GetViewport@Device@@QAE?AUViewport@@XZ	45C980	Device::GetViewport
+?SetAlphaMode@Material@@QAEXH@Z	45BF80	Material::SetAlphaMode
+?Fe_GetDriver@@YAHXZ	422CE0	Fe_GetDriver (1: Glide)
+?g_intro_seed@@3MA	47B4EC	g_intro_seed (the intro's random numbers)
+??0Image@@QAE@HHH@Z	429400	Image::Image(width, height, format)
+?Convert@Image@@QAEXH@Z	429A70	Image::Convert
+?g_burst_angles@@3PAMA	49CCA4	g_burst_angles[64] (the intro burst's rays)
+?GlowLine@@YAXHHHHPAUImage@@@Z	40A0C0	GlowLine
+?GlowLineFade@@YAXHHHHPAUImage@@H@Z	409AD0	GlowLineFade
+fetimer.cpp:_$E1	420D50	fetimer.cpp: g_fe_timer's constructor call
+??0FeTimer@@QAE@XZ	420BE0	FeTimer::FeTimer
+?g_fe_timer@@3UFeTimer@@A	5B4CB0	g_fe_timer (the front end's timer)
+?g_voodoo_ok@@3HA	5B4B88	g_voodoo_ok (voodoo.vd made a device)
+?g_d3d_ok@@3HA	47B5A8	g_d3d_ok (d3d.vd made a device)
+?g_save_data@@3PAUSaveData@@A	5B4C10	g_save_data
+?BestTime@SaveData@@QAEMH@Z	427F20	SaveData::BestTime
+_?p@?1??DebugDraw@Car@@QAEXPAUDevice@@PAUCameraNode@@PBUMatrix@@@Z@4PAUGVertex@@A	4898F8	Car::DebugDraw's static GVertex[2]
+_?$S23@?1??DebugDraw@Car@@QAEXPAUDevice@@PAUCameraNode@@PBUMatrix@@@Z@4EA	4898F0	Car::DebugDraw's static-init guard (bit 0)
+car.cpp:_$E24	406760	car.cpp: atexit destructor of Car::DebugDraw's static vertices [p]
+?DebugDraw@Car@@QAEXPAUDevice@@PAUCameraNode@@PBUMatrix@@@Z	405E10	Car::DebugDraw
+?g_fe_mission_len@@3HA	48165C	g_fe_mission_len (front end: the mission's length * 1000)
+?g_fe_section_count@@3HA	481660	g_fe_section_count (front end: length / 200 + 4)
+?g_fe_from_name@@3PBDB	481664	g_fe_from_name (front end: the start town)
+?g_fe_to_name@@3PBDB	481668	g_fe_to_name (front end: the destination)
+?g_fe_car@@3HA	48166C	g_fe_car (front end: the car)
+?g_fe_car_variant@@3HA	481670	g_fe_car_variant (front end: its colour, 0..4)
+?g_fe_music@@3HA	481674	g_fe_music (front end: options bit 2)
+?g_fe_weather@@3HA	5B4CE0	g_fe_weather (front end: 0 clear, 1 clouds, 2 rain)
+?g_fe_time_of_day@@3HA	5B4CE4	g_fe_time_of_day (front end: 0 day, 1 dusk, 2 night)
+?g_fe_level@@3HA	5B4CE8	g_fe_level (front end: the mission's level)
+?g_fe_traffic@@3HA	5B4CEC	g_fe_traffic (front end: 0 light, 1 normal, 2 heavy)
+?g_fe_driver@@3HA	5B4CF0	g_fe_driver (front end: 0 D3D, 1 Glide, 2 software 320x240, 3 software 640x480)
+?g_fe_input@@3HA	5B4CF4	g_fe_input (front end: 0 keyboard, otherwise the joystick)
+?g_fe_detail@@3HA	5B4CF8	g_fe_detail (front end: options bits 0-1)
+?g_fe_track_seed@@3MA	5B4CFC	g_fe_track_seed (front end: the mission table's +8 (317 for a random time of day))
+?g_fe_track@@3HA	5B4D04	g_fe_track (front end: the track)
+?g_fe_option3@@3HA	5B4D08	g_fe_option3 (front end: options bit 3)
+?Fe_GetMissionLength@@YAHXZ	422C80	Fe_GetMissionLength
+?Fe_GetSectionCount@@YAHXZ	422C90	Fe_GetSectionCount
+?Fe_GetWeather@@YAHXZ	422CA0	Fe_GetWeather
+?Fe_GetTimeOfDay@@YAHXZ	422CB0	Fe_GetTimeOfDay
+?Fe_GetLevel@@YAHXZ	422CC0	Fe_GetLevel
+?Fe_GetTraffic@@YAHXZ	422CD0	Fe_GetTraffic
+?Fe_GetTrackSeed@@YAMXZ	422D10	Fe_GetTrackSeed
+?Fe_GetFromName@@YAPBDXZ	422D20	Fe_GetFromName
+?Fe_GetToName@@YAPBDXZ	422D30	Fe_GetToName
+?Fe_GetCar@@YAHXZ	422D40	Fe_GetCar
+?Fe_GetZero@@YAHXZ	422D50	Fe_GetZero
+?Fe_GetCarVariant@@YAHXZ	422D60	Fe_GetCarVariant
+?Fe_GetTrack@@YAHXZ	422D70	Fe_GetTrack
+?Fe_GetOption3@@YAHXZ	422D90	Fe_GetOption3
+??0fstream@@QAE@PBDHH@Z	4659D0	runtime: fstream::fstream(const char *, int, int)
+??1fstream@@UAE@XZ	465A99	runtime: fstream::~fstream (this = the ios virtual base)
+??1ios@@UAE@XZ	4658B7	runtime: ios::~ios
+?openprot@filebuf@@2HB	4773C0	runtime: filebuf::openprot
+?seekp@ostream@@QAEAAV1@JW4seek_dir@ios@@@Z	465B31	runtime: ostream::seekp(streamoff, seek_dir)
+?tellp@ostream@@QAEJXZ	465B65	runtime: ostream::tellp
+?write@ostream@@QAEAAV1@PBDH@Z	465EC8	runtime: ostream::write
+?read@istream@@QAEAAV1@PADH@Z	465AF0	runtime: istream::read
+?close@fstream@@QAEXXZ	465AAC	runtime: fstream::close
+??0Sprites@@QAE@H@Z	461B50	Sprites::Sprites(int) (3DGE sprite node)
+??1Sprites@@UAE@XZ	461D10	Sprites::~Sprites
+?SetDepthBias@Sprites@@QAEXM@Z	461D60	Sprites::SetDepthBias
+??0ParticleSystem@@QAE@H@Z	424E50	ParticleSystem::ParticleSystem
+??1ParticleSystem@@UAE@XZ	427BE0	ParticleSystem::~ParticleSystem (inline, out-of-line copy)
+??_7ParticleSystem@@6B@	47614C	ParticleSystem's vtable
+??_7Sparks@@6B@	476160	Sparks' vtable
+??_7Flame@@6B@	47617C	Flame's vtable
+??_7Explosion@@6B@	476198	Explosion's vtable
+??_7Dust@@6B@	4761B0	Dust's vtable
+??_7FireSmoke@@6B@	4761D8	FireSmoke's vtable
+??_7DamageSmoke@@6B@	476200	DamageSmoke's vtable
+??0DamageSmoke@@QAE@PBDHPAUDevice@@@Z	427360	DamageSmoke::DamageSmoke
+??1DamageSmoke@@UAE@XZ	427680	DamageSmoke::~DamageSmoke
+?Init@DamageSmoke@@UAEXM@Z	427820	DamageSmoke::Init
+?Update@DamageSmoke@@UAEXXZ	4279D0	DamageSmoke::Update
+??1Sparks@@UAE@XZ	425070	Sparks::~Sparks
+??1Flame@@UAE@XZ	425740	Flame::~Flame
+??1Explosion@@UAE@XZ	425F60	Explosion::~Explosion
+??1Dust@@UAE@XZ	426750	Dust::~Dust
+??1FireSmoke@@UAE@XZ	426E20	FireSmoke::~FireSmoke
+??D@YA?AUVec3@@MABU0@@Z	427C10	operator*(float, const Vec3 &) (the particles file's inline, out-of-line copy)
+?g_fire_smoke_rate@@3MB	476148	g_fire_smoke_rate (the fire smoke's rate factor, 1.0)
+?g_fe_background@@3PAUImage@@A	5B4CDC	g_fe_background (the front end's current work image)
+?ShowIntro@@YAHPAUImage@@PAUDisplay@@PAUInput@@@Z	40B3E0	ShowIntro
+?MainMenu_Run@@YAHPAUDisplay@@PAUKeyboard@@PAUMouse@@PAUJoystick@@HHHHHH@Z	422E70	MainMenu_Run (mainmenu.cpp)
+?ElapsedMs@FeTimer@@QAE_JXZ	420CD0	FeTimer::ElapsedMs
+??0Rect@@QAE@HHHH@Z	429300	Rect::Rect(left, top, right, bottom) (ALIBI)
+??0Image@@QAE@PBD@Z	4294B0	Image::Image(const char *file) (ALIBI)
+??_7MainPage@@6B@	476124	MainPage's vtable
+??_7MenuPage@@6B@	476128	MenuPage's vtable (Draw pure)
+??_7OptionsPage@@6B@	47612C	OptionsPage's vtable
+??_7DuelPage@@6B@	476130	DuelPage's vtable
+??_7TrialPage@@6B@	476134	TrialPage's vtable
+??_7CarPage@@6B@	476138	CarPage's vtable
+?DrawItem@MenuPage@@QAEXPAUImage@@H@Z	421AE0	MenuPage::DrawItem
+_Fe_CrossFade	420D60	Fe_CrossFade (C)
+?Set@Rect@@QAEXHHHH@Z	429340	Rect::Set (ALIBI)
+?Tile@Image@@QAEHPBURect@@PAU1@@Z	42B380	Image::Tile (ALIBI)
+??0Rect@@QAE@XZ	4292F0	Rect::Rect() (ALIBI; zeroes it)
+??1Rect@@QAE@XZ	409480	Rect::~Rect (empty; folded)
+?SubImage@Image@@QAEPAU1@PBURect@@@Z	42AA90	Image::SubImage (ALIBI)
+?g_car_pics@@3QAY0EA@$$CBDA	475C18	g_car_pics (the car page's picture names, 20 x 64)
+__imp__PeekMessageA@20	475144	import: PeekMessageA
+__imp__TranslateMessage@4	475148	import: TranslateMessage
+__imp__GetMessageA@16	47514C	import: GetMessageA
+__imp__DispatchMessageA@4	475138	import: DispatchMessageA
+?IsOk@Image@@QAEHXZ	42BCD0	Image::IsOk (ALIBI's object check)
+_g_blend_k	4819C0	g_blend_k (the MMX blender's opacity factor)
+_g_blend_mask	4819C8	g_blend_mask (4 x 0x00FF)
+_g_blend_opacity	4819D0	g_blend_opacity
+_g_blend_row	4819D4	g_blend_row (the row blender in use)
+_Fe_AlphaBlendRow	4248C0	Fe_AlphaBlendRow (C)
+_Fe_AlphaBlendRowMMX	4249C0	Fe_AlphaBlendRowMMX (C with MMX inline assembly)
+__allshl	466F60	runtime: 64-bit shift left
+_Fe_BlendRGBA_over_RGB	420F90	Fe_BlendRGBA_over_RGB (C)
+??0lstream@@QAE@PBDHH@Z	432B30	lstream::lstream(name, mode, prot) (ALIBI's archive stream)
+??1lstream@@UAE@XZ	432BF0	lstream::~lstream
+?Tell@lstream@@QAEJXZ	432E80	lstream::Tell
+?IsOpen@lstream@@QAEHXZ	432EB0	lstream::IsOpen
+?Close@lstream@@QAEHXZ	433370	lstream::Close
+?Config_Atof@@YANPBD@Z	427FA0	Config_Atof
+_atof	466FD0	runtime: atof
+??0Display@@QAE@HHH@Z	42FB80	Display::Display(w, h, bpp) (ALIBI DirectDraw)
+?GetFormat@Display@@QAEHXZ	42D730	Display::GetFormat (ALIBI)
+_g_png_height	5BC030	g_png_height (the PNG decoder's result)
+_g_png_width	5BC034	g_png_width
+_g_png_bits	5BC038	g_png_bits
+_g_png_warnings	5BC03C	g_png_warnings
+_g_png_bpp	5BC040	g_png_bpp
+_g_png_pixels	5BC044	g_png_pixels
+_g_jpeg_height	5BC04C	g_jpeg_height (the JPEG decoder's result)
+_g_jpeg_width	5BC050	g_jpeg_width
+_g_jpeg_warnings	5BC054	g_jpeg_warnings
+_g_jpeg_scale	5BC058	g_jpeg_scale
+_g_jpeg_bits	5BC05C	g_jpeg_bits
+_g_jpeg_bpp	5BC060	g_jpeg_bpp
+_g_jpeg_pixels	5BC064	g_jpeg_pixels
+?g_game_config@@3PAUGameConfig@@A	5B4D14	g_game_config (the configuration in use)
+??0String@@QAE@XZ	45B180	String::String (3DGE)
+??1String@@QAE@XZ	45B190	String::~String (3DGE)
+?UpdateBlend@Material@@QAEXXZ	45BF00	Material::UpdateBlend
+?g_alibi_copyright@@3PADA	481A98	g_alibi_copyright (ALIBI's banner)
+?g_alibi_seed@@3HA	481AF4	g_alibi_seed
+??1Image@@UAE@XZ	429570	Image::~Image (ALIBI)
+??_7Image@@6B@	476220	Image vtable (ALIBI)
+??_7Object@@6B@	47622C	Object vtable (ALIBI)
+??0Rect@@QAE@ABU0@@Z	429320	Rect::Rect(const Rect &) (ALIBI)
+?NoErrors@Object@@QAEPBDXZ	42BCB0	Object::NoErrors (ALIBI)
+?Draw@Font3D@@QAEHPAUDevice@@HHPBD@Z	428DE0	Font3D::Draw
+_vsprintf	466F7F	runtime: vsprintf
+?g_cd_root@@3PADA	5B4D18	g_cd_root (ALIBI CD scan)
+?Cd_HasFiles@@YAHPBDHPAPBD@Z	429210	Cd_HasFiles
+__imp__GetDriveTypeA@4	475034	import: GetDriveTypeA
+__imp__SetErrorMode@4	475038	import: SetErrorMode
+__imp__GetLogicalDriveStringsA@8	47503C	import: GetLogicalDriveStringsA
+__imp__GetFileAttributesA@4	475040	import: GetFileAttributesA
+_g_image_errors	481A34	g_image_errors (ALIBI image error texts)
+?BytesPerPixel@Image@@QAEHH@Z	429390	Image::BytesPerPixel
+?Load@Image@@QAEXPBD@Z	429880	Image::Load(file)
+?Load@Image@@QAEXPBDH@Z	4298A0	Image::Load(file, flags)
+?g_image_codecs@@3PAUCodecList@@A	5B4E20	g_image_codecs (ALIBI's codec list)
+??0JpegCodec@@QAE@XZ	4387E0	JpegCodec::JpegCodec
+??0PcxCodec@@QAE@XZ	4363E0	PcxCodec::PcxCodec
+??0TgaCodec@@QAE@XZ	436000	TgaCodec::TgaCodec
+??0BmpCodec@@QAE@XZ	434330	BmpCodec::BmpCodec
+??0GifCodec@@QAE@XZ	437D80	GifCodec::GifCodec
+??0PngCodec@@QAE@XZ	437D50	PngCodec::PngCodec
+??0PpmCodec@@QAE@XZ	434D30	PpmCodec::PpmCodec
+??0CelCodec@@QAE@XZ	436840	CelCodec::CelCodec
+??0IffCodec@@QAE@XZ	435730	IffCodec::IffCodec
+??0RasCodec@@QAE@XZ	437B30	RasCodec::RasCodec
+?MatchExtension@Image@@SAHPBD0@Z	4296F0	Image::MatchExtension
+?RegisterCodecs@Image@@QAEXXZ	4295A0	Image::RegisterCodecs
+?RegisterCodec@Image@@SAXPAUImageCodec@@@Z	429810	Image::RegisterCodec
+?Alibi_Copyright@@YAPBDXZ	42BC70	Alibi_Copyright
+?g_resize_tables@@3UResizeTables@@A	5B4E18	g_resize_tables (ALIBI resizer tables)
+?Save@Image@@QAEHPBDH@Z	429950	Image::Save(file, flags)
+??0Image@@QAE@XZ	429360	Image::Image() (ALIBI)
+?Clone@Image@@QAEPAU1@XZ	42A9E0	Image::Clone
+??_7ListNode@@6B@	476868	ListNode vtable (ALIBI codecs' base)
+??_7BmpCodec@@6B@	476A60	BmpCodec vtable
+??_7PpmCodec@@6B@	476A6C	PpmCodec vtable
+??_7IffCodec@@6B@	476A78	IffCodec vtable
+??_7TgaCodec@@6B@	476A84	TgaCodec vtable
+??_7PcxCodec@@6B@	476A90	PcxCodec vtable
+??_7CelCodec@@6B@	476A9C	CelCodec vtable
+??_7XbmCodec@@6B@	476AA8	XbmCodec vtable
+??_7XpmCodec@@6B@	476AB4	XpmCodec vtable
+??_7XwdCodec@@6B@	476AC0	XwdCodec vtable
+??_7RasCodec@@6B@	476ACC	RasCodec vtable
+??_7PngCodec@@6B@	476AD8	PngCodec vtable
+??_7GifCodec@@6B@	476AE4	GifCodec vtable
+??_7JpegCodec@@6B@	476AF0	JpegCodec vtable
+?g_nq_seed@@3HA	4846E0	g_nq_seed (quantiser)
+?g_nq_freqs@@3PAHA	5B97A0	g_nq_freqs
+?g_nq_net@@3PAY03HA	5B9BA0	g_nq_net
+?g_nq_pixels@@3PAEA	5BABA0	g_nq_pixels
+?g_nq_samplefac@@3HA	5BABA4	g_nq_samplefac
+?g_nq_size@@3HA	5BABA8	g_nq_size
+?g_nq_biases@@3PAHA	5BB3B0	g_nq_biases
+?NeuQuant_Init@@YAXPAEHH@Z	4388F0	NeuQuant_Init
+?NeuQuant_Learn@@YAXXZ	438BD0	NeuQuant_Learn
+?NeuQuant_Unbias@@YAXXZ	438960	NeuQuant_Unbias
+?NeuQuant_WritePalette@@YAXPAE@Z	438990	NeuQuant_WritePalette
+?NeuQuant_BuildIndex@@YAXXZ	4389C0	NeuQuant_BuildIndex
+?NeuQuant_Search@@YAHHHH@Z	438AD0	NeuQuant_Search
+?g_nq_netidx@@3PAHA	5BB7B0	g_nq_netidx
+?Copy@String@@QAEXABU1@@Z	45B200	String::Copy (3DGE)
+_exit	467269	runtime: exit
+?g_isqrt@@3PAIA	5BDA1C	g_isqrt (3DGE reciprocal square roots)
+?g_make_isqrt@@3UInvSqrtTable@@A	5C5A1C	g_make_isqrt (its start-up object)
+??0InvSqrtTable@@QAE@XZ	45B2D0	InvSqrtTable::InvSqrtTable
+??_7Node@@6B@	4772B8	Node vtable (3DGE)
+??4NodeMatrix@@QAEXABUMatrix@@@Z	409700	NodeMatrix::operator= (folded with Matrix's)
+?SetSceneTree@Node@@QAEXPAU1@0@Z	45B570	Node::SetSceneTree
+??_H@YGXPAXIHP6EX0@Z@Z	45B150	runtime: vector constructor iterator
+??_I@YGXPAXIHP6EX0@Z@Z	45B110	runtime: vector destructor iterator
+_?v@?5??DrawAxes@Node@@QAEXPAUDevice@@M@Z@4PAUGVertex@@A	5C5B48	DrawAxes' static vertices
+_?mat@?5??DrawAxes@Node@@QAEXPAUDevice@@M@Z@4UMaterial@@A	5C5B00	DrawAxes' static material
+_?$S14@?5??DrawAxes@Node@@QAEXPAUDevice@@M@Z@4EA	5C5AA8	DrawAxes' statics guard
+_?line_mat@?4??DrawPivotAxes@Node@@QAEXPAUDevice@@M@Z@4UMaterial@@A	5C5AC0	DrawPivotAxes' static material
+_?v@?4??DrawPivotAxes@Node@@QAEXPAUDevice@@M@Z@4PAUGVertex@@A	5C5A38	DrawPivotAxes' static vertices
+_?$S17@?4??DrawPivotAxes@Node@@QAEXPAUDevice@@M@Z@4EA	5C5A20	DrawPivotAxes' statics guard
+?LookAt@Node@@QAEXABUVec3@@0@Z	45B5B0	Node::LookAt
+_?axis@?1??LookAtNode@Node@@QAEXPAU2@@Z@4UVec3@@A	5C5A28	LookAtNode's static up vector
+?Normalize@Vec3@@QAEXXZ	420890	Vec3::Normalize (out of line)
+??_7Texture@@6B@	4772F0	Texture vtable (3DGE)
+??1Texture@@UAE@XZ	45C1D0	Texture::~Texture
+?Resize@Texture@@UAEXHH@Z	45C230	Texture::Resize (Image::Resize's override)
+?MakeMipmaps@Texture@@QAEXXZ	45C2D0	Texture::MakeMipmaps
+?PowerOfTwo@@YAHH@Z	45C2A0	PowerOfTwo (3DGE)
+?Fatal3DGE@@YAXPBDZZ	45B250	Fatal3DGE
+?IsOk@Object@@QAEHXZ	42BCD0	Object::IsOk
+?Find@TextureList@@QAEPAUTexture@@PBD@Z	45C6B0	TextureList::Find
+?g_vertex_buffer@@3PAUGVertex@@A	5C5BC0	g_vertex_buffer (3DGE, 1024 vertices)
+??0Texture@@QAE@PAUImage@@PBDHH@Z	45C0F0	Texture::Texture(image, name, convert_to, flags)
+??0LodList@@QAE@XZ	45B180	LodList::LodList (folded with String::String)
+??_7ObjectNode@@6B@	4772FC	ObjectNode vtable
+??1Mesh@@QAE@XZ	45D310	Mesh::~Mesh
+??0Mesh@@QAE@HH@Z	45D240	Mesh::Mesh(nverts, nfaces)
+?CalcBounds@Mesh@@QAEXXZ	45D850	Mesh::CalcBounds
+??1ObjectNode@@UAE@XZ	45CB40	ObjectNode::~ObjectNode
+?Render@ObjectNode@@UAEHPAUDevice@@PAUNode@@@Z	45CC20	ObjectNode::Render
+??0Vec3@@QAE@MMM@Z	409490	Vec3::Vec3(float, float, float) (out of line; folded with Vec3::Set(float, float, float))
+?DrawVertexNormals@Mesh@@QAEHPAUDevice@@PBUColor3@@M@Z	45DA30	Mesh::DrawVertexNormals
+_?g@?4??DrawVertexNormals@Mesh@@QAEHPAUDevice@@PBUColor3@@M@Z@4UGVertex@@A	5D3C48	DrawVertexNormals' static vertex
+_?mat@?4??DrawVertexNormals@Mesh@@QAEHPAUDevice@@PBUColor3@@M@Z@4UMaterial@@A	5D3C88	DrawVertexNormals' static material
+_?$S5@?4??DrawVertexNormals@Mesh@@QAEHPAUDevice@@PBUColor3@@M@Z@4EA	5D3C81	DrawVertexNormals' statics guard
+?DrawFaceNormals@Mesh@@QAEHPAUDevice@@PBUColor3@@M@Z	45DBE0	Mesh::DrawFaceNormals
+_?g@?5??DrawFaceNormals@Mesh@@QAEHPAUDevice@@PBUColor3@@M@Z@4UGVertex@@A	5D3CC8	DrawFaceNormals' static vertex
+_?m@?5??DrawFaceNormals@Mesh@@QAEHPAUDevice@@PBUColor3@@M@Z@4UMaterial@@A	5D3D00	DrawFaceNormals' static material
+_?$S8@?5??DrawFaceNormals@Mesh@@QAEHPAUDevice@@PBUColor3@@M@Z@4EA	5D3C80	DrawFaceNormals' statics guard
+??0MeshVertex@@QAE@XZ	45D590	MeshVertex::MeshVertex (out-of-line copy)
+??1MeshVertex@@QAE@XZ	409480	MeshVertex::~MeshVertex (empty; out-of-line copy folded)
+??4LitColour@@QAEXABU0@@Z	409390	LitColour::operator= (mesh3dge.cpp's declaration of car.cpp's Vec3::Set)
+_g_unknown_buf	5D3D40	unknown global after the weld (stand-in layout: a flag byte at +0x400 = 0x5D4140)
+mesh3dge.cpp:_$E12	45E0A0	mesh3dge.cpp (the weld's part): the unknown global's constructor call (empty)
+mesh3dge.cpp:_$E13	45E0C0	mesh3dge.cpp (the weld's part): the unknown global's destructor call [g_unknown_buf]
+mesh3dge.cpp:_$E14	45E0B0	mesh3dge.cpp (the weld's part): atexit registration of the unknown global's destructor [g_unknown_buf]
+?Det3@Matrix@@QBEMXZ	45E560	Matrix::Det3 (the 3x3 determinant)
+?Invert3@Matrix@@QAEXXZ	45E5A0	Matrix::Invert3
+?Transpose3@Matrix@@QAEXXZ	45E8D0	Matrix::Transpose3
+??_7Scene@@6B@	477308	Scene vtable
+?LookAtNode@Node@@QAEXPAU1@@Z	45B7C0	Node::LookAtNode
+?g_update_scene@@3PAUNode@@A	5D4154	the scene being updated (g_update_scene)
+??0Fog@@QAE@XZ	45EA40	Fog::Fog (the scene fog defaults)
+??1Scene@@UAE@XZ	45EAF0	Scene::~Scene
+?UpdateWorld@@YAXPAUNode@@@Z	45EB20	UpdateWorld (cdecl)
+?UpdateTargets@@YAXPAUNode@@@Z	45EFA0	UpdateTargets (cdecl)
+??_7Camera@@6B@	477314	Camera vtable
+??0Frustum@@QAE@H@Z	460A30	Frustum::Frustum(int)
+??1Frustum@@QAE@XZ	460AA0	Frustum::~Frustum
+?Update@Camera@@QAEXXZ	45F730	Camera::Update
+??1Camera@@UAE@XZ	45F5C0	Camera::~Camera
+_g_cam_material	5D4158	the camera debug-draw material
+_g_cam_colors	5D4198	the camera debug-draw colours
+camera3dge.cpp:_$E1	45F3E0	camera3dge.cpp: the debug material's constructor call [g_cam_material]
+camera3dge.cpp:_$E2	45F400	camera3dge.cpp: the debug material's destructor call [g_cam_material]
+camera3dge.cpp:_$E3	45F3F0	camera3dge.cpp: atexit registration of the material's destructor [g_cam_material]
+camera3dge.cpp:_$E6	45F420	camera3dge.cpp: the colours' constructor call (empty)
+camera3dge.cpp:_$E7	45F440	camera3dge.cpp: the colours' destructor call (empty)
+camera3dge.cpp:_$E8	45F430	camera3dge.cpp: atexit registration of the colours' destructor
+?SetPerspective@Camera@@QAEXH@Z	45F5F0	Camera::SetPerspective
+?SetNear@Camera@@QAEXM@Z	45F610	Camera::SetNear
+?SetFar@Camera@@QAEXM@Z	45F650	Camera::SetFar
+?SetLeft@Camera@@QAEXM@Z	45F680	Camera::SetLeft
+?SetRight@Camera@@QAEXM@Z	45F6A0	Camera::SetRight
+?SetTop@Camera@@QAEXM@Z	45F6C0	Camera::SetTop
+?SetBottom@Camera@@QAEXM@Z	45F6E0	Camera::SetBottom
+?SetZoom@Camera@@QAEXM@Z	45F700	Camera::SetZoom
+?CullTree@Scene@@QAEXPAUNode@@@Z	45EFD0	Scene::CullTree
+??0Light@@QAE@XZ	460310	Light::Light
+?g_cull_camera@@3PAUCamera@@A	5D4150	the culling camera
+?g_cull_maxr@@3MA	5D414C	the largest radius in the render list
+_ceil	468125	ceil (CRT; the build links the toolchain's, identical to the original)
+?Set@NodeVec3@@QAEXABU1@@Z	409390	NodeVec3::Set(const NodeVec3 &) (camera3dge.cpp: the node vector's out-of-line copy; folded with Vec3::Set)
+??0MathMatrix@@QAE@XZ	409470	MathMatrix::MathMatrix() (scene3dge.cpp: the math module's matrix values; the empty constructor's out-of-line copy, folded)
+??1MathMatrix@@QAE@XZ	409480	MathMatrix::~MathMatrix() (scene3dge.cpp; empty, folded)
+??DMatrix@@QBE?AUMathMatrix@@ABU0@@Z	409740	Matrix::operator* (scene3dge.cpp's name for the math module's product)
+?TranslationMatrix@@YA?AUMathMatrix@@MMM@Z	409910	TranslationMatrix(float, float, float) (scene3dge.cpp's name)
+?TranslationMatrix@@YA?AUMathMatrix@@ABUVec3@@@Z	4098E0	TranslationMatrix(const Vec3 &) (scene3dge.cpp's name)
+??_7DirLight@@6B@	477324	DirLight vtable
+??_7PointLight@@6B@	477330	PointLight vtable
+?SetIntensity@Light@@QAEXM@Z	460490	Light::SetIntensity
+?SetRange@Light@@QAEXM@Z	460460	Light::SetRange
+?SetUnused138@Light@@QAEXM@Z	460450	Light::SetUnused138
+??_7Driver@@6B@	477320	Driver vtable
+?App_GetWindow@@YAPAUHWND__@@XZ	42CE90	App_GetWindow (the platform layer's window; driver3dge.cpp's name)
+__imp__GetProcAddress@8	47505C	import: GetProcAddress
+__imp__LoadLibraryA@4	475060	import: LoadLibraryA
+__imp__FreeLibrary@4	475058	import: FreeLibrary
+??1Driver@@UAE@XZ	460290	Driver::~Driver
+?GetDevice@Driver@@QAEPAUDevice@@I@Z	4602D0	Driver::GetDevice
+_?$S1@?3??DrawBox@Extent@@QAEXPAUDevice@@@Z@4EA	5D42B8	Extent::DrawBox: the statics' guard bits
+_?$S4@?5??DrawSphere@Extent@@QAEXPAUDevice@@@Z@4EA	5D4230	Extent::DrawSphere: the statics' guard bits
+_?corners@?1??Visible@Extent@@QAEHPAUDevice@@PAUCamera@@@Z@4PAY02HA	4863D0	Extent::Visible: the box corners as indices
+_?corners@?3??DrawBox@Extent@@QAEXPAUDevice@@@Z@4PAY02HA	486370	Extent::DrawBox: the box corners as indices
+_?edges@?3??DrawBox@Extent@@QAEXPAUDevice@@@Z@4PAY01HA	486310	Extent::DrawBox: the edges as corner pairs
+_?g@?5??DrawSphere@Extent@@QAEXPAUDevice@@@Z@4USVertex@@A	5D42C0	Extent::DrawSphere: the static vertex
+_?m@?3??DrawBox@Extent@@QAEXPAUDevice@@@Z@4UMaterial@@A	5D4238	Extent::DrawBox: the static material
+_?sphere_mat@?5??DrawSphere@Extent@@QAEXPAUDevice@@@Z@4UMaterial@@A	5D4278	Extent::DrawSphere: the static material
+_?vertices@?3??DrawBox@Extent@@QAEXPAUDevice@@@Z@4PAUGVertex@@A	5D41C0	Extent::DrawBox: the static vertices
+bounds3dge.cpp:_$E3	460610	Extent::DrawBox: atexit destructor of the static vertices
+bounds3dge.cpp:_$E2	460640	Extent::DrawBox: atexit destructor of the static material [m]
+bounds3dge.cpp:_$E6	460840	Extent::DrawSphere: atexit destructor of the static vertex (empty)
+bounds3dge.cpp:_$E5	460850	Extent::DrawSphere: atexit destructor of the static material [sphere_mat]
+?SetUnused10@Frustum@@QAEXH@Z	460AC0	Frustum::SetUnused10 (every plane of both arrays)
+?SetUnused14@Frustum@@QAEXH@Z	460AF0	Frustum::SetUnused14
+??_7SceneLoader@@6B@	47733C	SceneLoader vtable
+??_GSceneLoader@@UAEPAXI@Z	4614C0	SceneLoader scalar deleting destructor
+?CameraCount@SceneLoader@@QAEHXZ	4615D0	SceneLoader::CameraCount
+?GetCamera@SceneLoader@@QAEPAUCamera@@H@Z	4615E0	SceneLoader::GetCamera
+?FindObject@SceneLoader@@QAEPAUObjectNode@@PBD@Z	461660	SceneLoader::FindObject
+?Remove@?$PtrList@UMaterial@@@@QAEXPAUMaterial@@@Z	4651E0	PtrList<Material>::Remove (the 3DS loader file's copy; folded)
+?Remove@?$PtrList@UCamera@@@@QAEXPAUCamera@@@Z	4651E0	PtrList<Camera>::Remove (folded)
+??_G?$PtrLink@ULight@@@@QAEPAXI@Z	4616D0	PtrLink<Light> scalar deleting destructor (folded)
+??_G?$PtrLink@UObjectNode@@@@QAEPAXI@Z	4616D0	PtrLink<ObjectNode> scalar deleting destructor
+?FindLink@?$PtrList@ULight@@@@QAEPAU?$PtrLink@ULight@@@@PAULight@@@Z	4616F0	PtrList<Light>::FindLink (folded)
+?FindLink@?$PtrList@UObjectNode@@@@QAEPAU?$PtrLink@UObjectNode@@@@PAUObjectNode@@@Z	4616F0	PtrList<ObjectNode>::FindLink
+??_7Sprites@@6B@	477340	Sprites vtable
+??0SpriteElem@@QAE@PAUTexture@@@Z	461710	SpriteElem::SpriteElem(Texture *)
+??1SpriteElem@@QAE@XZ	461770	SpriteElem::~SpriteElem (empty)
+?Draw@SpriteElem@@QAEHPAUDevice@@PAMM@Z	461780	SpriteElem::Draw
+sprites3dge.cpp:_$E2	461B40	SpriteElem::Draw: atexit destructor of the static vertex (empty)
+??_GSprites@@UAEPAXI@Z	461BE0	Sprites scalar deleting destructor
+??0Sprites@@QAE@HPAUSpriteElem@@@Z	461C00	Sprites::Sprites(int, SpriteElem *)
+?Render@Sprites@@UAEHPAUDevice@@PAUNode@@@Z	461D90	Sprites::Render
+?IsStateSet@Device@@QAEII@Z	45C9C0	Device::IsStateSet
+_?verts@?3??Draw@SpriteElem@@QAEHPAUDevice@@PAMM@Z@4PAUGVertex@@A	5D4318	SpriteElem::Draw's static vertex (a one-element array)
+_?$S1@?3??Draw@SpriteElem@@QAEHPAUDevice@@PAMM@Z@4EA	5D4350	SpriteElem::Draw: the static vertex's guard
+?g_obj_name@@3PADA	5D4400	the 3DS loader: the last name read
+?g_cur_color@@3UColor3@@A	5D43F0	the 3DS loader: the last COLOR_F chunk
+?g_outer_range@@3MA	5D454C	the 3DS loader: a light's outer range (raw)
+?g_inner_range@@3MA	5D453C	the 3DS loader: a light's inner range (raw)
+?g_multiply@@3MA	5D4504	the 3DS loader: a light's multiplier
+?g_scene@@3PAUScene@@A	5D452C	the 3DS loader: the scene root
+?Chunk_Walk@@YAXH@Z	463DC0	Chunk_Walk (cdecl)
+?Chunk_ReadName@@YAXXZ	461F90	Chunk_ReadName (cdecl)
+??0Node3DS@@QAE@XZ	461EB0	Node3DS::Node3DS
+load3ds.cpp:_$E18	461F00	load3ds.cpp: first global object's initialiser
+load3ds.cpp:_$E15	461F10	load3ds.cpp: first global object's constructor call (empty)
+load3ds.cpp:_$E17	461F20	load3ds.cpp: first global object's atexit registration
+load3ds.cpp:_$E16	461F30	load3ds.cpp: first global object's destructor call (empty)
+load3ds.cpp:_$E23	461F40	load3ds.cpp: second global object's initialiser
+load3ds.cpp:_$E20	461F50	load3ds.cpp: second global object's constructor call (empty)
+load3ds.cpp:_$E22	461F60	load3ds.cpp: second global object's atexit registration
+load3ds.cpp:_$E21	461F70	load3ds.cpp: second global object's destructor call (empty)
+?g_loader@@3PAULoader3DS@@A	5D4548	the 3DS loader: the loader running
+?g_mat_ptr@@3PAUMaterial@@A	5D43A0	the 3DS loader: the material being read
+?g_mat_additive@@3HA	5D4534	the 3DS loader: additive seen
+?g_mat_translucent@@3HA	5D43A4	the 3DS loader: alpha texture or transparency seen
+?Load@TextureList@@QAEPAUTexture@@PBD@Z	45C720	TextureList::Load
+?g_rec_cur@@3PAUNode3DS@@A	5D43E8	the 3DS loader: the record being read
+?g_lights_offset@@3UVec3@@A	5D4388	the 3DS loader: added to the lights' positions
+??0Camera@@QAE@XZ	45F450	Camera::Camera
+??0PointLight@@QAE@XZ	4603D0	PointLight::PointLight
+??0DirLight@@QAE@XZ	460380	DirLight::DirLight (game main builds two)
+??_GDirLight@@UAEPAXI@Z	460420	DirLight scalar deleting destructor (folded with PointLight's: both vtables' first entry; the copy after PointLight's constructor)
+??_GPointLight@@UAEPAXI@Z	460420	PointLight scalar deleting destructor (folded)
+??_GLight@@UAEPAXI@Z	420B50	Light scalar deleting destructor (game.obj's copy, which calls ~Light; lights3dge's copy expands ~Light and has the DirLight/PointLight ??_G bytes, so it must stay out of their fold group)
+??1DirLight@@UAE@XZ	420B70	DirLight::~DirLight (inline in game.cpp, the same bytes as Light's: the linker folded the two; the original calls it for the local light, unwind path included)
+?Chunk_SwapVec@@YAXPAUVec3@@@Z	4629F0	Chunk_SwapVec (cdecl)
+_g_nverts	5D4540	the 3DS loader: vertex count (load3ds.cpp, static)
+?g_nfaces@@3HA	5D4544	the 3DS loader: face count
+?g_uv_count@@3HA	5D4500	the 3DS loader: texture coordinate count
+?g_3ds_mesh_points@@3PAUVec3@@A	5D4398	the 3DS loader: the vertices
+?g_faces@@3PAGA	5D4524	the 3DS loader: the faces (a, b, c, flags)
+?g_face_mats@@3PAPAUMaterial@@A	5D4528	the 3DS loader: the faces' materials
+?g_uv_coords@@3PAUVec2@@A	5D43FC	the 3DS loader: the texture coordinates
+?g_fallback_mat@@3UMaterial@@A	5D43A8	the 3DS loader: the default material
+?g_kf_pivot@@3UVec3@@A	5D4510	the 3DS loader: the pivot read
+?Chunk_SwapMatrix@@YAXPAM@Z	462F40	Chunk_SwapMatrix (cdecl)
+?Chunk_Vertices@@YAXH@Z	462FC0	Chunk_Vertices
+load3ds.cpp:_$E29	463060	load3ds.cpp: Default material: initialiser [g_fallback_mat]
+load3ds.cpp:_$E26	463070	load3ds.cpp: Default material: constructor call [g_fallback_mat]
+load3ds.cpp:_$E28	463080	load3ds.cpp: Default material: atexit registration [g_fallback_mat]
+load3ds.cpp:_$E27	463090	load3ds.cpp: Default material: destructor call [g_fallback_mat]
+load3ds.cpp:_$E35	463270	load3ds.cpp: Pivot: initialiser
+load3ds.cpp:_$E32	463280	load3ds.cpp: Pivot: constructor call (empty)
+load3ds.cpp:_$E34	463290	load3ds.cpp: Pivot: atexit registration
+load3ds.cpp:_$E33	4632A0	load3ds.cpp: Pivot: destructor call (empty)
+?Chunk_MeshMatrix@@YAXH@Z	462D80	Chunk_MeshMatrix
+?Orthonormalize@Matrix@@QAEXXZ	45E3B0	Matrix::Orthonormalize
+?Chunk_TriMesh@@YAXH@Z	462A20	Chunk_TriMesh
+?g_object@@3PAUObjectNode@@A	5D4520	the 3DS loader: the object node being built
+??0ObjectNode@@QAE@HH@Z	45CAD0	ObjectNode::ObjectNode(nverts, nfaces)
+?WrapUV@MeshFace@@QAEXHHH@Z	45D040	MeshFace::WrapUV
+?g_end_frame@@3HA	5D4508	the 3DS loader: the last frame
+?g_node_id@@3GA	5D4550	the 3DS loader: the keyframer node id
+?g_parent_link@@3GA	5D439C	the 3DS loader: its parent id
+?g_in_target@@3HA	5D4554	the 3DS loader: inside a target track
+?g_track@@3PAUTrack@@A	5D4538	the 3DS loader: the track being read
+??0Track@@QAE@PAUKey@@@Z	4728A0	Track::Track(prototype key)
+??_7PosKey@@6B@	477354	PosKey vtable
+??_7RotKey@@6B@	477358	RotKey vtable
+??_7FloatKey@@6B@	47735C	FloatKey vtable
+?Chunk_KeyFlags@@YAXPAUKey@@@Z	463770	Chunk_KeyFlags (cdecl)
+??DQuat@@QBE?AU0@ABU0@@Z	4639F0	Quat::operator*
+?FromAxisAngle@Quat@@QAEXABUVec3@@M@Z	472F50	Quat::FromAxisAngle
+?Chunk_SwapQuat@@YAXPAUQuat@@@Z	463A80	Chunk_SwapQuat (cdecl)
+?g_chunks@@3PAUChunkHandler@@A	486430	the 3DS loader: the chunk handler table
+??_C@_00A@?$AA@	5D4354	the empty string: load3ds's (/Gf: a .bss COMDAT), which LIBCI's ostrchar also takes
+?g_depth@@3HA	5D4530	the 3DS loader: the chunk depth
+?g_stream@@3PAVlstream@@A	5D451C	the 3DS loader: the file being loaded (class lstream)
+?Load@Loader3DS@@QAEXPBD0PAUTextureList@@@Z	463ED0	Loader3DS::Load
+?FindById@Loader3DS@@QAEPAUNode@@I@Z	4642C0	Loader3DS::FindById
+?FindTarget@Loader3DS@@QAEPAUNode@@PBD@Z	4642F0	Loader3DS::FindTarget
+?SetFrame@Loader3DS@@QAEXM@Z	464350	Loader3DS::SetFrame
+?SetTarget@Node@@QAEXPAU1@@Z	45B5A0	Node::SetTarget
+??0TextureList@@QAE@XZ	45C6A0	TextureList::TextureList
+??0SceneLoader@@QAE@XZ	461480	SceneLoader::SceneLoader
+?SetEuler@Matrix@@QAEXMMM@Z	45E350	Matrix::SetEuler
+?SetInverse3@Matrix@@QAEXABU1@@Z	45E6A0	Matrix::SetInverse3
+?ToMatrix@Quat@@QBE?AUMatrix@@XZ	472F80	Quat::ToMatrix
+_strncmp	4673E0	strncmp (CRT)
+??_7Loader3DS@@6B@	477364	Loader3DS vtable
+??_GLoader3DS@@UAEPAXI@Z	464130	Loader3DS scalar deleting destructor
+??1Loader3DS@@UAE@XZ	464150	Loader3DS::~Loader3DS
+?FindByName@Loader3DS@@QAEPAUNode@@PBD@Z	464250	Loader3DS::FindByName
+?Remove@?$PtrList@ULight@@@@QAEXPAULight@@@Z	4651E0	PtrList<Light>::Remove (folded)
+?Remove@?$PtrList@UObjectNode@@@@QAEXPAUObjectNode@@@Z	4651E0	PtrList<ObjectNode>::Remove (folded)
+?Interpolate@PosKey@@UAEXPAUKey@@000M@Z	4644C0	PosKey::Interpolate
+?Ease@@YAMMMM@Z	4648E0	Ease (the keys' ease curve, cdecl)
+?Interpolate@RotKey@@UAEXPAUKey@@000M@Z	4649B0	RotKey::Interpolate
+?Controls@RotKey@@QAEXPAUKey@@00@Z	464A30	RotKey::Controls (the squad control rotations)
+?Set@Quat@@QAEAAU1@MMMM@Z	464EB0	Quat 4-value set (the original's out-of-line constructor copy)
+?Set@Quat@@QAEXABU1@@Z	464ED0	Quat copy (the original's out-of-line operator= copy)
+?Interpolate@FloatKey@@UAEXPAUKey@@000M@Z	464EF0	FloatKey::Interpolate
+?Exp@Quat@@QAEXXZ	472B40	Quat::Exp
+?Log@Quat@@QAEXXZ	472BA0	Quat::Log
+?LnDif@Quat@@QAEXABU1@@Z	472CA0	Quat::LnDif
+?Squad@Quat@@QAEXABU1@000M@Z	472EE0	Quat::Squad
+?Update@Track@@QAEHM@Z	472980	Track::Update
+??0Params@@QAE@XZ	465250	Params::Params (motion constants; GameMain local, unused)
+?Insert@Track@@QAEHPAUKey@@H@Z	4728C0	Track::Insert
+?Invert@Quat@@QAEXXZ	472AD0	Quat::Invert
+?Length@Quat@@QBEMXZ	472C00	Quat::Length
+?Cos@Quat@@QBEMABU1@@Z	472C50	Quat::Cos
+?Slerp@Quat@@QAEXABU1@0MH@Z	472DE0	Quat::Slerp
+__CIacos	466D20	_CIacos (CRT)
+?Cmd_NextToken@@YAIPBD@Z	42BD30	Cmd_NextToken
+?Cmd_Parse@@YAPAPADPAHPBD@Z	42BD90	Cmd_Parse
+?g_cmdline@@3PADA	5B4F2C	g_cmdline (the command line copy)
+?g_module_path@@3PADA	5B4E24	g_module_path (argv[0])
+?Cpu_HasMMX@@YAHXZ	42BF00	Cpu_HasMMX
+?Alibi_InitConsole@@YAXXZ	42BF80	Alibi_InitConsole (dead code)
+?App_Splash@@YAXXZ	42CEF0	App_Splash
+?DX_GetVersion@@YAKHK@Z	42BFD0	DX_GetVersion
+_IID_IDirectDraw2	4762A8	IID_IDirectDraw2 (dxguid)
+_IID_IDirectDrawSurface3	4762F8	IID_IDirectDrawSurface3 (dxguid)
+?Shutdown@AppInfo@@QAEXXZ	42C420	AppInfo::Shutdown
+?TotalPhys@AppInfo@@QAEKXZ	42C450	AppInfo::TotalPhys
+?AvailPhys@AppInfo@@QAEKXZ	42C470	AppInfo::AvailPhys
+?TotalVirtual@AppInfo@@QAEKXZ	42C490	AppInfo::TotalVirtual
+?AvailVirtual@AppInfo@@QAEKXZ	42C4B0	AppInfo::AvailVirtual
+?SetConsoleTitleA@AppInfo@@QAEHPBD@Z	42C4D0	AppInfo::SetConsoleTitleA (SetConsoleTitle, renamed by windows.h's macro)
+?Exit@AppInfo@@QAEXXZ	42C4F0	AppInfo::Exit
+?WindowList_Destroy@@YAXXZ	42D020	WindowList_Destroy
+?App_ClassNameA@@YAPBDXZ	42C500	App_ClassNameA
+?App_ClassNameB@@YAPBDXZ	42C600	App_ClassNameB
+?App_ClassNameC@@YAPBDXZ	42C700	App_ClassNameC
+?g_class_a@@3PADA	5B4F40	g_class_a
+?g_class_b@@3PADA	5B4F44	g_class_b
+?g_class_c@@3PADA	5B4F48	g_class_c
+__imp__BeginPaint@8	475154	import: BeginPaint
+__imp__CreateSolidBrush@4	475000	import: CreateSolidBrush
+__imp__CreateWindowExA@48	475188	import: CreateWindowExA
+__imp__DefWindowProcA@16	475158	import: DefWindowProcA
+__imp__DeleteObject@4	475008	import: DeleteObject
+__imp__DestroyWindow@4	47518C	import: DestroyWindow
+__imp__EndPaint@8	475150	import: EndPaint
+__imp__FillRect@12	475160	import: FillRect
+__imp__FindWindowA@8	475140	import: FindWindowA
+__imp__GetClientRect@8	475164	import: GetClientRect
+__imp__GetCurrentProcessId@0	47506C	import: GetCurrentProcessId
+__imp__GetSystemMetrics@4	475174	import: GetSystemMetrics
+__imp__GetTickCount@0	475028	import: GetTickCount
+__imp__InvalidateRect@12	475168	import: InvalidateRect
+__imp__RegisterClassA@4	475180	import: RegisterClassA
+__imp__SelectObject@8	475004	import: SelectObject
+__imp__SendMessageA@16	47513C	import: SendMessageA
+__imp__SetCursor@4	47515C	import: SetCursor
+__imp__SetFocus@4	47516C	import: SetFocus
+__imp__SetForegroundWindow@4	475178	import: SetForegroundWindow
+__imp__SetWindowPos@28	475170	import: SetWindowPos
+__imp__ShowWindow@8	47517C	import: ShowWindow
+__imp__Sleep@4	475070	import: Sleep
+__imp__UnregisterClassA@8	475184	import: UnregisterClassA
+?g_windows@@3UWinList@@A	5B4F30	g_windows (ALIBI's helper windows)
+?g_dither@@3HA	5B4F3C	g_dither (the app window's dithering flag)
+?g_app_window@@3PAUHWND__@@A	5B4F4C	g_app_window
+?g_show@@3HA	5B4F50	g_show (App_Show's mode)
+?g_shared_palette@@3PAEA	481BA0	g_shared_palette (the app window's palette, 0x300 bytes)
+??_7WinNode@@6B@	476864	WinNode vtable (ALIBI's helper window)
+?WndProc_Helper@@YGJPAUHWND__@@IIJ@Z	42C860	WndProc_Helper
+?WndProc_App@@YGJPAUHWND__@@IIJ@Z	42C920	WndProc_App
+?App_GetPalette@@YAPAEXZ	42CAE0	App_GetPalette
+?App_SetPalette@@YAXPBE@Z	42CB00	App_SetPalette
+?App_GetDither@@YAHXZ	42CB20	App_GetDither
+?App_SetDither@@YAHH@Z	42CB40	App_SetDither
+?App_Show@@YAXH@Z	42CB60	App_Show
+?App_RegisterClassA@@YAGXZ	42CBF0	App_RegisterClassA
+?App_RegisterClassB@@YAGXZ	42CC40	App_RegisterClassB
+?App_RegisterClassC@@YAGXZ	42CC90	App_RegisterClassC
+?App_UnregisterClassB@@YAXXZ	42CCE0	App_UnregisterClassB
+?AppWin_Create@@YAPAUHWND__@@XZ	42CD10	AppWin_Create
+?AppWin_CreateSmall@@YAPAUHWND__@@XZ	42CDE0	AppWin_CreateSmall
+?Mem_Copy@@YAXPAXPBXI@Z	42D0C0	Mem_Copy
+?g_sound_device@@3PAUSoundDevice@@A	5B4F6C	g_sound_device (ALIBI's DirectSound)
+?len2@?1??FillBuffer@SoundRec@@QAEHPAVlstream@@KJ@Z@4KA	5D4840	FillBuffer's static len2 (the sound buffer's Lock outputs; a common)
+?ptr2@?1??FillBuffer@SoundRec@@QAEHPAVlstream@@KJ@Z@4PAXA	5D4844	FillBuffer's static ptr2 (a common)
+?len1@?1??FillBuffer@SoundRec@@QAEHPAVlstream@@KJ@Z@4KA	5D4848	FillBuffer's static len1 (a common)
+?ptr1@?1??FillBuffer@SoundRec@@QAEHPAVlstream@@KJ@Z@4PAXA	5D484C	FillBuffer's static ptr1 (a common)
+?hr@?1??FillBuffer@SoundRec@@QAEHPAVlstream@@KJ@Z@4JA	5D4850	FillBuffer's static hr (a common)
+?LoadWav@SoundRec@@QAEHXZ	42E500	SoundRec::LoadWav
+?CreateBuffer@SoundRec@@QAEHKKKKH@Z	42E790	SoundRec::CreateBuffer
+?FillBuffer@SoundRec@@QAEHPAVlstream@@KJ@Z	42E840	SoundRec::FillBuffer
+??_Dlstream@@QAEXXZ	42E930	lstream's complete-object destructor (COMDAT)
+?SetVolume@SoundRec@@QAEXM@Z	42E950	SoundRec::SetVolume (out-of-line copy)
+__imp__CallNextHookEx@16	4751A0	import: CallNextHookEx
+__imp__ClipCursor@4	475194	import: ClipCursor
+__imp__GetCurrentThreadId@0	475074	import: GetCurrentThreadId
+__imp__SetCursorPos@8	47519C	import: SetCursorPos
+__imp__SetWindowsHookExA@16	475190	import: SetWindowsHookExA
+__imp__UnhookWindowsHookEx@4	475198	import: UnhookWindowsHookEx
+?g_mouse_buttons@@3IA	5B4F70	g_mouse_buttons
+?g_mouse_x@@3HA	5B4F74	g_mouse_x
+?g_mouse_y@@3HA	5B4F78	g_mouse_y
+?g_mouse_button_fn@@3P6AXH@ZA	5B4F7C	g_mouse_button_fn
+?g_mouse_hook@@3PAUHHOOK__@@A	5B4F80	g_mouse_hook
+?g_mouse_refs@@3HA	5B4F84	g_mouse_refs
+??_7Mouse@@6B@	47686C	Mouse vtable
+?Mouse_HookProc@@YGJHIJ@Z	42EB90	Mouse_HookProc
+??1Mouse@@UAE@XZ	42EA90	Mouse::~Mouse
+?ErrorText@Mouse@@UAEPBDXZ	42E9F0	Mouse::ErrorText
+__imp__GetModuleHandleA@4	475054	import: GetModuleHandleA
+?ErrorText@Joystick@@UAEPBDXZ	42ECF0	ALIBI joystick
+?Joy_EnumDevice@@YGHPBUDIDEVICEINSTANCEA@@PAX@Z	42ED20	ALIBI joystick
+?Init@JoyState@@QAEHPAUHINSTANCE__@@PAUHWND__@@@Z	42ED50	ALIBI joystick
+?Acquire@JoyState@@QAEJXZ	42EFD0	ALIBI joystick
+?Unacquire@JoyState@@QAEJXZ	42EFE0	ALIBI joystick
+?CreateEffect@JoyState@@QAEPAUEffect@@PAUEffectParams@@@Z	42F060	ALIBI joystick
+??0JoyEffect@@QAE@XZ	42F210	ALIBI joystick
+??1JoyEffect@@UAE@XZ	42F220	ALIBI joystick
+?Start@JoyEffect@@UAEXXZ	42F250	ALIBI joystick
+?Stop@JoyEffect@@UAEXXZ	42F270	ALIBI joystick
+?IsPlaying@JoyEffect@@UAEHXZ	42F290	ALIBI joystick
+??0JoyDevice@@QAE@XZ	42F2C0	ALIBI joystick
+??1JoyDevice@@QAE@XZ	42F370	ALIBI joystick
+?Update@JoyDevice@@QAEXXZ	42F3A0	ALIBI joystick
+?CreateEffect@JoyDevice@@QAEPAUEffect@@PAUEffectParams@@@Z	42F450	ALIBI joystick
+??0Joystick@@QAE@XZ	42F480	ALIBI joystick
+??0Joystick@@QAE@H@Z	42F4E0	ALIBI joystick
+??1Joystick@@UAE@XZ	42F550	ALIBI joystick
+?IsAvailable@Joystick@@QAEHXZ	42F590	ALIBI joystick
+?GetZ@Joystick@@QAEMXZ	42F610	ALIBI joystick
+?GetRX@Joystick@@QAEMXZ	42F640	ALIBI joystick
+?GetRY@Joystick@@QAEMXZ	42F670	ALIBI joystick
+?GetRZ@Joystick@@QAEMXZ	42F6A0	ALIBI joystick
+?GetButtons@Joystick@@QAEIXZ	42F6D0	ALIBI joystick
+?ButtonDown@Joystick@@QAEHI@Z	42F700	ALIBI joystick
+?Stub1@Joystick@@QAEHH@Z	42F740	ALIBI joystick
+?Stub3@Joystick@@QAEPAU1@H@Z	42F760	ALIBI joystick
+?Stub4@Joystick@@QAEPAU1@H@Z	42F770	ALIBI joystick
+?ButtonCount@Joystick@@QAEHXZ	42F780	ALIBI joystick
+?HasForceFeedback@Joystick@@QAEHXZ	42F7A0	ALIBI joystick
+?NewEffect@Joystick@@QAEPAUEffect@@PAUEffectParams@@@Z	42F7C0	ALIBI joystick
+??_GJoyEffect@@UAEPAXI@Z	42F7F0	ALIBI joystick
+??_GEffect@@UAEPAXI@Z	42F810	ALIBI joystick
+??_GJoystick@@UAEPAXI@Z	42F830	ALIBI joystick
+?g_joy_instance@@3PAUIDirectInputDeviceA@@A	5B4F88	g_joy_instance
+?g_joy_state@@3PAUJoyState@@A	5B4F8C	g_joy_state
+?g_joy_device@@3PAUJoyDevice@@A	5B4F90	g_joy_device
+_GUID_ConstantForce	476578	GUID_ConstantForce (dinput.lib)
+_GUID_Square	476598	GUID_Square
+_GUID_Sine	4765A8	GUID_Sine
+_GUID_Triangle	4765B8	GUID_Triangle
+_GUID_SawtoothUp	4765C8	GUID_SawtoothUp
+_GUID_SawtoothDown	4765D8	GUID_SawtoothDown
+_IID_IDirectInputDevice2A	476408	IID_IDirectInputDevice2A
+??_7JoyEffect@@6B@	476878	JoyEffect vtable
+??_7Effect@@6B@	476888	Effect vtable
+??_7Joystick@@6B@	47689C	Joystick vtable
+__purecall	466F4F	_purecall (CRT)
+alibimouse.cpp:_g_mouse_errors	482134	the mouse error texts (static)
+alibijoy.cpp:_g_joystick_errors	482178	the joystick error texts (static)
+alibijoy.cpp:_g_joy_format	4821E0	ALIBI joystick data format (static)
+alibijoy.cpp:_g_joy_objects	482180	ALIBI joystick objects (static)
+__imp__GetKeyboardState@4	4751A4	import: GetKeyboardState
+__imp__ToAscii@20	4751A8	import: ToAscii
+alibikey.cpp:_g_keyboard_errors	482258	the keyboard error texts (static)
+?g_kb_key_state@@3PAEA	5B5098	g_kb_key_state
+?g_kb_keys@@3PAEA	5B5198	g_kb_keys
+?g_kb_hook@@3PAUHHOOK__@@A	5B529C	g_kb_hook
+?g_kb_cbt@@3PAUHHOOK__@@A	5B52A0	g_kb_cbt
+?g_kb_refs@@3HA	5B52A4	g_kb_refs
+??_7Keyboard@@6B@	4768A4	Keyboard vtable
+?Keyboard_HookProc@@YGJHIJ@Z	42F9D0	Keyboard_HookProc
+?Keyboard_CbtProc@@YGJHIJ@Z	42FB20	Keyboard_CbtProc
+??1Keyboard@@UAE@XZ	42F940	Keyboard::~Keyboard
+?Pix_15to16@@YAXPAI0I@Z	42D0E0	defined in alibiapp.cpp (Pix_15to16)
+?Pix_16to15@@YAXPAI0I@Z	42D110	defined in alibiapp.cpp (Pix_16to15)
+?Pix_24to32@@YAXPAE0I@Z	42D170	defined in alibiapp.cpp (Pix_24to32)
+?Pix_32to24@@YAXPAE0I@Z	42D1C0	defined in alibiapp.cpp (Pix_32to24)
+?Pix_16to32@@YAXPAIPAGI@Z	42D1F0	defined in alibiapp.cpp (Pix_16to32)
+?Pix_15to32@@YAXPAIPAGI@Z	42D240	defined in alibiapp.cpp (Pix_15to32)
+?Pix_32to16@@YAXPAGPAII@Z	42D2A0	defined in alibiapp.cpp (Pix_32to16)
+?Pix_32to15@@YAXPAGPAII@Z	42D2F0	defined in alibiapp.cpp (Pix_32to15)
+?Pix_24to16@@YAXPAX0I@Z	42D350	defined in alibiapp.cpp (Pix_24to16)
+?Pix_24to15@@YAXPAX0I@Z	42D3A0	defined in alibiapp.cpp (Pix_24to15)
+?Pix_16to24@@YAXPAEPAGI@Z	42D400	defined in alibiapp.cpp (Pix_16to24)
+?Pix_15to24@@YAXPAEPAGI@Z	42D440	defined in alibiapp.cpp (Pix_15to24)
+?Pix_8to15@@YAXPAX0IPAE@Z	42D480	defined in alibiapp.cpp (Pix_8to15)
+?Pix_8to16@@YAXPAX0IPAE@Z	42D4E0	defined in alibiapp.cpp (Pix_8to16)
+?Pix_8to24@@YAXPAX0IPAE@Z	42D540	defined in alibiapp.cpp (Pix_8to24)
+?Pix_8to32@@YAXPAX0IPAE@Z	42D590	defined in alibiapp.cpp (Pix_8to32)
+?Pix_Double8@@YAXPAE0I@Z	42D600	defined in alibiapp.cpp (Pix_Double8)
+?Pix_Double16@@YAXPAG0I@Z	42D650	defined in alibiapp.cpp (Pix_Double16)
+?Pix_Double24@@YAXPAX0I@Z	42D690	defined in alibiapp.cpp (Pix_Double24)
+?Pix_Double32@@YAXPAI0I@Z	42D6E0	defined in alibiapp.cpp (Pix_Double32)
+?g_dd_modes@@3PAUModeList@@A	5B52E4	alibiddraw.cpp: the display's modes
+?g_dd_offscreen@@3PAUIDirectDrawSurface@@A	5B55E8	alibiddraw.cpp
+?g_dd_mode_index@@3HA	5B55EC	alibiddraw.cpp
+?g_dd_class_refs@@3HA	5B55F0	alibiddraw.cpp
+?g_dd_is_nt@@3HA	5B55F4	alibiddraw.cpp
+?g_dd_dll@@3PAUHINSTANCE__@@A	5B55F8	alibiddraw.cpp
+?g_dd_surface_idx@@3GA	5B55FC	alibiddraw.cpp
+?g_screen@@3UImage@@A	5B52B8	alibiddraw.cpp: the locked screen's image
+?g_screen_colours@@3PAEA	5B52E8	alibiddraw.cpp
+__imp__FormatMessageA@28	47507C	import: FormatMessageA
+__imp__GetLastError@0	475080	import: GetLastError
+__imp__GetVersionExA@4	475030	import: GetVersionExA
+__imp__LoadCursorA@8	4751C0	import: LoadCursorA
+__imp__LoadIconA@8	4751C4	import: LoadIconA
+__imp__LocalFree@4	475078	import: LocalFree
+__imp__ReleaseCapture@0	4751B4	import: ReleaseCapture
+__imp__SetCapture@4	4751B0	import: SetCapture
+__imp__SetRect@20	4751B8	import: SetRect
+__imp__ShowCursor@4	4751AC	import: ShowCursor
+__imp__wsprintfA	4751BC	import: wsprintfA
+??0DDraw@@QAE@XZ	42FB60	defined in alibiddraw.cpp (DDraw::DDraw)
+??0DDraw@@QAE@HHH@Z	42FB80	defined in alibiddraw.cpp (DDraw::DDraw(w, h, bpp))
+??1DDraw@@UAE@XZ	42FBD0	defined in alibiddraw.cpp (DDraw::~DDraw)
+?Init@DDraw@@QAEXXZ	42FCA0	defined in alibiddraw.cpp (DDraw::Init)
+?SetModeNode@DDraw@@UAEHPAUMode@@@Z	430090	defined in alibiddraw.cpp (DDraw::SetModeNode)
+?SetMode@DDraw@@UAEHHHH@Z	4300C0	defined in alibiddraw.cpp (DDraw::SetMode)
+?Release@DDraw@@UAEXXZ	430550	defined in alibiddraw.cpp (DDraw::Release)
+?NextMode@DDraw@@UAEHXZ	430670	defined in alibiddraw.cpp (DDraw::NextMode)
+?PrevMode@DDraw@@UAEHXZ	4306D0	defined in alibiddraw.cpp (DDraw::PrevMode)
+?FindMode@DDraw@@UAEPAUMode@@HHH@Z	430720	defined in alibiddraw.cpp (DDraw::FindMode)
+?Present@DDraw@@UAEHPAUImage@@@Z	4307A0	defined in alibiddraw.cpp (DDraw::Present)
+?SetPalette@DDraw@@UAEHPAE@Z	430C70	defined in alibiddraw.cpp (DDraw::SetPalette)
+?WaitVSync@DDraw@@UAEXXZ	430D30	defined in alibiddraw.cpp (DDraw::WaitVSync)
+?LockScreen@DDraw@@QAEPAUImage@@G@Z	430DA0	defined in alibiddraw.cpp (DDraw::LockScreen)
+?Unlock@DDraw@@QAEXXZ	430F20	defined in alibiddraw.cpp (DDraw::Unlock)
+?SetOk@DDraw@@QAEXH@Z	430F60	defined in alibiddraw.cpp (DDraw::SetOk)
+?SetError@DDraw@@QAEXHPBD@Z	430F70	defined in alibiddraw.cpp (DDraw::SetError)
+?ErrorText@DDraw@@UAEPBDXZ	430FC0	defined in alibiddraw.cpp (DDraw::ErrorText)
+?CheckResult@DDraw@@QAEHJ@Z	430FD0	defined in alibiddraw.cpp (DDraw::CheckResult)
+?WndProc_DDraw@@YGJPAUHWND__@@IIJ@Z	431920	defined in alibiddraw.cpp (WndProc_DDraw)
+?DDraw_EnumModeA@@YGJPAU_DDSURFACEDESC@@PAX@Z	431AC0	defined in alibiddraw.cpp (DDraw_EnumModeA)
+?DDraw_EnumModeB@@YGJPAU_DDSURFACEDESC@@PAX@Z	431B20	defined in alibiddraw.cpp (DDraw_EnumModeB)
+?DDraw_RegisterClass@@YAHPAUHINSTANCE__@@@Z	431B80	defined in alibiddraw.cpp (DDraw_RegisterClass)
+?DDraw_UnregisterClass@@YAHXZ	431C40	defined in alibiddraw.cpp (DDraw_UnregisterClass)
+?DDraw_AddMode@@YAHHHEEKKKHK@Z	431CD0	defined in alibiddraw.cpp (DDraw_AddMode)
+?Display_Idle@@YAXXZ	431E10	defined in alibiddraw.cpp (Display_Idle)
+??_GDDraw@@UAEPAXI@Z	431E20	defined in alibiddraw.cpp (DDraw scalar deleting destructor)
+??_7DDraw@@6B@	4768AC	alibiddraw.cpp vtable
+??_7Display@@6B@	4768D8	alibiddraw.cpp vtable
+??_7Mode@@6B@	476904	alibiddraw.cpp vtable
+?g_cipher_sbox@@3PAY0EAA@IA	5B5634	alibilstream.cpp
+?g_cipher_sbox_ready@@3HA	5B9634	alibilstream.cpp
+alibilstream.cpp:_g_cipher_poly	476908	alibilstream.cpp table
+alibilstream.cpp:_g_cipher_add	476948	alibilstream.cpp table
+alibilstream.cpp:_g_cipher_perm	476988	alibilstream.cpp table
+alibilstream.cpp:_g_cipher_rot_a	476A08	alibilstream.cpp table
+alibilstream.cpp:_g_cipher_rot_b	476A28	alibilstream.cpp table
+?g_lstream_cipher@@3UCipherKey@@A	5B5608	alibilstream.cpp: the archive key
+??0XorKey@@QAE@XZ	431E90	defined in alibilstream.cpp (0XorKey)
+??1XorKey@@QAE@XZ	431ED0	defined in alibilstream.cpp (1XorKey)
+?Generate@XorKey@@QAEHPBDH@Z	431F00	defined in alibilstream.cpp (XorKey::Generate)
+?Encrypt@XorKey@@QAEHPBEPAEH@Z	431FC0	defined in alibilstream.cpp (XorKey::Encrypt)
+?Decrypt@XorKey@@QAEHPBEPAEH@Z	432020	defined in alibilstream.cpp (XorKey::Decrypt)
+??0CipherKey@@QAE@H@Z	432080	defined in alibilstream.cpp (0CipherKey)
+?Cipher_InitSboxes@@YAXXZ	4320E0	defined in alibilstream.cpp (Cipher_InitSboxes)
+?Cipher_Pow7@@YAHHH@Z	4321B0	defined in alibilstream.cpp (Cipher_Pow7)
+?Cipher_GfMul@@YAHHHH@Z	4321F0	defined in alibilstream.cpp (Cipher_GfMul)
+?Cipher_PermuteBits@@YAII@Z	432220	defined in alibilstream.cpp (Cipher_PermuteBits)
+??1CipherKey@@QAE@XZ	432240	defined in alibilstream.cpp (1CipherKey)
+?Encrypt@CipherKey@@QAEPAEPBEPAE@Z	432280	defined in alibilstream.cpp (CipherKey::Encrypt)
+?Decrypt@CipherKey@@QAEPAEPBEPAE@Z	432430	defined in alibilstream.cpp (CipherKey::Decrypt)
+?Schedule@CipherKey@@QAEXPAGHPBH@Z	4325F0	defined in alibilstream.cpp (CipherKey::Schedule)
+?SetKey@CipherKey@@QAEXPBE@Z	4326B0	defined in alibilstream.cpp (CipherKey::SetKey)
+??0fstream@@QAE@XZ	46590F	runtime: fstream::fstream() (makes a filebuf)
+??0ios@@IAE@XZ	465869	runtime: ios::ios()
+_strcmpi	473270	strcmpi (the old name, through OLDNAMES)
+??_7lstream@@6B@	476A48	alibilstream.cpp vtable (at the ios base)
+_g_ls_dir	5B5628	alibilstream.cpp (static)
+?g_lstream_files@@3UFileList@@A	5B5618	alibilstream.cpp
+?g_ls_archive@@3PAVfstream@@A	5B9638	alibilstream.cpp
+?g_ls_archname@@3PADA	5B963C	alibilstream.cpp
+?g_ls_archsize@@3IA	5B9640	alibilstream.cpp
+?g_ls_entry@@3PAUEntry@@A	5B9644	alibilstream.cpp
+?g_ls_xorkey@@3PAUXorKey@@A	5B9648	alibilstream.cpp
+??_8lstream@@7Bistream@@@	476A54	alibilstream.cpp vbtable
+??_8lstream@@7Bostream@@@	476A4C	alibilstream.cpp vbtable
+_Zip_Uncompress	43951C	zipglue.c
+?g_ls_header@@3PAEA	4844E4	alibilstream.cpp the key header
+??_7FileInfo@@6B@	476A5C	alibilstream.cpp vtable
+__imp__FileTimeToLocalFileTime@8	475088	import: FileTimeToLocalFileTime
+__imp__FileTimeToSystemTime@8	475084	import: FileTimeToSystemTime
+?Lstream_ReadDirectory@@YAHI@Z	432910	defined in alibilstream.cpp (Lstream_ReadDirectory)
+?Lstream_FindEntry@@YAPAUEntry@@PBD@Z	432A70	defined in alibilstream.cpp (Lstream_FindEntry)
+??0lstream@@QAE@XZ	432AD0	defined in alibilstream.cpp (0lstream)
+?Open@lstream@@QAEXPBDHH@Z	432C20	defined in alibilstream.cpp (lstream::Open)
+?Seek@lstream@@QAEAAVostream@@JH@Z	432CA0	defined in alibilstream.cpp (lstream::Seek)
+?Read@lstream@@QAEAAVistream@@PADH@Z	432D30	defined in alibilstream.cpp (lstream::Read)
+?Read@lstream@@QAEAAVistream@@PAEH@Z	432DA0	defined in alibilstream.cpp (lstream::Read)
+?Read@lstream@@QAEAAVistream@@PACH@Z	432E10	defined in alibilstream.cpp (lstream::Read)
+?Fail@lstream@@QAEDXZ	432EF0	defined in alibilstream.cpp (lstream::Fail)
+?CloseAll@lstream@@QAEHXZ	433460	defined in alibilstream.cpp (lstream::CloseAll)
+?DeriveKey@lstream@@QAEXPBEH@Z	433650	defined in alibilstream.cpp (lstream::DeriveKey)
+??_Glstream@@UAEPAXI@Z	433910	defined in alibilstream.cpp
+?OpenMember@lstream@@QAEHPBD@Z	432F30	defined in alibilstream.cpp (lstream::OpenMember)
+?FindHeader@lstream@@QAEHPBD@Z	4334B0	defined in alibilstream.cpp (lstream::FindHeader)
+?ListFiles@lstream@@QAEPAUFileInfo@@XZ	4336D0	defined in alibilstream.cpp (lstream::ListFiles)
+?Bits_GetPixel@@YAIPBEII@Z	433940	defined in codecs.cpp (Bits_GetPixel (BMP codec))
+?Load@BmpCodec@@UAEHPAUImage@@PBDH@Z	4339A0	defined in codecs.cpp (BmpCodec::Load)
+_compress2	439FD0	zlib compress2 (library block)
+_uncompress	43A0E0	zlib uncompress (library block)
+_g_png_readptr	5BC048	pngglue.cpp
+_Zip_Compress	4394E0	zipglue.c
+_Png_ReadMem	439AD0	pngglue.cpp
+?Save@IffCodec@@UAEHPAUImage@@PBDH@Z	435720	IffCodec::Save (unsupported) in codecs.cpp
+?Save@TgaCodec@@UAEHPAUImage@@PBDH@Z	435FF0	TgaCodec::Save (unsupported) in codecs.cpp
+?Save@PcxCodec@@UAEHPAUImage@@PBDH@Z	4363D0	PcxCodec::Save (unsupported) in codecs.cpp
+?Save@XbmCodec@@UAEHPAUImage@@PBDH@Z	436E00	XbmCodec::Save (unsupported) in codecs.cpp
+??0XbmCodec@@QAE@XZ	436E10	XbmCodec::XbmCodec (not registered) in codecs.cpp
+?Load@XpmCodec@@UAEHPAUImage@@PBDH@Z	436E30	XpmCodec::Load (empty) in codecs.cpp
+?Save@XpmCodec@@UAEHPAUImage@@PBDH@Z	436E50	XpmCodec::Save (unsupported) in codecs.cpp
+??0XpmCodec@@QAE@XZ	436E60	XpmCodec::XpmCodec (not registered) in codecs.cpp
+?Load@XwdCodec@@UAEHPAUImage@@PBDH@Z	436E80	XwdCodec::Load (empty) in codecs.cpp
+?Save@XwdCodec@@UAEHPAUImage@@PBDH@Z	436EA0	XwdCodec::Save (unsupported) in codecs.cpp
+??0XwdCodec@@QAE@XZ	436EB0	XwdCodec::XwdCodec (not registered) in codecs.cpp
+??_GRasCodec@@UAEPAXI@Z	437B50	Codec scalar deleting destructor (all codecs' vtables: folded) in codecs.cpp
+?Save@GifCodec@@UAEHPAUImage@@PBDH@Z	437D70	GifCodec::Save (unsupported) in gifcodec.cpp
+?Ras_ExpandBits@@YAXPAEPBEH@Z	437560	Ras_ExpandBits (Sun raster) in codecs.cpp
+?Ras_SwapRB@@YAXPAEHH@Z	437640	Ras_SwapRB (Sun raster) in codecs.cpp
+?Gif_ReadLE16@@YAGPAVlstream@@@Z	437DA0	Gif_ReadLE16 in gifcodec.cpp
+?Gif_ReadSubBlock@@YAHPADPAVlstream@@@Z	437DE0	Gif_ReadSubBlock in gifcodec.cpp
+__imp__GetConsoleScreenBufferInfo@8	47504C	import: GetConsoleScreenBufferInfo
+__imp__GetModuleFileNameA@12	475044	import: GetModuleFileNameA
+__imp__GetStdHandle@4	475050	import: GetStdHandle
+__imp__GetSystemInfo@4	475064	import: GetSystemInfo
+__imp__GlobalMemoryStatus@4	475068	import: GlobalMemoryStatus
+__imp__SetConsoleTitleA@4	475048	import: SetConsoleTitleA
+?Ras_ReadBE32@@YAHPAIPAVlstream@@@Z	4375A0	Ras_ReadBE32 (Sun raster) in codecs.cpp
+?Ras_WriteBE32@@YAHHPAVfstream@@@Z	437A70	Ras_WriteBE32 (Sun raster) in codecs.cpp
+?Decode8@PcxHeader@@QAEXPAVlstream@@PAUImage@@@Z	436020	defined in codecs.cpp (PcxHeader::Decode8)
+?Decode24@PcxHeader@@QAEXPAVlstream@@PAUImage@@@Z	436120	defined in codecs.cpp (PcxHeader::Decode24)
+?Load@PcxCodec@@UAEHPAUImage@@PBDH@Z	4362B0	defined in codecs.cpp (PcxCodec::Load)
+?Save@BmpCodec@@UAEHPAUImage@@PBDH@Z	433F80	defined in codecs.cpp (BmpCodec::Save)
+?g_ras_rep_count@@3HA	5B9750	codecs.cpp: the Sun raster run count
+?g_ras_rep_byte@@3HA	5B9760	codecs.cpp: the Sun raster run value
+?Ras_ReadRle@@YAHPAEHHPAVlstream@@H@Z	437440	Ras_ReadRle (Sun raster) in codecs.cpp
+?Load@CelCodec@@UAEHPAUImage@@PBDH@Z	436400	defined in codecs.cpp (CelCodec::Load)
+?Save@CelCodec@@UAEHPAUImage@@PBDH@Z	4366C0	defined in codecs.cpp (CelCodec::Save)
+?g_ppm_token@@3PADA	5B9650	the PPM token
+?g_ppm_field@@3HA	5B9764	codecs.cpp
+?g_ppm_format@@3HA	5B9768	codecs.cpp
+?g_ppm_phase@@3HA	5B976C	codecs.cpp
+?g_ppm_width@@3HA	5B9770	codecs.cpp
+?g_ppm_height@@3HA	5B9774	codecs.cpp
+?g_ppm_scale@@3HA	5B9778	codecs.cpp
+?g_ppm_pos@@3HA	5B977C	codecs.cpp
+?g_ppm_size@@3HA	5B9780	codecs.cpp
+?g_ppm_data@@3PAEA	5B9784	codecs.cpp
+?g_ppm_comment@@3HA	5B9788	codecs.cpp
+?g_ppm_toklen@@3HA	5B978C	codecs.cpp
+?Load@PpmCodec@@UAEHPAUImage@@PBDH@Z	4348F0	defined in codecs.cpp (PpmCodec::Load)
+?Save@PpmCodec@@UAEHPAUImage@@PBDH@Z	434AA0	defined in codecs.cpp (PpmCodec::Save)
+?Ppm_Parse@@YAHPBEH@Z	434350	defined in codecs.cpp (Ppm_Parse (the PPM tokenizer))
+??0FontGlyph@@QAE@XZ	428270	defined in font3d.cpp (FontGlyph::FontGlyph (for the glyph array's EH vector constructor))
+?Font3D_Printf@@YAHPAUFont3D@@PAUDevice@@HHPBDZZ	429030	defined in font3d.cpp (Font3D_Printf)
+?TextWidth@Font3D@@QAEHPBD@Z	429080	defined in font3d.cpp (Font3D::TextWidth)
+?IsReady@Font3D@@QAEHXZ	4290F0	defined in font3d.cpp (Font3D::IsReady)
+?NotReady@Font3D@@QAEHXZ	429100	defined in font3d.cpp (Font3D::NotReady)
+??1FontGlyph@@QAE@XZ	429110	defined in font3d.cpp (FontGlyph::~FontGlyph (compiler-generated: the uv array's EH vector destructor))
+??0Font3D@@QAE@PAUImage@@PBDHH@Z	428670	defined in font3d.cpp (Font3D::Font3D(strip))
+??0Font3D@@QAE@PAUImage@@0PBDHH@Z	428700	defined in font3d.cpp (Font3D::Font3D(color, alpha))
+?Font3D_MergeAlpha@@YAHPAUImage@@0@Z	4287C0	defined in font3d.cpp (Font3D_MergeAlpha)
+??0Font3D@@QAE@PBD0HH@Z	428890	defined in font3d.cpp (Font3D::Font3D(file))
+??0Font3D@@QAE@PBD00HH@Z	428970	defined in font3d.cpp (Font3D::Font3D(colorfile, alphafile))
+??1Font3D@@QAE@XZ	428D40	defined in font3d.cpp (Font3D::~Font3D)
+?MeasureStrip@Font3D@@QAEIPAUImage@@PBDI@Z	4282A0	defined in font3d.cpp (Font3D::MeasureStrip)
+?Load@Font3D@@QAEXPAUImage@@PBDHH@Z	428AB0	defined in font3d.cpp (Font3D::Load)
+?PackStrip@Font3D@@QAEHPAUImage@@0PBDI@Z	4283A0	defined in font3d.cpp (Font3D::PackStrip)
+?Save@RasCodec@@UAEHPAUImage@@PBDH@Z	437670	defined in codecs.cpp (RasCodec::Save)
+?GetWidth@Display@@QAEHXZ	42D710	Display::GetWidth (ALIBI)
+?GetHeight@Display@@QAEHXZ	42D720	Display::GetHeight (ALIBI)
+??0FeScreen@@QAE@XZ	4210E0	defined in mainmenu.cpp (FeScreen::FeScreen)
+??1FeScreen@@QAE@XZ	421100	defined in mainmenu.cpp (FeScreen::~FeScreen)
+?ShowIntro@FeScreen@@QAEHXZ	421230	defined in mainmenu.cpp (FeScreen::ShowIntro)
+?Stub@FeScreen@@QAEHXZ	421250	defined in mainmenu.cpp (FeScreen::Stub)
+?TouchTimer@FeScreen@@QAEHXZ	421500	defined in mainmenu.cpp (FeScreen::TouchTimer)
+?FreeBack@FeScreen@@QAEHXZ	4217E0	defined in mainmenu.cpp (FeScreen::FreeBack)
+?RunMenu@FeScreen@@QAEHHHHHHH@Z	421930	defined in mainmenu.cpp (FeScreen::RunMenu)
+?Create@FeScreen@@QAEHXZ	421130	defined in mainmenu.cpp (FeScreen::Create)
+?Loading@FeScreen@@QAEHM@Z	421810	defined in mainmenu.cpp (FeScreen::Loading)
+?CloseDisplay@FeScreen@@QAEHXZ	421970	defined in mainmenu.cpp (FeScreen::CloseDisplay)
+_JpegDecodeMem	439B90	jpegglue.cpp: JpegDecodeMem
+_JpegWriteFile	439E70	jpegglue.cpp: JpegWriteFile
+_JpegGetPixels	439B20	jpegglue.cpp
+_JpegGetWidth	439B30	jpegglue.cpp
+_JpegGetHeight	439B40	jpegglue.cpp
+_JpegGetBpp	439B50	jpegglue.cpp
+_JpegGetBits	439B60	jpegglue.cpp
+_JpegGetScale	439B70	jpegglue.cpp
+_JpegGetWarnings	439B80	jpegglue.cpp
+?g_jpeg_file@@3PAEA	5B979C	jpegcodec.cpp: the file being decoded
+?Load@JpegCodec@@UAEHPAUImage@@PBDPAUJpegOptions@@@Z	438580	defined in jpegcodec.cpp (JpegCodec::Load)
+?Save@JpegCodec@@UAEHPAUImage@@PBDPAUJpegOptions@@@Z	438730	defined in jpegcodec.cpp (JpegCodec::Save)
+?Remap_ToPalette@@YAXHHPBEPAE0HH@Z	439020	Remap_ToPalette
+?NeuQuant_SRand@@YAXH@Z	438800	defined in neuquant.cpp (NeuQuant SRand)
+?NeuQuant_Rand@@YAHXZ	438810	defined in neuquant.cpp (NeuQuant Rand (the C library's generator, own seed))
+?Remap_ImageToPalette@@YAXPAUImage@@PBEH@Z	4393F0	defined in neuquant.cpp (Remap_ImageToPalette)
+??1Font@@QAE@XZ	424C30	defined in font.cpp (Font::~Font)
+?TextWidth@Font@@QAEHPBD@Z	424E20	defined in font.cpp (Font::TextWidth)
+??0Font@@QAE@PAUImage@@PBDHH@Z	424B00	defined in font.cpp (Font::Font)
+?DrawText@Font@@QAAXPAUImage@@HHPBDZZ	424C40	defined in font.cpp (Font::DrawText)
+?Load@PngCodec@@UAEHPAUImage@@PBDPAUPngOptions@@@Z	437B70	defined in pngcodec.cpp (PngCodec::Load)
+_PngGetPixels	439560	defined in pngglue.cpp (PngGetPixels)
+_PngGetWidth	439570	defined in pngglue.cpp (PngGetWidth)
+_PngGetHeight	439580	defined in pngglue.cpp (PngGetHeight)
+_PngGetBpp	439590	defined in pngglue.cpp (PngGetBpp)
+_PngGetBits	4395A0	defined in pngglue.cpp (PngGetBits)
+_PngGetWarnings	4395B0	defined in pngglue.cpp (PngGetWarnings)
+_Png_Warning	439B10	defined in pngglue.cpp (Png_Warning)
+?ShowLogo@FeScreen@@QAEHXZ	421260	defined in mainmenu.cpp (FeScreen::ShowLogo)
+?ShowCdScreen@FeScreen@@QAEHXZ	421510	defined in mainmenu.cpp (FeScreen::ShowCdScreen)
+_PngDecodeMem	4395C0	defined in pngglue.cpp (PngDecodeMem)
+?g_png_file@@3PAEA	5B9798	pngcodec.cpp: the file being decoded
+?AdjustHslPixels@Image@@SAHPAEHHHH@Z	42B630	Image::AdjustHslPixels (alibiimage.cpp; the name a guess)
+?ErrorText@Image@@UAEPBDXZ	4292C0	defined in alibiimage.cpp (Image::ErrorText)
+??0Image@@QAE@PBDH@Z	4294F0	defined in alibiimage.cpp (Image::Image(file, flags) (unreferenced))
+??0Image@@QAE@PBDPAX@Z	429530	defined in alibiimage.cpp (Image::Image(file, opts) (unreferenced; the same code))
+?Save@Image@@QAEHPBD@Z	429940	defined in alibiimage.cpp (Image::Save(file))
+?Stub1@Image@@QAEHH@Z	42BBD0	defined in alibiimage.cpp (Image::Stub1 (unreferenced, returns 0))
+?Stub2@Image@@QAEHHH@Z	42BBE0	defined in alibiimage.cpp (Image::Stub2 (unreferenced, returns 0))
+??_GImage@@UAEPAXI@Z	42BBF0	defined in alibiimage.cpp (Image scalar deleting destructor (compiler-generated))
+??_GObject@@UAEPAXI@Z	42BC10	defined in alibiimage.cpp (Object scalar deleting destructor (compiler-generated))
+?AdjustHsl@Image@@QAEHMMM@Z	42BA30	defined in alibiimage.cpp (Image::AdjustHsl)
+?Copy@Vec3@@QAEAAU1@ABU1@@Z	4094B0	defined in intro.cpp (Vec3::Copy (name unknown))
+??GVec3@@QBE?AU0@XZ	4094D0	defined in intro.cpp (Vec3::operator-())
+??YVec3@@QAEXABU0@@Z	409500	defined in intro.cpp (Vec3::operator+=)
+??ZVec3@@QAEXABU0@@Z	409530	defined in intro.cpp (Vec3::operator-=)
+?SetCross@Vec3@@QAEXABU1@0@Z	409600	defined in intro.cpp (Vec3::SetCross)
+?Normalized@@YA?AUVec3@@ABU1@@Z	409690	defined in intro.cpp (Normalized)
+?TranslationMatrix@@YA?AUMatrix@@ABUVec3@@@Z	4098E0	defined in intro.cpp (TranslationMatrix(const Vec3 &))
+?Assign@Vec3@@QAEXMMM@Z	409A40	defined in intro.cpp (Vec3::Assign (name unknown))
+?SRand@@YAXI@Z	409A60	defined in intro.cpp (SRand (game random seed))
+?Rand@@YAHXZ	409A70	defined in intro.cpp (Rand (game random numbers))
+??0TrackLimiter@@QAE@HH@Z	40C670	defined in game.cpp (TrackLimiter::TrackLimiter)
+?DebugDraw@TrackLimiter@@QAEXPAUDevice@@PAUCameraNode@@PBUMatrix@@@Z	40C7B0	defined in game.cpp (TrackLimiter::DebugDraw (unreferenced))
+?Car_Footprint@@YAXPAUTrafficCar@@PAUVec3@@@Z	40CF00	defined in game.cpp (Car_Footprint)
+?SideTest@@YAHPBUVec3@@00@Z	420960	defined in game.cpp (SideTest, out of line)
+?PushOut@TrackLimiter@@QAE?AUVec3@@PAUTrafficCar@@U2@@Z	40D180	defined in game.cpp (TrackLimiter::PushOut)
+?Normalize@@YA?AURect@@U1@@Z	42BC30	defined in alibiobject.cpp (Normalize (rectangle, by value))
+?Alibi_Rand@@YAHXZ	42BC80	defined in alibiobject.cpp (Alibi_Rand (unreferenced))
+?ErrorText@Object@@UAEPBDXZ	42BCC0	defined in alibiobject.cpp (Object::ErrorText (a tail call: a jmp))
+?IsError@Object@@QAEHXZ	42BD00	defined in alibiobject.cpp (Object::IsError)
+?Image_BlendRow@@YAXHPAE0H@Z	42ACA0	Image_BlendRow (alibiimage.cpp; the name a guess)
+?Image_BlendRow16x@@YAXHHPAE0H@Z	42AF70	Image_BlendRow16x (alibiimage.cpp; the name a guess)
+?Gif_DecodeLZW@@YAHPAUImage@@PAVlstream@@@Z	437E40	Gif_DecodeLZW in gifcodec.cpp
+?IsReady@TrackSection@@QAEHXZ	40E710	defined in game.cpp (TrackSection::IsReady)
+?IsFailed@TrackSection@@QAEHXZ	40E720	defined in game.cpp (TrackSection::IsFailed)
+?UploadTextures@TrackSection@@QAEHPAUDevice@@@Z	40F940	defined in game.cpp (TrackSection::UploadTextures)
+?Attach@TrackSection@@QAEHPAU1@@Z	40F710	defined in game.cpp (TrackSection::Attach)
+?SetHeight@TrackSection@@QAEXM@Z	40F6B0	defined in game.cpp (TrackSection::SetHeight)
+?Unload@TrackSection@@QAEXXZ	40E680	defined in game.cpp (TrackSection::Unload (no callers))
+??0TrackSection@@QAE@XZ	40DA30	defined in game.cpp (TrackSection::TrackSection)
+??0TrackSection@@QAE@HHHH@Z	40DB20	defined in game.cpp (TrackSection::TrackSection(int, int, int, int) (no callers))
+?Rotate@TrackSection@@QAEXABUMatrix@@@Z	40F820	defined in game.cpp (TrackSection::Rotate)
+??_GTrackSection@@UAEPAXI@Z	420A40	defined in game.cpp (TrackSection scalar deleting destructor (game main's copy; the same code))
+?Init@TrackSection@@QAEXPAUSectionTemplate@@HH@Z	40E320	defined in game.cpp (TrackSection::Init)
+?Dot@Vec3@@QBEMABU1@@Z	420A20	Vec3::Dot
+?DrawAxes@Node@@QAEXPAUDevice@@M@Z	45B980	defined in nodes3dge.cpp (Node::DrawAxes (debug axes, static material and vertices))
+?DrawPivotAxes@Node@@QAEXPAUDevice@@M@Z	45BBA0	defined in nodes3dge.cpp (Node::DrawPivotAxes (the axes from the pivot))
+?DrawBox@Extent@@QAEXPAUDevice@@@Z	4604F0	defined in bounds3dge.cpp (Extent::DrawBox (the bounding box as 12 lines))
+?DrawSphere@Extent@@QAEXPAUDevice@@@Z	460650	defined in bounds3dge.cpp (Extent::DrawSphere (three circles))
+?Visible@Extent@@QAEHPAUDevice@@PAUCamera@@@Z	460860	defined in bounds3dge.cpp (Extent::Visible (the box on screen))
+?Select@LodList@@QAEPAXM@Z	4604B0	defined in bounds3dge.cpp (LodList::Select)
+_?$S1@?BG@??Render@ObjectNode@@UAEHPAUDevice@@PAUNode@@@Z@4EA	5D3BC8	ObjectNode::Render: its statics' guard bits
+_?wiremat@?BG@??Render@ObjectNode@@UAEHPAUDevice@@PAUNode@@@Z@4UMaterial@@A	5D3BD0	ObjectNode::Render: the wireframe's static material
+_?v@?BG@??Render@ObjectNode@@UAEHPAUDevice@@PAUNode@@@Z@4UGVertex@@A	5D3C10	ObjectNode::Render: the wireframe's static vertex
+?Pick@PickResult@@QAEHPAUNode@@PAURay@@@Z	460FE0	defined in pick.cpp (PickResult::Pick)
+?GroundProbe@@YAHXZ	401D20	defined in vec3.cpp (GroundProbe (g_ground_probe getter))
+??0LensFlare@@QAE@PAUSpriteQuad@@PAUNode@@@Z	4010B0	defined in vec3.cpp (LensFlare::LensFlare(sun, scene) (unreferenced))
+??0LensFlare@@QAE@PAUMaterial@@PAUNode@@@Z	401110	defined in vec3.cpp (LensFlare::LensFlare(material, scene) (unreferenced))
+?LoadShared@LensFlare@@QAEXPBU1@PBUFlareRecord@@H@Z	4013F0	defined in vec3.cpp (LensFlare::LoadShared (unreferenced))
+?DrawElements@LensFlare@@QAEXPAUDevice@@PAUVec3@@M@Z	401580	defined in vec3.cpp (LensFlare::DrawElements)
+??0PickResult@@QAE@XZ	460FD0	defined in pick.cpp (PickResult::PickResult)
+?g_car_489a68@@3HA	489A68	g_car_489a68: unknown car-model global (cleared by CarModel_Prepare and CarSpec_Build)
+??6ostream@@QAEAAV0@H@Z	4657B8	runtime: ostream::operator<<(int)
+?Scale@Vec3@@QAEXM@Z	409560	Vec3::operator*=(float) as a second, throw() declaration (car.cpp: ProbeGround and GroundSlide see it as non-throwing)
+?CarLightPos@@YA?AUVec3@@HHH@Z	408180	CarLightPos (car.cpp)
+?CloneShared@@YAPAUObjectNode@@PBU1@@Z	401D70	CloneShared (car.cpp)
+?CloneSkinned@@YAPAUObjectNode@@PBU1@PAUTexCache@@PBD@Z	401FA0	CloneSkinned (car.cpp)
+?g_car_current@@3HA	5B4BE4	g_car_current (the current car index into g_racers)
+?FromAxisAngle@@YA?AUMathMatrix@@ABUVec3@@M@Z	45E220	FromAxisAngle (game.cpp names it as returning MathMatrix)
+?Track_Build@@YAXXZ	4111D0	Track_Build
+?Load@GifCodec@@UAEHPAUImage@@PBDH@Z	438160	GifCodec::Load
+?Load@RasCodec@@UAEHPAUImage@@PBDH@Z	436ED0	RasCodec::Load
+_jpeg_alibi_jmpbuf	4410E0	jpeg_alibi_jmpbuf (ALIBI's libjpeg error manager: the longjmp buffer)
+_jpeg_std_error	4410F0	jpeg_std_error (libjpeg)
+_jpeg_CreateDecompress	43FE10	jpeg_CreateDecompress (libjpeg)
+_jpeg_destroy_decompress	43FEE0	jpeg_destroy_decompress (libjpeg)
+_jpeg_read_header	43FF60	jpeg_read_header (libjpeg)
+_jpeg_finish_decompress	4402E0	jpeg_finish_decompress (libjpeg)
+_jpeg_start_decompress	4403B0	jpeg_start_decompress (libjpeg)
+_jpeg_read_scanlines	440510	jpeg_read_scanlines (libjpeg)
+_jpeg_calc_output_dimensions	440790	jpeg_calc_output_dimensions (libjpeg)
+_jpeg_alibi_mem_src	440F20	jpeg_alibi_mem_src (ALIBI's in-memory libjpeg source)
+_png_create_read_struct	43A1A0	png_create_read_struct (libpng 0.96)
+_png_read_info	43A3E0	png_read_info (libpng)
+_png_read_update_info	43A740	png_read_update_info (libpng)
+_png_read_rows	43ABC0	png_read_rows (libpng)
+_png_read_end	43AC80	png_read_end (libpng)
+_png_destroy_read_struct	43AF30	png_destroy_read_struct (libpng)
+_png_set_bgr	43B230	png_set_bgr (libpng)
+_png_set_swap	43B240	png_set_swap (libpng)
+_png_set_packing	43B260	png_set_packing (libpng)
+_png_set_interlace_handling	43B2D0	png_set_interlace_handling (libpng)
+_png_set_filler	43B300	png_set_filler (libpng)
+_png_set_swap_alpha	43B350	png_set_swap_alpha (libpng)
+_png_set_background	43B780	png_set_background (libpng)
+_png_set_strip_16	43B7F0	png_set_strip_16 (libpng)
+_png_set_gamma	43BFD0	png_set_gamma (libpng)
+_png_set_expand	43C010	png_set_expand (libpng)
+_png_get_valid	43F5E0	png_get_valid (libpng)
+_png_get_gAMA	43F700	png_get_gAMA (libpng)
+_png_get_IHDR	43F760	png_get_IHDR (libpng)
+_png_set_read_fn	43FA80	png_set_read_fn (libpng)
+_png_check_sig	43FB90	png_check_sig (libpng)
+_png_create_info_struct	43FCC0	png_create_info_struct (libpng)
+_prepare_for_output_pass	440DA0	prepare_for_output_pass (libjpeg jdmaster, static)
+_finish_output_pass	440EF0	finish_output_pass (libjpeg jdmaster, static)
+_master_selection	440B20	master_selection (libjpeg jdmaster, static)
+_png_read_start_row	4474D0	png_read_start_row (libpng)
+_png_read_transform_info	43CA70	png_read_transform_info (libpng)
+_calloc	468074	calloc (CRT)
+_free	467F5A	free (CRT)
+_malloc	467EA8	malloc (CRT)
+_memset	467E50	memset (CRT)
+_memcpy	467B10	memcpy (CRT)
+?g_remap_spread_table@@3PAIA	5BABB0	g_remap_spread_table (the remap's bit-spread table)
+?g_remap_perm@@3PAIA	5BAFB0	g_remap_perm (the remap's palette indices by key)
+?g_remap_codes@@3PAIA	5BBBB0	g_remap_codes (the remap's sorted palette keys)
+?g_mip_pixels@@3QBHB	4772C4	g_mip_pixels (the pixels of a full mip chain per size)
+?Resize@Image@@UAEXHH@Z	42A540	Image::Resize (virtual, void)
+?g_intro_flare@@3PAUImage@@A	49C698	g_intro_flare (the intro flash's flare image)
+?g_spark_y@@3PAHA	49C69C	g_spark_y[64] (the intro flash's sparkles)
+?g_spark_x@@3PAHA	49C79C	g_spark_x[64] (the intro flash's sparkles)
+?g_flash_angles@@3PAMA	49C8A0	g_flash_angles[256] (the intro flash's rays)
+?g_fx_frame@@3HA	49CDA8	g_fx_frame (the intro flash's frame counter)
+?IntroFlash@@YAXHHPAUImage@@@Z	40A5B0	IntroFlash
+?Load@XbmCodec@@UAEHPAUImage@@PBDH@Z	436860	XbmCodec::Load
+?Load@TgaCodec@@UAEHPAUImage@@PBDH@Z	435750	TgaCodec::Load
+?Load@IffCodec@@UAEHPAUImage@@PBDH@Z	434D50	IffCodec::Load
+?g_comet_vx@@3MA	47B4D4	g_comet_vx (the intro comet's starting velocity x)
+?g_comet_vy@@3MA	47B4D8	g_comet_vy (the intro comet's starting velocity y)
+?g_comet_speed@@3MA	47B4DC	g_comet_speed (the comet's step factor)
+?g_comet_accel1@@3MA	47B4E0	g_comet_accel1 (steering towards the comet's first target)
+?g_comet_accel2@@3MA	47B4E4	g_comet_accel2 (steering towards the second)
+?IntroComet@@YAXHHHHPAUImage@@@Z	40AAE0	IntroComet
+?IntroRand@@YAMXZ	409AA0	IntroRand
+?g_intro_mask@@3PAEA	489A88	g_intro_mask (the intro's 320x240 logo mask)
+?g_intro_refl@@3PAUImage@@A	49C688	g_intro_refl (the intro logo's reflection image)
+?g_intro_glow@@3PAUImage@@A	49C68C	g_intro_glow (the intro's 8-bit effect image)
+?g_intro_cy@@3HA	49C690	g_intro_cy (the intro flash's centre y)
+?g_intro_cx@@3HA	49C694	g_intro_cx (the intro flash's centre x)
+?g_intro_logo@@3PAUImage@@A	49C89C	g_intro_logo (the intro's grey logo)
+?g_intro_clock@@3MA	49CCA0	g_intro_clock (the intro's frame clock, 300 to 542)
+?NeuQuant_Quantize@@YAXPAUImage@@H@Z	438840	defined in neuquant.cpp (NeuQuant Quantize (an image to 8 bits))
+?GroundSlide@Car@@QAEHABUVec3@@ABUMatrix@@@Z	405610	Car::GroundSlide
+??0Vec3c@@QAE@MMM@Z	409490	Vec3c::Vec3c: Vec3 constructed by the out-of-line three-float constructor (game.cpp: Object_EnvMapUV's ax; once GroundSlide)
+?ProbeGround@Car@@QAEHABUVec3@@ABUMatrix@@@Z	404930	Car::ProbeGround
+?FromAxisAngle@@YA?AUMatrix@@ABUVec3@@M@Z	45E220	FromAxisAngle as car.cpp declares it
+?Set@Matrix@@QAEXABU1@@Z	409700	Matrix::Set (car.cpp's and game.cpp's name for Matrix::operator=; the copy in the program is intro.cpp's)
+?Set@CarBrake@@QAEMM@Z	402480	CarBrake::Set (amount clamped to [0, 1], times scale)
+?SetSlip@Wheel@@QAEXM@Z	402960	Wheel::SetSlip (empty)
+?g_steer_flags@@3HA	47B0C0	g_steer_flags (bit 0 front wheels steer, bit 1 rear counter-steer)
+?g_phys_wheel@@3HA	489A80	g_phys_wheel (the wheel of the force computation)
+?g_dbg_draw@@3HA	489A78	g_dbg_draw (the physics overlay flag)
+?Value3@GameConfig@@QBEMXZ	428220	GameConfig::Value3 (the limit of a wheel's slip)
+?GetGameConfig@@YAPAUGameConfig@@XZ	428260	GetGameConfig
+?DebugCircle@@YAXH@Z	402B20	DebugCircle
+?DebugVector@@YAXHUVec3@@0@Z	402D80	DebugVector
+?FromEuler@@YA?AUEulerMatrix@@MMM@Z	45E0E0	FromEuler as car.cpp declares it (its result with an inline destructor)
+?GetDriven@Wheel@@QAEHXZ	402640	Wheel::GetDriven
+?ScaledDir@Wheel@@QAE?AUVec3@@USVec@@M@Z	4026E0	Wheel::ScaledDir (its velocity parameter an SVec, car.cpp)
+?Place@TrackSection@@QAEHAAUVec3@@MM@Z	40E730	TrackSection::Place
+??DMatrix@@QBE?AUMathMatrix@@ABUEulerMatrix@@@Z	409740	Matrix::operator*(const EulerMatrix &) as game.cpp declares it (the same product, folded)
+??XMatrix@@QAEXABU0@@Z	420A90	Matrix::operator*= (game main's file)
+??XVec3@@QAEXABUMathMatrix@@@Z	409590	Vec3::operator*=(const MathMatrix &) as game.cpp declares it (point times matrix)
+?EulerRotation@@YA?AUMathMatrix@@MMM@Z	45E0E0	FromEuler with a MathMatrix result, as game.cpp declares it (the same function)
+?Hud_CourseMap@@YAHPAUDevice@@HHPAUFont3D@@@Z	416760	Hud_CourseMap (the race map; game main's file)
+_?pos_point@?BB@??Hud_CourseMap@@YAHPAUDevice@@HHPAUFont3D@@@Z@4UGVertex@@A	49E0F0	Hud_CourseMap's static GVertex
+_?$S46@?BB@??Hud_CourseMap@@YAHPAUDevice@@HHPAUFont3D@@@Z@4EA	5B42D8	Hud_CourseMap's static-init guard
+game.cpp:_$E47	417AB0	game.cpp: atexit destructor of Hud_CourseMap's static vertex [pos_point]
+?ScaleMatrix@@YA?AUMathMatrix@@MMM@Z	409890	ScaleMatrix with a MathMatrix result (game.cpp)
+??4Matrix@@QAEXABUMathMatrix@@@Z	409700	Matrix::operator=(const MathMatrix &) (scene3dge.cpp's form; the copy in the program is intro.cpp's)
+??0MainPage@@QAE@XZ	421C10	MainPage::MainPage (mainmenu.cpp)
+??0OptionsPage@@QAE@XZ	421E20	OptionsPage::OptionsPage (mainmenu.cpp)
+??0DuelPage@@QAE@XZ	422060	DuelPage::DuelPage (mainmenu.cpp)
+??0TrialPage@@QAE@XZ	4222C0	TrialPage::TrialPage (mainmenu.cpp)
+??0CarPage@@QAE@XZ	422520	CarPage::CarPage (mainmenu.cpp)
+??1MainPage@@QAE@XZ	421D70	MainPage::~MainPage (mainmenu.cpp)
+??1OptionsPage@@QAE@XZ	421F90	OptionsPage::~OptionsPage (mainmenu.cpp)
+??1DuelPage@@QAE@XZ	422210	DuelPage::~DuelPage (mainmenu.cpp)
+??1TrialPage@@QAE@XZ	422470	TrialPage::~TrialPage (mainmenu.cpp)
+??1CarPage@@QAE@XZ	422930	CarPage::~CarPage (mainmenu.cpp)
+?ShowCar@CarPage@@QAEHHH@Z	422A20	CarPage::ShowCar (mainmenu.cpp)
+?RestoreBackground@MenuPage@@QAEXPAUImage@@@Z	421B40	MenuPage::RestoreBackground (mainmenu.cpp)
+?RestoreRect@MenuPage@@QAEXPAUImage@@PBURect@@@Z	421B70	MenuPage::RestoreRect (mainmenu.cpp)
+?Fe_Transition@@YAXPAUDisplay@@PAUImage@@1M@Z	422AF0	Fe_Transition (mainmenu.cpp; the unused step parameter)
+?Fe_MergeAlpha@@YAHPAUImage@@0@Z	422DA0	Fe_MergeAlpha (mainmenu.cpp)
+?Clip@Mouse@@QAEXHHHH@Z	42EAE0	Mouse::Clip (ALIBI)
+?SetPos@Mouse@@QAEXHH@Z	42EB30	Mouse::SetPos (ALIBI)
+?GetY@Mouse@@QAEHXZ	42EB60	Mouse::GetY (ALIBI)
+?Game_GetVoodooAvailable@@YAHXZ	416720	Game_GetVoodooAvailable (game.cpp)
+?Game_GetD3DAvailable@@YAHXZ	416730	Game_GetD3DAvailable (game.cpp)
+?Game_GetBestTime@@YAMH@Z	416740	Game_GetBestTime (game.cpp)
+?Race_FormatTime@@YAPBDM@Z	40C2C0	Race_FormatTime (game.cpp)
+?g_driver_count@@3HA	4806F0	g_driver_count (front end: the render drivers offered)
+?g_towns@@3PAUTownName@@A	4806F8	g_towns (front end: town names, 30 bytes each; 48/49 the random mission's)
+?g_missions@@3PAUMission@@A	480ED8	g_missions (front end: 32 missions of 0x20 bytes)
+?g_pointer_names@@3PAY0BO@DA	4812D8	g_pointer_names (front end: the 30 mouse pointer pictures)
+?g_fe_pointer_frames@@3PAPAUImage@@A	5B4C38	g_fe_pointer_frames (front end: the animated mouse pointer)
+?g_fe_5B4CC0@@3HA	5B4CC0	g_fe_5B4CC0 (front end: cleared by the main menu)
+?g_fe_prev_lmb@@3HA	5B4CC4	g_fe_prev_lmb (front end: the last frame's left button)
+?g_fe_glide_ok@@3HA	5B4CC8	g_fe_glide_ok (front end: Voodoo/Glide available)
+?g_fe_d3d_ok@@3HA	5B4CCC	g_fe_d3d_ok (front end: Direct3D available, always 1)
+?g_fe_5B4CD0@@3HA	5B4CD0	g_fe_5B4CD0 (front end: set to 1 by the main menu)
+?g_fe_track_sel@@3HA	5B4CD4	g_fe_track_sel (front end: the mission shown on the track pages)
+?g_fe_ptr_frame@@3HA	5B4CD8	g_fe_ptr_frame (front end: the mouse pointer's frame)
+?g_fe_from_prefix@@3PADA	5B4D0C	g_fe_from_prefix (front end: empty)
+?g_fe_to_prefix@@3PADA	5B4D10	g_fe_to_prefix (front end: empty)
+__chkstk	466F20	runtime: _chkstk
+# GameMain (game.cpp, installed 2026-11-01): what its calls and globals point at, read from the original through
+# the instruction alignment (matching/wip/gamemain/relocmap.py)
+??0CarCoach@@QAE@XZ	406780	CarCoach::CarCoach (GameMain's declaration)
+??0CarCoupe@@QAE@XZ	407620	CarCoupe::CarCoupe (GameMain's declaration)
+??0CarHatch1@@QAE@XZ	407050	CarHatch1::CarHatch1 (GameMain's declaration)
+??0CarHatch2@@QAE@XZ	407900	CarHatch2::CarHatch2 (GameMain's declaration)
+??0CarPorsche@@QAE@XZ	407330	CarPorsche::CarPorsche (GameMain's declaration)
+??0CarSaloon1@@QAE@XZ	406A70	CarSaloon1::CarSaloon1 (GameMain's declaration)
+??0CarSaloon2@@QAE@XZ	406D60	CarSaloon2::CarSaloon2 (GameMain's declaration)
+??0CarVan1@@QAE@XZ	407BF0	CarVan1::CarVan1 (GameMain's declaration)
+??0CarVan2@@QAE@XZ	407EE0	CarVan2::CarVan2 (GameMain's declaration)
+??0Driver@@QAE@PBD@Z	460180	Driver::Driver (GameMain's declaration)
+??0GameConfig@@QAE@PBD@Z	427FB0	GameConfig::GameConfig (GameMain's declaration)
+??0Keyboard@@QAE@XZ	42F880	Keyboard::Keyboard (GameMain's declaration)
+??0Mouse@@QAE@XZ	42EA20	Mouse::Mouse (GameMain's declaration)
+??0Rain@@QAE@XZ	415A60	Rain::Rain (GameMain's declaration)
+??0SaveData@@QAE@PBD@Z	427CE0	SaveData::SaveData (GameMain's declaration)
+??0ShadowMat@@QAE@PAUTexCache@@@Z	408D20	ShadowMat::ShadowMat (GameMain's declaration)
+??0Sky@@QAE@PBD@Z	40F970	Sky::Sky (GameMain's declaration)
+??0TrafficCar@@QAE@PAUCarSpec@@HHH@Z	411CF0	TrafficCar::TrafficCar (GameMain's declaration)
+??1CameraNode@@UAE@XZ	45F5C0	Camera::~Camera (GameMain's declaration)
+??1Params@@QAE@XZ	409480	Params::~Params (implicit, folded with the empty destructors; GameMain's declaration)
+??1Rain@@QAE@XZ	415A70	Rain::~Rain (GameMain's declaration)
+??1ShadowMat@@QAE@XZ	408E00	ShadowMat::~ShadowMat (GameMain's declaration)
+??1Sky@@QAE@XZ	40FB90	Sky::~Sky (GameMain's declaration)
+??1Sun@@QAE@XZ	40FE00	Sun::~Sun (GameMain's declaration)
+??DMathMatrix@@QBE?AU0@ABUMatrix@@@Z	409740	Matrix::operator* (as MathMatrix's; GameMain's declaration)
+??_GSaveData@@QAEPAXI@Z	420BC0	SaveData scalar deleting destructor (compiler-generated, game main's file)
+?Add@TexCache@@QAEPAUTexture@@PAU2@@Z	45C8E0	TexCache::Add (GameMain's declaration)
+?CarModel_Prepare@@YAHPAPAUObjectNode@@PAUSceneLoader@@HPAUTexture@@IH@Z	4082B0	CarModel_Prepare (GameMain's declaration)
+?CarSpec_Build@@YAHPAUTexCache@@PAUCarSpec@@PAPAUObjectNode@@HPAUSpriteElem@@33HPBD@Z	408700	CarSpec_Build (GameMain's declaration)
+?Cars_Collide@@YAHPAUTrafficCar@@0H@Z	415DF0	Cars_Collide (GameMain's declaration)
+?Cd_Root@@YAPADXZ	429120	Cd_Root (GameMain's declaration)
+?ClearAll@Device@@QAEXXZ	45C9B0	Device::ClearAll (GameMain's declaration)
+?ControlJoystick@TrafficCar@@QAEXPAUJoystick@@@Z	415590	TrafficCar::ControlJoystick (GameMain's declaration)
+?ControlMouse@TrafficCar@@QAEXPAUMouse@@@Z	415000	TrafficCar::ControlMouse (GameMain's declaration)
+?Draw@ShadowMat@@QAEHPAUDevice@@PAUCarSpec@@HPAUCameraNode@@@Z	408E30	ShadowMat::Draw (GameMain's declaration)
+?ElapsedMs@GameTimer@@QAE_JXZ	40C5B0	GameTimer::ElapsedMs (GameMain's declaration)
+?Failed@Scenery@@QAEHXZ	411190	Scenery::Failed (GameMain's declaration)
+?GetCamera@SceneLoader@@QAEPAUCameraNode@@H@Z	4615E0	SceneLoader::GetCamera (GameMain's declaration)
+?GetDefaultDevice@Driver@@QAEPAUDevice@@XZ	460300	Driver::GetDefaultDevice (GameMain's declaration)
+?IsValid@Driver@@QAEHXZ	4602C0	Driver::IsValid (GameMain's declaration)
+?Music_InGame@@YAHH@Z	40BC90	Music_InGame (GameMain's declaration)
+?Music_Menu@@YAHH@Z	40BB70	Music_Menu (GameMain's declaration)
+?Object_CalcAngleNormals@@YAXPAUObjectNode@@@Z	40D4F0	Object_CalcAngleNormals (GameMain's declaration)
+?Object_EnvMapUV@@YAXPBUMatrix@@PBUVec3@@PAUObjectNode@@PBUNode@@HM@Z	40D6F0	Object_EnvMapUV (GameMain's declaration)
+?PassThrough@@YAHH@Z	40BA40	PassThrough (GameMain's declaration)
+?Push@TrackLimiter@@QAE?AUVec3@@PBUNode@@MM@Z	40C950	TrackLimiter::Push (GameMain's declaration)
+?RankAll@@YAXPAPAUTrafficCar@@@Z	411C50	RankAll (GameMain's declaration)
+?Show@Rain@@QAEXPAUDevice@@PAUCameraNode@@PBUMatrix@@@Z	415A80	Rain::Show (GameMain's declaration)
+?Render@Sky@@QAEXPAUDevice@@PAUCameraNode@@@Z	40FC00	Sky::Render (GameMain's declaration)
+?Render@Sun@@QAEXPAUDevice@@PAUCameraNode@@@Z	40FE10	Sun::Render (GameMain's declaration)
+?SectionTemplate_Prepare@@YAXPAUSectionTemplate@@@Z	40DD80	SectionTemplate_Prepare (GameMain's declaration)
+?SetGameConfig@@YAXPAUGameConfig@@@Z	428250	SetGameConfig (GameMain's declaration)
+?SetRotation@SpriteElem@@QAEXM@Z	420B80	SpriteElem::SetRotation (game main's file)
+?Sfx_Free@@YAXXZ	40C1A0	Sfx_Free (GameMain's declaration)
+?Sfx_Load@@YAHXZ	40BDC0	Sfx_Load (GameMain's declaration)
+?Start@GameTimer@@QAEXXZ	40C620	GameTimer::Start (GameMain's declaration)
+?UploadPicture@Sky@@QAEXPAUDevice@@@Z	40FBC0	Sky::UploadPicture (GameMain's declaration)
+?g_5B4C14@@3HA	5B4C14	g_5B4C14 (GameMain's declaration)
+?g_anims@@3PAPAULoader3DS@@A	5B4BD4	g_anims (GameMain's declaration)
+?g_attach_hi@@3HA	5B4B80	g_attach_hi (GameMain's declaration)
+_g_attach_lo	5B4B7C	g_attach_lo (GameMain's declaration; game.cpp, static)
+?g_car_array@@3PAPAUCarSpec@@A	49CDF0	g_car_array (GameMain's declaration)
+?g_cheat@@3HA	5B4C28	g_cheat (GameMain's declaration)
+?g_chrome_tex@@3PAUTexture@@A	5B4BA4	g_chrome_tex (as Texture *; GameMain's declaration)
+?g_cur_car@@3HA	5B4BDC	g_cur_car (GameMain's declaration)
+?g_debug_car@@3HA	5B4C20	g_debug_car (GameMain's declaration)
+?g_debug_hud@@3HA	5B4C1C	g_debug_hud (GameMain's declaration)
+?g_debug_key_prev@@3HA	5B4C24	g_debug_key_prev (GameMain's declaration)
+?g_hand@@3PAUSpriteElem@@A	5B4BF0	g_hand (GameMain's declaration)
+?g_intro_done@@3HA	5B4C0C	g_intro_done (GameMain's declaration)
+?g_cur_point@@3HA	5B4C00	g_cur_point (GameMain's declaration)
+?g_race_state@@3HA	5B4BD0	g_race_state (GameMain's declaration)
+?g_restart@@3HA	5B4C18	g_restart (GameMain's declaration)
+?g_scene_5B4C04@@3PAUScene@@A	5B4C04	g_scene_5B4C04 (GameMain's declaration)
+?g_trackside_list@@3PAPAUScenery@@A	49CE70	g_trackside_list (GameMain's declaration)
+?g_scenery_count@@3HA	5B4B90	g_scenery_count (GameMain's declaration)
+?g_section_desc@@3PAUSectionDesc@@A	47D640	g_section_desc (GameMain's declaration)
+?g_seq@@3PAUSeqRow@@A	47E740	g_seq (GameMain's declaration)
+?g_sky_colours@@3PAIA	47B890	g_sky_colours (GameMain's declaration)
+?g_sky_names@@3PAUSkyName@@A	47B5C0	g_sky_names (GameMain's declaration)
+?g_smoke@@3PAUDamageSmoke@@A	5B4BA8	g_smoke (GameMain's declaration)
+?g_speedo@@3PAUSpriteElem@@A	5B4BEC	g_speedo (GameMain's declaration)
+?g_view@@3HA	47B5B8	g_view (GameMain's declaration)
+game.cpp:_$E49	420840	game.cpp: GameMain's atexit destructor of fmat
+game.cpp:_$E50	420820	game.cpp: GameMain's atexit destructor of fade_quad
+game.cpp:_$E51	420800	game.cpp: GameMain's atexit destructor of finish_vs
+game.cpp:_$E52	4207F0	game.cpp: GameMain's atexit destructor of end_material
+_?$S48@?DJ@??GameMain@AppInfo@@QAEHXZ@4EA	5B4020	GameMain's guard flags of its function-local statics
+_?fmat@?EGI@??GameMain@AppInfo@@QAEHXZ@4UMaterial@@A	49E248	GameMain's function-local static fmat
+_?end_material@?EPJ@??GameMain@AppInfo@@QAEHXZ@4UMaterial@@A	49CDB0	GameMain's function-local static end_material
+_?fade_quad@?EGI@??GameMain@AppInfo@@QAEHXZ@4PAUGVertex@@A	49E128	GameMain's function-local static fade_quad
+_?finish_vs@?EPJ@??GameMain@AppInfo@@QAEHXZ@4PAUGVertex@@A	5B42E0	GameMain's function-local static finish_vs
+_?sky_dome_index@?DJ@??GameMain@AppInfo@@QAEHXZ@4HA	5B3F24	GameMain's function-local static sky_dome_index
+?CloneMesh@@YAPAUObjectNode@@PBU1@@Z	401E90	CloneMesh (car.cpp)
+# libjpeg 6a public entry points (2026-11-01, from the inventory; statics per file)
+_jpeg_abort_decompress	43FEF0	jpeg_abort_decompress (libjpeg)
+_jpeg_set_marker_processor	43FF00	jpeg_set_marker_processor (libjpeg)
+_jpeg_consume_input	43FFE0	jpeg_consume_input (libjpeg)
+_jpeg_input_complete	440260	jpeg_input_complete (libjpeg)
+_jpeg_has_multiple_scans	4402A0	jpeg_has_multiple_scans (libjpeg)
+_jpeg_read_raw_data	4405B0	jpeg_read_raw_data (libjpeg)
+_jpeg_start_output	440670	jpeg_start_output (libjpeg)
+_jpeg_finish_output	4406E0	jpeg_finish_output (libjpeg)
+_jpeg_new_colormap	440A60	jpeg_new_colormap (libjpeg)
+_jinit_master_decompress	440AE0	jinit_master_decompress (libjpeg)
+_jpeg_CreateCompress	4411E0	jpeg_CreateCompress (libjpeg)
+_jpeg_destroy_compress	4412A0	jpeg_destroy_compress (libjpeg)
+_jpeg_abort_compress	4412B0	jpeg_abort_compress (libjpeg)
+_jpeg_suppress_tables	4412C0	jpeg_suppress_tables (libjpeg)
+_jpeg_finish_compress	441310	jpeg_finish_compress (libjpeg)
+_jpeg_write_marker	441420	jpeg_write_marker (libjpeg)
+_jpeg_write_tables	441480	jpeg_write_tables (libjpeg)
+_jpeg_start_compress	4414F0	jpeg_start_compress (libjpeg)
+_jpeg_write_scanlines	441570	jpeg_write_scanlines (libjpeg)
+_jpeg_write_raw_data	441640	jpeg_write_raw_data (libjpeg)
+_jpeg_add_quant_table	441710	jpeg_add_quant_table (libjpeg)
+_jpeg_set_linear_quality	4417D0	jpeg_set_linear_quality (libjpeg)
+_jpeg_quality_scaling	441810	jpeg_quality_scaling (libjpeg)
+_jpeg_set_quality	441840	jpeg_set_quality (libjpeg)
+_jpeg_set_defaults	441870	jpeg_set_defaults (libjpeg)
+_jpeg_default_colorspace	441A40	jpeg_default_colorspace (libjpeg)
+_jpeg_set_colorspace	441AC0	jpeg_set_colorspace (libjpeg)
+_jpeg_stdio_dest	441DB0	jpeg_stdio_dest (libjpeg)
+_jinit_input_controller	4478D0	jinit_input_controller (libjpeg)
+_jpeg_resync_to_restart	447F10	jpeg_resync_to_restart (libjpeg)
+_jinit_marker_reader	448130	jinit_marker_reader (libjpeg)
+_jinit_memory_mgr	449B80	jinit_memory_mgr (libjpeg)
+_jpeg_abort	44A7A0	jpeg_abort (libjpeg)
+_jpeg_destroy	44A7D0	jpeg_destroy (libjpeg)
+_jpeg_alloc_quant_table	44A800	jpeg_alloc_quant_table (libjpeg)
+_jpeg_alloc_huff_table	44A820	jpeg_alloc_huff_table (libjpeg)
+_jdiv_round_up	44A840	jdiv_round_up (libjpeg)
+_jround_up	44A850	jround_up (libjpeg)
+_jcopy_sample_rows	44A870	jcopy_sample_rows (libjpeg)
+_jcopy_block_row	44A8C0	jcopy_block_row (libjpeg)
+_jzero_far	44A8F0	jzero_far (libjpeg)
+_jinit_d_main_controller	44A910	jinit_d_main_controller (libjpeg)
+_jinit_d_coef_controller	44B000	jinit_d_coef_controller (libjpeg)
+_jpeg_make_d_derived_tbl	44BFC0	jpeg_make_d_derived_tbl (libjpeg)
+_jpeg_fill_bit_buffer	44C1B0	jpeg_fill_bit_buffer (libjpeg)
+_jpeg_huff_decode	44C2B0	jpeg_huff_decode (libjpeg)
+_jinit_huff_decoder	44C3B0	jinit_huff_decoder (libjpeg)
+_jinit_phuff_decoder	44CA20	jinit_phuff_decoder (libjpeg)
+_jinit_inverse_dct	44D870	jinit_inverse_dct (libjpeg)
+_jinit_d_post_controller	44DAA0	jinit_d_post_controller (libjpeg)
+_jinit_upsampler	44DC20	jinit_upsampler (libjpeg)
+_jinit_color_deconverter	44E3C0	jinit_color_deconverter (libjpeg)
+_jinit_merged_upsampler	44E9D0	jinit_merged_upsampler (libjpeg)
+_jinit_marker_writer	44F010	jinit_marker_writer (libjpeg)
+_jinit_compress_master	44F930	jinit_compress_master (libjpeg)
+_jpeg_get_small	454FB0	jpeg_get_small (libjpeg)
+_jpeg_free_small	454FC0	jpeg_free_small (libjpeg)
+_jpeg_get_large	454FD0	jpeg_get_large (libjpeg)
+_jpeg_free_large	454FE0	jpeg_free_large (libjpeg)
+_jpeg_mem_available	454FF0	jpeg_mem_available (libjpeg)
+_jpeg_open_backing_store	455000	jpeg_open_backing_store (libjpeg)
+_jpeg_mem_init	455020	jpeg_mem_init (libjpeg)
+_jpeg_mem_term	455030	jpeg_mem_term (libjpeg)
+_jpeg_idct_islow	455040	jpeg_idct_islow (libjpeg)
+_jpeg_idct_ifast	455670	jpeg_idct_ifast (libjpeg)
+_jpeg_idct_4x4	455B20	jpeg_idct_4x4 (libjpeg)
+_jpeg_idct_2x2	455EF0	jpeg_idct_2x2 (libjpeg)
+_jinit_c_main_controller	456140	jinit_c_main_controller (libjpeg)
+_jinit_c_coef_controller	4562D0	jinit_c_coef_controller (libjpeg)
+_jpeg_make_c_derived_tbl	456660	jpeg_make_c_derived_tbl (libjpeg)
+_jinit_huff_encoder	456790	jinit_huff_encoder (libjpeg)
+_jinit_forward_dct	456E10	jinit_forward_dct (libjpeg)
+_jinit_c_prep_controller	457190	jinit_c_prep_controller (libjpeg)
+_jinit_downsampler	457440	jinit_downsampler (libjpeg)
+_jinit_color_converter	457980	jinit_color_converter (libjpeg)
+_jinit_c_master_control	458110	jinit_c_master_control (libjpeg)
+_jpeg_fdct_islow	45A490	jpeg_fdct_islow (libjpeg)
+_jpeg_fdct_ifast	45A8A0	jpeg_fdct_ifast (libjpeg)
+jdapimin.c:_default_decompress_parms	4400B0	jdapimin.c: default_decompress_parms (libjpeg, static)
+jdapistd.c:_output_pass_setup	4404A0	jdapistd.c: output_pass_setup (libjpeg, static)
+jdmaster.c:_use_merged_upsample	4409D0	jdmaster.c: use_merged_upsample (libjpeg, static)
+jdmaster.c:_master_selection	440B20	jdmaster.c: master_selection (libjpeg, static)
+jdmaster.c:_prepare_range_limit_table	440D20	jdmaster.c: prepare_range_limit_table (libjpeg, static)
+jdmaster.c:_prepare_for_output_pass	440DA0	jdmaster.c: prepare_for_output_pass (libjpeg, static)
+jdmaster.c:_finish_output_pass	440EF0	jdmaster.c: finish_output_pass (libjpeg, static)
+jalibisrc.c:_init_source	440FB0	jalibisrc.c: init_source (ALIBI's libjpeg source, static)
+jalibisrc.c:_fill_input_buffer	440FC0	jalibisrc.c: fill_input_buffer (ALIBI's libjpeg source, static)
+jalibisrc.c:_skip_input_data	441090	jalibisrc.c: skip_input_data (ALIBI's libjpeg source, static)
+jalibisrc.c:_term_source	4410D0	jalibisrc.c: term_source (ALIBI's libjpeg source, static)
+jalibisrc.c:_src_data	5BC068	jalibisrc.c: src_data (the source's block)
+jalibisrc.c:_src_size	5BC06C	jalibisrc.c: src_size
+jalibisrc.c:_src_pos	5BC070	jalibisrc.c: src_pos
+jalibierr.c:_error_exit	441140	jalibierr.c: error_exit (ALIBI's libjpeg error manager, static)
+jalibierr.c:_output_message	441160	jalibierr.c: output_message (static)
+jalibierr.c:_emit_message	441170	jalibierr.c: emit_message (static)
+jalibierr.c:_format_message	4411B0	jalibierr.c: format_message (static)
+jalibierr.c:_reset_error_mgr	4411C0	jalibierr.c: reset_error_mgr (static)
+_jpeg_alibi_jmp	5D4800	jpeg_alibi_jmp (the jmp_buf ALIBI's libjpeg error_exit longjmps to)
+_jpeg_std_message_table	476B78	jpeg_std_message_table (libjpeg; empty in this build)
+_longjmp	467878	longjmp (CRT)
+jcparam.c:_?std_luminance_quant_tbl@?1??jpeg_set_linear_quality@@9@9	476B80	jcparam.c: std_luminance_quant_tbl (jpeg_set_linear_quality's static table)
+jcparam.c:_?std_chrominance_quant_tbl@?1??jpeg_set_linear_quality@@9@9	476C80	jcparam.c: std_chrominance_quant_tbl (jpeg_set_linear_quality's static table)
+jcparam.c:_?bits_dc_luminance@?1??std_huff_tables@@9@9	476D80	jcparam.c: bits_dc_luminance (std_huff_tables's static table)
+jcparam.c:_?val_dc_luminance@?1??std_huff_tables@@9@9	476D98	jcparam.c: val_dc_luminance (std_huff_tables's static table)
+jcparam.c:_?bits_dc_chrominance@?1??std_huff_tables@@9@9	476DA8	jcparam.c: bits_dc_chrominance (std_huff_tables's static table)
+jcparam.c:_?val_dc_chrominance@?1??std_huff_tables@@9@9	476DC0	jcparam.c: val_dc_chrominance (std_huff_tables's static table)
+jcparam.c:_?bits_ac_luminance@?1??std_huff_tables@@9@9	476DD0	jcparam.c: bits_ac_luminance (std_huff_tables's static table)
+jcparam.c:_?val_ac_luminance@?1??std_huff_tables@@9@9	476DE8	jcparam.c: val_ac_luminance (std_huff_tables's static table)
+jcparam.c:_?bits_ac_chrominance@?1??std_huff_tables@@9@9	476E90	jcparam.c: bits_ac_chrominance (std_huff_tables's static table)
+jcparam.c:_?val_ac_chrominance@?1??std_huff_tables@@9@9	476EA8	jcparam.c: val_ac_chrominance (std_huff_tables's static table)
+jcparam.c:_std_huff_tables	441970	jcparam.c: std_huff_tables (libjpeg, static)
+jcparam.c:_add_huff_table	4419E0	jcparam.c: add_huff_table (libjpeg, static)
+_fwrite	4678F1	fwrite (CRT)
+_fflush	4679FB	fflush (CRT)
+jdatadst.c:_init_destination	441DF0	jdatadst.c: init_destination (libjpeg, static)
+jdatadst.c:_empty_output_buffer	441E20	jdatadst.c: empty_output_buffer (libjpeg, static)
+jdatadst.c:_term_destination	441E70	jdatadst.c: term_destination (libjpeg, static)
+jdinput.c:_start_input_pass	447920	jdinput.c: start_input_pass (libjpeg, static)
+jdinput.c:_per_scan_setup	447970	jdinput.c: per_scan_setup (libjpeg, static)
+jdinput.c:_latch_quant_tables	447B20	jdinput.c: latch_quant_tables (libjpeg, static)
+jdinput.c:_finish_input_pass	447BD0	jdinput.c: finish_input_pass (libjpeg, static)
+jdinput.c:_consume_markers	447BF0	jdinput.c: consume_markers (libjpeg, static)
+jdinput.c:_initial_setup	447CC0	jdinput.c: initial_setup (libjpeg, static)
+jdinput.c:_reset_input_controller	447EC0	jdinput.c: reset_input_controller (libjpeg, static)
+jdmarker.c:_next_marker	448010	jdmarker.c: next_marker (libjpeg, static)
+jdmarker.c:_get_app0	4481C0	jdmarker.c: get_app0 (libjpeg, static)
+jdmarker.c:_get_app14	448470	jdmarker.c: get_app14 (libjpeg, static)
+jdmarker.c:_skip_variable	448660	jdmarker.c: skip_variable (libjpeg, static)
+jdmarker.c:_read_markers	448710	jdmarker.c: read_markers (libjpeg, static)
+jdmarker.c:_get_soi	448AA0	jdmarker.c: get_soi (libjpeg, static)
+jdmarker.c:_get_sof	448B50	jdmarker.c: get_sof (libjpeg, static)
+jdmarker.c:_get_sos	448E70	jdmarker.c: get_sos (libjpeg, static)
+jdmarker.c:_get_dac	449190	jdmarker.c: get_dac (libjpeg, static)
+jdmarker.c:_get_dht	449330	jdmarker.c: get_dht (libjpeg, static)
+jdmarker.c:_get_dqt	449690	jdmarker.c: get_dqt (libjpeg, static)
+jdmarker.c:_get_dri	449920	jdmarker.c: get_dri (libjpeg, static)
+jdmarker.c:_first_marker	449A10	jdmarker.c: first_marker (libjpeg, static)
+jdmarker.c:_read_restart_marker	449AB0	jdmarker.c: read_restart_marker (libjpeg, static)
+jdmarker.c:_reset_marker_reader	449B40	jdmarker.c: reset_marker_reader (libjpeg, static)
+jmemmgr.c:_alloc_small	449CC0	jmemmgr.c: alloc_small (libjpeg, static)
+jmemmgr.c:_out_of_memory	449DF0	jmemmgr.c: out_of_memory (libjpeg, static)
+jmemmgr.c:_alloc_large	449E10	jmemmgr.c: alloc_large (libjpeg, static)
+jmemmgr.c:_alloc_sarray	449EC0	jmemmgr.c: alloc_sarray (libjpeg, static)
+jmemmgr.c:_alloc_barray	449F70	jmemmgr.c: alloc_barray (libjpeg, static)
+jmemmgr.c:_request_virt_sarray	44A020	jmemmgr.c: request_virt_sarray (libjpeg, static)
+jmemmgr.c:_request_virt_barray	44A090	jmemmgr.c: request_virt_barray (libjpeg, static)
+jmemmgr.c:_realize_virt_arrays	44A100	jmemmgr.c: realize_virt_arrays (libjpeg, static)
+jmemmgr.c:_access_virt_sarray	44A2A0	jmemmgr.c: access_virt_sarray (libjpeg, static)
+jmemmgr.c:_do_sarray_io	44A3E0	jmemmgr.c: do_sarray_io (libjpeg, static)
+jmemmgr.c:_access_virt_barray	44A480	jmemmgr.c: access_virt_barray (libjpeg, static)
+jmemmgr.c:_do_barray_io	44A5C0	jmemmgr.c: do_barray_io (libjpeg, static)
+jmemmgr.c:_free_pool	44A660	jmemmgr.c: free_pool (libjpeg, static)
+jmemmgr.c:_self_destruct	44A760	jmemmgr.c: self_destruct (libjpeg, static)
+jmemmgr.c:_first_pool_slop	476F68	jmemmgr.c: first_pool_slop (static table)
+jmemmgr.c:_extra_pool_slop	476F70	jmemmgr.c: extra_pool_slop (static table)
+_jpeg_natural_order	476F78	jpeg_natural_order (libjpeg jutils table)
+_getenv	467FF7	getenv (CRT)
+_sscanf	467FC3	sscanf (CRT)
+jdmainct.c:_alloc_funny_pointers	44A9F0	jdmainct.c: alloc_funny_pointers (libjpeg, static)
+jdmainct.c:_start_pass_main	44AAA0	jdmainct.c: start_pass_main (libjpeg, static)
+jdmainct.c:_make_funny_pointers	44AB10	jdmainct.c: make_funny_pointers (libjpeg, static)
+jdmainct.c:_process_data_simple_main	44AC70	jdmainct.c: process_data_simple_main (libjpeg, static)
+jdmainct.c:_process_data_context_main	44ACF0	jdmainct.c: process_data_context_main (libjpeg, static)
+jdmainct.c:_set_wraparound_pointers	44AE40	jdmainct.c: set_wraparound_pointers (libjpeg, static)
+jdmainct.c:_set_bottom_pointers	44AF60	jdmainct.c: set_bottom_pointers (libjpeg, static)
+jdcoefct.c:_start_input_pass	44B110	jdcoefct.c: start_input_pass (libjpeg, static)
+jdcoefct.c:_start_iMCU_row	44B130	jdcoefct.c: start_iMCU_row (libjpeg, static)
+jdcoefct.c:_start_output_pass	44B190	jdcoefct.c: start_output_pass (libjpeg, static)
+jdcoefct.c:_decompress_onepass	44B1E0	jdcoefct.c: decompress_onepass (libjpeg, static)
+jdcoefct.c:_dummy_consume_data	44B450	jdcoefct.c: dummy_consume_data (libjpeg, static)
+jdcoefct.c:_consume_data	44B460	jdcoefct.c: consume_data (libjpeg, static)
+jdcoefct.c:_decompress_data	44B670	jdcoefct.c: decompress_data (libjpeg, static)
+jdcoefct.c:_smoothing_ok	44B830	jdcoefct.c: smoothing_ok (libjpeg, static)
+jdcoefct.c:_decompress_smooth_data	44B950	jdcoefct.c: decompress_smooth_data (libjpeg, static)
+jdhuff.c:_start_pass_huff_decoder	44C3F0	jdhuff.c: start_pass_huff_decoder (libjpeg, static)
+jdhuff.c:_decode_mcu	44C540	jdhuff.c: decode_mcu (libjpeg, static)
+jdhuff.c:_process_restart	44C9A0	jdhuff.c: process_restart (libjpeg, static)
+jdhuff.c:_extend_test	4770B8	jdhuff.c: extend_test (HUFF_EXTEND table)
+jdhuff.c:_extend_offset	4770F8	jdhuff.c: extend_offset (HUFF_EXTEND table)
+jdphuff.c:_start_pass_phuff_decoder	44CAA0	jdphuff.c: start_pass_phuff_decoder (libjpeg, static)
+jdphuff.c:_decode_mcu_DC_first	44CDC0	jdphuff.c: decode_mcu_DC_first (libjpeg, static)
+jdphuff.c:_process_restart	44D010	jdphuff.c: process_restart (libjpeg, static)
+jdphuff.c:_decode_mcu_AC_first	44D0A0	jdphuff.c: decode_mcu_AC_first (libjpeg, static)
+jdphuff.c:_decode_mcu_DC_refine	44D310	jdphuff.c: decode_mcu_DC_refine (libjpeg, static)
+jdphuff.c:_decode_mcu_AC_refine	44D430	jdphuff.c: decode_mcu_AC_refine (libjpeg, static)
+jddctmgr.c:_start_pass	44D8F0	jddctmgr.c: start_pass (libjpeg, static)
+jdpostct.c:_start_pass_dpost	44DB10	jdpostct.c: start_pass_dpost (libjpeg, static)
+jdpostct.c:_post_process_1pass	44DBA0	jdpostct.c: post_process_1pass (libjpeg, static)
+jdsample.c:_start_pass_upsample	44DE40	jdsample.c: start_pass_upsample (libjpeg, static)
+jdsample.c:_sep_upsample	44DE60	jdsample.c: sep_upsample (libjpeg, static)
+jdsample.c:_fullsize_upsample	44DF60	jdsample.c: fullsize_upsample (libjpeg, static)
+jdsample.c:_noop_upsample	44DF70	jdsample.c: noop_upsample (libjpeg, static)
+jdsample.c:_int_upsample	44DF80	jdsample.c: int_upsample (libjpeg, static)
+jdsample.c:_h2v1_upsample	44E0A0	jdsample.c: h2v1_upsample (libjpeg, static)
+jdsample.c:_h2v2_upsample	44E100	jdsample.c: h2v2_upsample (libjpeg, static)
+jdsample.c:_h2v1_fancy_upsample	44E190	jdsample.c: h2v1_fancy_upsample (libjpeg, static)
+jdsample.c:_h2v2_fancy_upsample	44E260	jdsample.c: h2v2_fancy_upsample (libjpeg, static)
+jdphuff.c:_extend_test	477138	jdphuff.c: extend_test (HUFF_EXTEND table)
+jdphuff.c:_extend_offset	477178	jdphuff.c: extend_offset (HUFF_EXTEND table)
+jddctmgr.c:_aanscales	4771B8	jddctmgr.c: aanscales (AA&N scale factors)
+jdcolor.c:_build_ycc_rgb_table	44E580	jdcolor.c: build_ycc_rgb_table (libjpeg, static)
+jdcolor.c:_ycc_rgb_convert	44E650	jdcolor.c: ycc_rgb_convert (libjpeg, static)
+jdcolor.c:_null_convert	44E790	jdcolor.c: null_convert (libjpeg, static)
+jdcolor.c:_grayscale_convert	44E820	jdcolor.c: grayscale_convert (libjpeg, static)
+jdcolor.c:_ycck_cmyk_convert	44E850	jdcolor.c: ycck_cmyk_convert (libjpeg, static)
+jdcolor.c:_start_pass_dcolor	44E9C0	jdcolor.c: start_pass_dcolor (libjpeg, static)
+jdmerge.c:_build_ycc_rgb_table	44EA60	jdmerge.c: build_ycc_rgb_table (libjpeg, static)
+jdmerge.c:_start_pass_merged_upsample	44EB30	jdmerge.c: start_pass_merged_upsample (libjpeg, static)
+jdmerge.c:_merged_2v_upsample	44EB50	jdmerge.c: merged_2v_upsample (libjpeg, static)
+jdmerge.c:_merged_1v_upsample	44EC20	jdmerge.c: merged_1v_upsample (libjpeg, static)
+jdmerge.c:_h2v1_merged_upsample	44EC60	jdmerge.c: h2v1_merged_upsample (libjpeg, static)
+jdmerge.c:_h2v2_merged_upsample	44EDF0	jdmerge.c: h2v2_merged_upsample (libjpeg, static)
+jcmarker.c:_write_any_marker	44F080	jcmarker.c: write_any_marker (libjpeg, static)
+jcmarker.c:_emit_byte	44F0E0	jcmarker.c: emit_byte (libjpeg, static)
+jcmarker.c:_emit_marker	44F120	jcmarker.c: emit_marker (libjpeg, static)
+jcmarker.c:_emit_2bytes	44F150	jcmarker.c: emit_2bytes (libjpeg, static)
+jcmarker.c:_write_file_header	44F180	jcmarker.c: write_file_header (libjpeg, static)
+jcmarker.c:_emit_jfif_app0	44F1C0	jcmarker.c: emit_jfif_app0 (libjpeg, static)
+jcmarker.c:_emit_adobe_app14	44F280	jcmarker.c: emit_adobe_app14 (libjpeg, static)
+jcmarker.c:_write_frame_header	44F330	jcmarker.c: write_frame_header (libjpeg, static)
+jcmarker.c:_emit_dqt	44F430	jcmarker.c: emit_dqt (libjpeg, static)
+jcmarker.c:_emit_sof	44F510	jcmarker.c: emit_sof (libjpeg, static)
+jcmarker.c:_write_scan_header	44F5E0	jcmarker.c: write_scan_header (libjpeg, static)
+jcmarker.c:_emit_dht	44F690	jcmarker.c: emit_dht (libjpeg, static)
+jcmarker.c:_emit_dac	44F760	jcmarker.c: emit_dac (libjpeg, static)
+jcmarker.c:_emit_dri	44F770	jcmarker.c: emit_dri (libjpeg, static)
+jcmarker.c:_emit_sos	44F7A0	jcmarker.c: emit_sos (libjpeg, static)
+jcmarker.c:_write_file_trailer	44F890	jcmarker.c: write_file_trailer (libjpeg, static)
+jcmarker.c:_write_tables_only	44F8B0	jcmarker.c: write_tables_only (libjpeg, static)
+jcmainct.c:_start_pass_main	4561D0	jcmainct.c: start_pass_main (libjpeg, static)
+jcmainct.c:_process_data_simple_main	456220	jcmainct.c: process_data_simple_main (libjpeg, static)
+jccoefct.c:_start_pass_coef	456340	jccoefct.c: start_pass_coef (libjpeg, static)
+jccoefct.c:_start_iMCU_row	4563A0	jccoefct.c: start_iMCU_row (libjpeg, static)
+jccoefct.c:_compress_data	4563F0	jccoefct.c: compress_data (libjpeg, static)
+jchuff.c:_start_pass_huff	4567D0	jchuff.c: start_pass_huff (libjpeg, static)
+jchuff.c:_encode_mcu_huff	456920	jchuff.c: encode_mcu_huff (libjpeg, static)
+jchuff.c:_encode_one_block	456A60	jchuff.c: encode_one_block (libjpeg, static)
+jchuff.c:_emit_bits	456BC0	jchuff.c: emit_bits (libjpeg, static)
+jchuff.c:_dump_buffer	456CA0	jchuff.c: dump_buffer (libjpeg, static)
+jchuff.c:_emit_restart	456CD0	jchuff.c: emit_restart (libjpeg, static)
+jchuff.c:_flush_bits	456D60	jchuff.c: flush_bits (libjpeg, static)
+jchuff.c:_finish_pass_huff	456D90	jchuff.c: finish_pass_huff (libjpeg, static)
+jcdctmgr.c:_start_pass_fdctmgr	456EB0	jcdctmgr.c: start_pass_fdctmgr (libjpeg, static)
+jcdctmgr.c:_forward_DCT	456FF0	jcdctmgr.c: forward_DCT (libjpeg, static)
+jcprepct.c:_start_pass_prep	457240	jcprepct.c: start_pass_prep (libjpeg, static)
+jcprepct.c:_pre_process_data	457280	jcprepct.c: pre_process_data (libjpeg, static)
+jcprepct.c:_expand_bottom_edge	457400	jcprepct.c: expand_bottom_edge (libjpeg, static)
+jcsample.c:_start_pass_downsample	457550	jcsample.c: start_pass_downsample (libjpeg, static)
+jcsample.c:_sep_downsample	457560	jcsample.c: sep_downsample (libjpeg, static)
+jcsample.c:_int_downsample	4575F0	jcsample.c: int_downsample (libjpeg, static)
+jcsample.c:_expand_right_edge	457740	jcsample.c: expand_right_edge (libjpeg, static)
+jcsample.c:_fullsize_downsample	4577A0	jcsample.c: fullsize_downsample (libjpeg, static)
+jcsample.c:_h2v1_downsample	4577F0	jcsample.c: h2v1_downsample (libjpeg, static)
+jcsample.c:_h2v2_downsample	4578A0	jcsample.c: h2v2_downsample (libjpeg, static)
+jccolor.c:_rgb_ycc_start	457BC0	jccolor.c: rgb_ycc_start (libjpeg, static)
+jccolor.c:_rgb_ycc_convert	457CA0	jccolor.c: rgb_ycc_convert (libjpeg, static)
+jccolor.c:_rgb_gray_convert	457DD0	jccolor.c: rgb_gray_convert (libjpeg, static)
+jccolor.c:_cmyk_ycck_convert	457E80	jccolor.c: cmyk_ycck_convert (libjpeg, static)
+jccolor.c:_grayscale_convert	457FF0	jccolor.c: grayscale_convert (libjpeg, static)
+jccolor.c:_null_convert	458060	jccolor.c: null_convert (libjpeg, static)
+jccolor.c:_null_method	458100	jccolor.c: null_method (libjpeg, static)
+jcmaster.c:_initial_setup	4581E0	jcmaster.c: initial_setup (libjpeg, static)
+jcmaster.c:_prepare_for_pass	4583C0	jcmaster.c: prepare_for_pass (libjpeg, static)
+jcmaster.c:_select_scan_parameters	458530	jcmaster.c: select_scan_parameters (libjpeg, static)
+jcmaster.c:_per_scan_setup	4585C0	jcmaster.c: per_scan_setup (libjpeg, static)
+jcmaster.c:_pass_startup	458790	jcmaster.c: pass_startup (libjpeg, static)
+jcmaster.c:_finish_pass_master	4587C0	jcmaster.c: finish_pass_master (libjpeg, static)
+jcdctmgr.c:_?aanscales@?6??start_pass_fdctmgr@@9@9	477238	jcdctmgr.c: aanscales (start_pass_fdctmgr's AA&N scale factors)
+_zcalloc	44FA1A	zcalloc (zlib)
+_zcfree	44FA43	zcfree (zlib)
+_adler32	44FA60	adler32 (zlib)
+_get_crc_table	4476E0	get_crc_table (zlib)
+_crc32	4476EA	crc32 (zlib)
+crc32.c:_crc_table	485818	crc32.c: crc_table (zlib)
+__tr_init	44FCE0	_tr_init (zlib)
+__tr_stored_block	4501BF	_tr_stored_block (zlib)
+__tr_align	45032F	_tr_align (zlib)
+__tr_flush_block	450848	_tr_flush_block (zlib)
+__tr_tally	452724	_tr_tally (zlib)
+_z_errmsg	485C28	z_errmsg (zlib)
+_deflateInit_	441EE0	deflateInit_ (zlib)
+_deflateInit2_	441F05	deflateInit2_ (zlib)
+_deflateSetDictionary	4421DA	deflateSetDictionary (zlib)
+_deflateReset	44237A	deflateReset (zlib)
+_deflateParams	44244B	deflateParams (zlib)
+_deflate	442564	deflate (zlib)
+_deflateEnd	4429FB	deflateEnd (zlib)
+_deflateCopy	442AED	deflateCopy (zlib)
+deflate.c:_configuration_table	484DD0	deflate.c: configuration_table (zlib)
+deflate.c:_putShortMSB	4428E6	deflate.c: putShortMSB (zlib, static)
+deflate.c:_flush_pending	442936	deflate.c: flush_pending (zlib, static)
+deflate.c:_lm_init	442B24	deflate.c: lm_init (zlib, static)
+deflate.c:_deflate_stored	442C12	deflate.c: deflate_stored (zlib, static)
+deflate.c:_fill_window	442DB9	deflate.c: fill_window (zlib, static)
+deflate.c:_read_buf	442FF4	deflate.c: read_buf (zlib, static)
+deflate.c:_deflate_fast	44308C	deflate.c: deflate_fast (zlib, static)
+deflate.c:_longest_match	443462	deflate.c: longest_match (zlib, static)
+deflate.c:_deflate_slow	443791	deflate.c: deflate_slow (zlib, static)
+trees.c:_extra_lbits	485CD8	trees.c: extra_lbits (zlib)
+trees.c:_extra_dbits	485D50	trees.c: extra_dbits (zlib)
+trees.c:_extra_blbits	485DC8	trees.c: extra_blbits (zlib)
+trees.c:_bl_order	485E18	trees.c: bl_order (zlib)
+trees.c:_static_l_desc	485E30	trees.c: static_l_desc (zlib)
+trees.c:_static_d_desc	485E48	trees.c: static_d_desc (zlib)
+trees.c:_static_bl_desc	485E60	trees.c: static_bl_desc (zlib)
+trees.c:_length_code	5BC080	trees.c: length_code (.bss) (zlib)
+trees.c:_base_length	5BC180	trees.c: base_length (.bss) (zlib)
+trees.c:_dist_code	5BC1F8	trees.c: dist_code (.bss) (zlib)
+trees.c:_static_ltree	5BC3F8	trees.c: static_ltree (.bss) (zlib)
+trees.c:_static_dtree	5BC878	trees.c: static_dtree (.bss) (zlib)
+trees.c:_base_dist	5BC8F0	trees.c: base_dist (.bss) (zlib)
+trees.c:_?static_init_done@?1??tr_static_init@@9@9	5BC968	trees.c: tr_static_init's static_init_done (.bss) (zlib)
+trees.c:_tr_static_init	44FD86	trees.c: tr_static_init (zlib, static)
+trees.c:_init_block	450031	trees.c: init_block (zlib, static)
+trees.c:_gen_codes	4500FA	trees.c: gen_codes (zlib, static)
+trees.c:_build_tree	450C63	trees.c: build_tree (zlib, static)
+trees.c:_pqdownheap	451003	trees.c: pqdownheap (zlib, static)
+trees.c:_gen_bitlen	4511A2	trees.c: gen_bitlen (zlib, static)
+trees.c:_build_bl_tree	4514D5	trees.c: build_bl_tree (zlib, static)
+trees.c:_scan_tree	45158C	trees.c: scan_tree (zlib, static)
+trees.c:_send_all_trees	451729	trees.c: send_all_trees (zlib, static)
+trees.c:_send_tree	451C4C	trees.c: send_tree (zlib, static)
+trees.c:_compress_block	452908	trees.c: compress_block (zlib, static)
+trees.c:_set_data_type	453150	trees.c: set_data_type (zlib, static)
+trees.c:_bi_reverse	453202	trees.c: bi_reverse (zlib, static)
+trees.c:_bi_flush	453243	trees.c: bi_flush (zlib, static)
+trees.c:_bi_windup	45332C	trees.c: bi_windup (zlib, static)
+trees.c:_copy_block	4533E8	trees.c: copy_block (zlib, static)
+_inflate_blocks_reset	453500	inflate_blocks_reset (zlib)
+_inflate_blocks_new	4535E0	inflate_blocks_new (zlib)
+_inflate_blocks	453682	inflate_blocks (zlib)
+_inflate_blocks_free	454A58	inflate_blocks_free (zlib)
+_inflate_set_dictionary	454A9E	inflate_set_dictionary (zlib)
+_inflate_trees_bits	458840	inflate_trees_bits (zlib)
+_inflate_trees_dynamic	459163	inflate_trees_dynamic (zlib)
+_inflate_trees_fixed	45926D	inflate_trees_fixed (zlib)
+_inflate_trees_free	45947F	inflate_trees_free (zlib)
+_inflate_codes_new	459500	inflate_codes_new (zlib)
+_inflate_codes	459555	inflate_codes (zlib)
+_inflate_codes_free	45A296	inflate_codes_free (zlib)
+_inflate_flush	45A2B0	inflate_flush (zlib)
+_inflate_fast	45AAF0	inflate_fast (zlib)
+_inflate_mask	486230	inflate_mask (zlib)
+infblock.c:_border	485E78	infblock.c: border (zlib)
+inftrees.c:_huft_build	4588A9	inftrees.c: huft_build (zlib, static)
+inftrees.c:_falloc	45945F	inftrees.c: falloc (zlib, static)
+inftrees.c:_cplens	485F38	inftrees.c: cplens (zlib)
+inftrees.c:_cplext	485FB8	inftrees.c: cplext (zlib)
+inftrees.c:_cpdist	486038	inftrees.c: cpdist (zlib)
+inftrees.c:_cpdext	4860B0	inftrees.c: cpdext (zlib)
+inftrees.c:_fixed_td	5BC970	inftrees.c: fixed_td (zlib, .bss)
+inftrees.c:_fixed_tl	5BC974	inftrees.c: fixed_tl (zlib, .bss)
+inftrees.c:_fixed_mem	5BC978	inftrees.c: fixed_mem (zlib, .bss)
+inftrees.c:_fixed_bd	5BDA08	inftrees.c: fixed_bd (zlib, .bss)
+inftrees.c:_fixed_bl	5BDA0C	inftrees.c: fixed_bl (zlib, .bss)
+inftrees.c:_fixed_built	5BDA10	inftrees.c: fixed_built (zlib, .bss)
+_inflateReset	443C80	inflateReset (zlib)
+_inflateEnd	443CF0	inflateEnd (zlib)
+_inflateInit2_	443D60	inflateInit2_ (zlib)
+_inflateInit_	443EC6	inflateInit_ (zlib)
+_inflate	443EE1	inflate (zlib)
+_inflateSetDictionary	4445A7	inflateSetDictionary (zlib)
+_inflateSync	444665	inflateSync (zlib)
+_zlibVersion	44FA10	zlibVersion (zlib)
+_png_set_sig_bytes	43FB00	defined in png.c (png_set_sig_bytes (libpng))
+_png_sig_cmp	43FB30	defined in png.c (png_sig_cmp (libpng))
+_png_zalloc	43FBB0	defined in png.c (png_zalloc (libpng))
+_png_zfree	43FC20	defined in png.c (png_zfree (libpng))
+_png_reset_crc	43FC40	defined in png.c (png_reset_crc (libpng))
+_png_calculate_crc	43FC60	defined in png.c (png_calculate_crc (libpng))
+_png_destroy_info_struct	43FCE0	defined in png.c (png_destroy_info_struct (libpng))
+_png_info_init	43FD20	defined in png.c (png_info_init (libpng))
+_png_info_destroy	43FD30	defined in png.c (png_info_destroy (libpng))
+_png_get_io_ptr	43FDF0	defined in png.c (png_get_io_ptr (libpng))
+_png_init_io	43FE00	defined in png.c (png_init_io (libpng))
+_png_read_init	43A2F0	defined in pngread.c (png_read_init (libpng))
+_png_start_read_image	43A770	defined in pngread.c (png_start_read_image (libpng))
+_png_read_row	43A790	defined in pngread.c (png_read_row (libpng))
+_png_read_image	43AC20	defined in pngread.c (png_read_image (libpng))
+_png_read_destroy	43AFB0	defined in pngread.c (png_read_destroy (libpng))
+_png_do_invert	43B370	defined in pngtrans.c (png_do_invert (libpng))
+_png_set_packswap	43B280	defined in pngtrans.c (png_set_packswap (libpng))
+_png_set_shift	43B2A0	defined in pngtrans.c (png_set_shift (libpng))
+_png_set_invert_mono	43B360	defined in pngtrans.c (png_set_invert_mono (libpng))
+_png_do_swap	43B3A0	defined in pngtrans.c (png_do_swap (libpng))
+_png_do_packswap	43B3F0	defined in pngtrans.c (png_do_packswap (libpng))
+_png_do_strip_filler	43B440	defined in pngtrans.c (png_do_strip_filler (libpng))
+_png_do_bgr	43B680	defined in pngtrans.c (png_do_bgr (libpng))
+_png_get_rowbytes	43F600	defined in pngget.c (png_get_rowbytes (libpng))
+_png_get_channels	43F610	defined in pngget.c (png_get_channels (libpng))
+_png_get_signature	43F620	defined in pngget.c (png_get_signature (libpng))
+_png_get_bKGD	43F630	defined in pngget.c (png_get_bKGD (libpng))
+_png_get_cHRM	43F660	defined in pngget.c (png_get_cHRM (libpng))
+_png_get_hIST	43F730	defined in pngget.c (png_get_hIST (libpng))
+_png_get_oFFs	43F7E0	defined in pngget.c (png_get_oFFs (libpng))
+_png_get_pCAL	43F830	defined in pngget.c (png_get_pCAL (libpng))
+_png_get_pHYs	43F8E0	defined in pngget.c (png_get_pHYs (libpng))
+_png_get_PLTE	43F930	defined in pngget.c (png_get_PLTE (libpng))
+_png_get_sBIT	43F960	defined in pngget.c (png_get_sBIT (libpng))
+_png_get_text	43F990	defined in pngget.c (png_get_text (libpng))
+_png_get_tIME	43F9D0	defined in pngget.c (png_get_tIME (libpng))
+_png_get_tRNS	43FA00	defined in pngget.c (png_get_tRNS (libpng))
+_png_read_data	43FA50	defined in pngrio.c (png_read_data (libpng))
+_png_libpng_ver	484C60	png_libpng_ver (libpng)
+_png_sig	484C68	png_sig (libpng)
+_png_IHDR	484C70	png_IHDR (libpng chunk name)
+_png_IDAT	484C78	png_IDAT (libpng chunk name)
+_png_IEND	484C80	png_IEND (libpng chunk name)
+_png_PLTE	484C88	png_PLTE (libpng chunk name)
+_png_bKGD	484C90	png_bKGD (libpng chunk name)
+_png_cHRM	484C98	png_cHRM (libpng chunk name)
+_png_gAMA	484CA0	png_gAMA (libpng chunk name)
+_png_hIST	484CA8	png_hIST (libpng chunk name)
+_png_oFFs	484CB0	png_oFFs (libpng chunk name)
+_png_pCAL	484CB8	png_pCAL (libpng chunk name)
+_png_pHYs	484CC0	png_pHYs (libpng chunk name)
+_png_sBIT	484CC8	png_sBIT (libpng chunk name)
+_png_tEXt	484CD0	png_tEXt (libpng chunk name)
+_png_tIME	484CD8	png_tIME (libpng chunk name)
+_png_tRNS	484CE0	png_tRNS (libpng chunk name)
+_png_zTXt	484CE8	png_zTXt (libpng chunk name)
+_png_pass_start	484CF0	png_pass_start (libpng)
+_png_pass_inc	484D10	png_pass_inc (libpng)
+_png_pass_ystart	484D30	png_pass_ystart (libpng)
+_png_pass_yinc	484D50	png_pass_yinc (libpng)
+_png_pass_mask	484D70	png_pass_mask (libpng)
+_png_pass_dsp_mask	484D90	png_pass_dsp_mask (libpng)
+pngtrans.c:_onebppswaptable	4848B8	pngtrans.c: onebppswaptable (libpng)
+pngtrans.c:_twobppswaptable	4849B8	pngtrans.c: twobppswaptable (libpng)
+pngtrans.c:_fourbppswaptable	484AB8	pngtrans.c: fourbppswaptable (libpng)
+pngrio.c:_png_default_read_data	43FAC0	pngrio.c: png_default_read_data (libpng, static)
+__setjmp3	467418	_setjmp3 (CRT, what setjmp compiles to)
+_fread	46778F	fread (CRT)
+_png_set_dither	43B810	png_set_dither (libpng)
+_png_default_error	444900	png_default_error (libpng)
+_png_default_warning	444910	png_default_warning (libpng)
+_png_error	4448A0	png_error (libpng)
+_png_warning	4448D0	png_warning (libpng)
+_png_set_error_fn	444920	png_set_error_fn (libpng)
+_png_get_error_ptr	444940	png_get_error_ptr (libpng)
+_png_default_read_data	43FAC0	png_default_read_data (libpng)
+_png_crc_read	444A80	png_crc_read (libpng)
+_png_crc_error	444B80	png_crc_error (libpng)
+_png_create_struct	4447D0	png_create_struct (libpng)
+_png_destroy_struct	444820	png_destroy_struct (libpng)
+_png_malloc	444840	png_malloc (libpng)
+_png_free	444880	png_free (libpng)
+_png_set_crc_action	4449D0	png_set_crc_action (libpng)
+_png_combine_row	446860	png_combine_row (libpng)
+_png_do_read_interlace	446BA0	png_do_read_interlace (libpng)
+_png_read_filter_row	446FF0	png_read_filter_row (libpng)
+_png_read_finish_row	447210	png_read_finish_row (libpng)
+_png_build_gamma_table	43F050	png_build_gamma_table (libpng)
+_png_init_read_transformations	43C030	png_init_read_transformations (libpng)
+_png_do_read_transformations	43CBA0	png_do_read_transformations (libpng)
+_png_do_unpack	43CEA0	png_do_unpack (libpng)
+_png_do_unshift	43CFD0	png_do_unshift (libpng)
+_png_do_chop	43D1E0	png_do_chop (libpng)
+_png_do_read_swap_alpha	43D240	png_do_read_swap_alpha (libpng)
+_png_do_read_filler	43D370	png_do_read_filler (libpng)
+_png_do_gray_to_rgb	43D430	png_do_gray_to_rgb (libpng)
+_png_build_grayscale_palette	43D5A0	png_build_grayscale_palette (libpng)
+_png_do_background	43D630	png_do_background (libpng)
+_png_do_gamma	43E620	png_do_gamma (libpng)
+_png_do_expand_palette	43E950	png_do_expand_palette (libpng)
+_png_do_expand	43EB90	png_do_expand (libpng)
+_png_do_dither	43EF20	png_do_dither (libpng)
+_png_crc_finish	444AB0	png_crc_finish (libpng)
+_png_handle_IHDR	444BF0	png_handle_IHDR (libpng)
+_png_handle_PLTE	444E60	png_handle_PLTE (libpng)
+_png_handle_IEND	445030	png_handle_IEND (libpng)
+_png_handle_gAMA	445080	png_handle_gAMA (libpng)
+_png_handle_sBIT	4451B0	png_handle_sBIT (libpng)
+_png_handle_cHRM	445320	png_handle_cHRM (libpng)
+_png_handle_tRNS	445850	png_handle_tRNS (libpng)
+_png_handle_bKGD	445A80	png_handle_bKGD (libpng)
+_png_handle_hIST	445C60	png_handle_hIST (libpng)
+_png_handle_pHYs	445DB0	png_handle_pHYs (libpng)
+_png_handle_oFFs	445EC0	png_handle_oFFs (libpng)
+_png_handle_pCAL	445FD0	png_handle_pCAL (libpng)
+_png_handle_tIME	446220	png_handle_tIME (libpng)
+_png_handle_tEXt	446320	png_handle_tEXt (libpng)
+_png_handle_zTXt	4463E0	png_handle_zTXt (libpng)
+_png_handle_unknown	446760	png_handle_unknown (libpng)
+_png_check_chunk_name	4467C0	png_check_chunk_name (libpng)
+_png_set_bKGD	454AE0	png_set_bKGD (libpng)
+_png_set_cHRM	454B10	png_set_cHRM (libpng)
+_png_set_gAMA	454B70	png_set_gAMA (libpng)
+_png_set_hIST	454B90	png_set_hIST (libpng)
+_png_set_IHDR	454BB0	png_set_IHDR (libpng)
+_png_set_oFFs	454C30	png_set_oFFs (libpng)
+_png_set_pCAL	454C60	png_set_pCAL (libpng)
+_png_set_pHYs	454DA0	png_set_pHYs (libpng)
+_png_set_PLTE	454DD0	png_set_PLTE (libpng)
+_png_set_sBIT	454E00	png_set_sBIT (libpng)
+_png_set_text	454E30	png_set_text (libpng)
+_png_set_tIME	454F30	png_set_tIME (libpng)
+_png_set_tRNS	454F60	png_set_tRNS (libpng)
+_png_set_strip_alpha	43B800	png_set_strip_alpha (libpng)
+_png_set_gray_to_rgb	43C020	png_set_gray_to_rgb (libpng)
+_png_get_uint_32	444950	png_get_uint_32 (libpng)
+_png_get_int_32	444980	png_get_int_32 (libpng)
+_png_get_uint_16	4449B0	png_get_uint_16 (libpng)
+pngrutil.c:_?msg@?1??png_handle_zTXt@@9@9	484ED8	pngrutil.c: png_handle_zTXt's msg (libpng)
+_sprintf	46773D	sprintf (CRT)
+pngrtran.c:_png_gamma_shift	484BB8	pngrtran.c: png_gamma_shift (libpng)
+__CIpow	467520	_CIpow (CRT, the pow intrinsic under /Oi)
+?Cross@Vec3@@QAEXABU1@0@Z	409600	Vec3::SetCross as a second, throw() declaration (car.cpp: ProbeGround sees it as non-throwing)
+?g_glow_a@@3HA	47B4CC	intro.cpp: added at a line's points (7)
+?g_glow_b@@3HA	47B4D0	intro.cpp: added around them (3)
+?g_spline_t_pows@@3PAMA	49E288	the spline's t, t^2, t^3
+?g_height_cache_i@@3HA	5B4BF8	the height cache's ring index
+?g_sorted_scratch@@3PAPAURankRec@@A	5B3B18	g_sorted_scratch: the sort's scratch array (g_rank_tmp points at it)
+?g_dbg_anchor_x@@3PAHA	47B0E4	car.cpp's definition (as a const declaration: ?g_dbg_anchor_x@@3QBHB)
+?g_dbg_anchor_y@@3PAHA	47B0F4	car.cpp's definition (as a const declaration: ?g_dbg_anchor_y@@3QBHB)
+?g_car_light_pos@@3PAULightPos@@A	47B108	car.cpp's definition, LightPos[72] (as Vec3[]: ?g_car_light_pos@@3PAUVec3@@A)
+?g_porsche_tex@@3QAY0DA@$$CBDA	4753B8	game.cpp's definition (.rdata: const)
+?g_coupe_tex@@3QAY0DA@$$CBDA	4754A8	game.cpp's definition (.rdata: const)
+?g_van2_tex@@3QAY0DA@$$CBDA	475598	game.cpp's definition (.rdata: const)
+?g_bus_tex@@3QAY0DA@$$CBDA	4755F8	game.cpp's definition (.rdata: const)
+?g_volvo_tex@@3QAY0DA@$$CBDA	475778	game.cpp's definition (.rdata: const)
+?g_carmap_tex@@3QAY0DA@$$CBDA	475808	game.cpp's definition (.rdata: const)
+?g_audi_tex@@3QAY0DA@$$CBDA	475898	game.cpp's definition (.rdata: const)
+?g_golf_tex@@3QAY0DA@$$CBDA	475928	game.cpp's definition (.rdata: const)
+?g_driver_names@@3QAY0BA@$$CBDA	4759B8	game.cpp's definition (.rdata: const)
+?SetMayThrow@Vec3@@QAEXABU1@@Z	409390	Vec3::Set as particles.cpp's Explosion::Update declares it (possibly throwing; a stand-in, see there)
+?MulMayThrow@Vec3@@QBE?AU1@M@Z	401CC0	Vec3::operator*(float) as car.cpp's ScaledDir calls it last (possibly throwing; a stand-in, see there)
+?Neg@Vec3@@QBE?AU1@XZ	4094D0	Vec3::operator-() as scene3dge.cpp's UpdateWorld calls it out of line (the engine's inline one is expanded)
+?g_unused_5B4D00@@3HA	5B4D00	a zero-initialised variable nothing refers to (mainmenu.cpp)
+?g_unused_49CDA4@@3HA	49CDA4	a zero-initialised variable nothing refers to (intro.cpp)
+?g_object_489969@@3UUnknown401D30@@A	489969	an object nothing refers to (car.cpp; its start-up code is 0x401D30-0x401D6F)
+?g_unused_489A60@@3PAHA	489A60	a zero-initialised variable nothing refers to (car.cpp)
+?g_unused_489A6C@@3PAHA	489A6C	a zero-initialised variable nothing refers to (car.cpp)
+??1EnvMatrix@@QAE@XZ	409480	EnvMatrix::~EnvMatrix() (game.cpp: envmap's view of ~MathMatrix, possibly throwing; empty, folded)
+??DMatrix@@QBE?AUEnvMatrix@@ABU1@@Z	409740	Matrix::operator*(const EnvMatrix &) const (game.cpp: envmap's; the product, folded)
+?InverseOf@@YA?AUEnvMatrix@@ABUMatrix@@@Z	45E7D0	InverseOf (game.cpp: envmap's, returns EnvMatrix)
+?TransposeOf@@YA?AUEnvMatrix@@ABUMatrix@@@Z	45E940	TransposeOf (game.cpp: envmap's, returns EnvMatrix)
+??DMatrix@@QBE?AUMatrixV@@ABU1@@Z	409740	Matrix::operator*(const MatrixV &) const (game.cpp: envmap's translations; the product, folded)
+?TranslationMatrix@@YA?AUMatrixV@@ABUVec3@@@Z	4098E0	TranslationMatrix(const Vec3 &) (game.cpp: envmap's, returns MatrixV)
+?Plus@Vec3@@QBE?AU1@ABU1@@Z	401C60	Vec3::Plus (game.cpp: operator+ as an out-of-line declaration, for Rotate)
+?AssignT@Matrix@@QAEXABU1@@Z	409700	Matrix::AssignT (game.cpp: the matrix copy as Place's frame matrix sees it, possibly throwing)
+??DVec3@@QBE?AU0@ABUEnvMatrix@@@Z	4099D0	Vec3::operator*(const EnvMatrix &) (game.cpp: envmap's products, possibly throwing; the same function)
+?MatrixFromEuler@@YA?AUMatrix@@MMM@Z	45E0E0	MatrixFromEuler (game.cpp: the 3DGE's Euler rotation as traffic sees it, a plain matrix)
+??1HullMatrix@@QAE@XZ	409480	HullMatrix::~HullMatrix (game.cpp: collide's matrices; empty, folded)
+?LerpOut@Vec3@@QAEXABU1@0M@Z	420B10	Vec3::LerpOut (game.cpp: Lerp's out-of-line copy as collide calls it)
+??DHullProduct@@QBE?AU0@ABUMatrix@@@Z	409740	HullProduct::operator* (game.cpp: collide's products, folded)
+??DHullMatrix@@QBE?AUHullProduct@@ABUMatrix@@@Z	409740	HullMatrix::operator* (game.cpp: collide's products, folded)
+?Translation@@YA?AUHullProduct@@ABUVec3@@@Z	4098E0	Translation (game.cpp: collide's, returns HullProduct)
+?TranslationH@@YA?AUHullMatrix@@ABUVec3@@@Z	4098E0	TranslationH (game.cpp: collide's pivot translations)
+?NegNT@Vec3@@QBE?AU1@XZ	4094D0	Vec3::NegNT (game.cpp: unary minus as collide sees it, not throwing)
+?AssignOut@Vec2@@QAEXABU1@@Z	420A00	Vec2::AssignOut (game.cpp: Vec2's assignment copy as envmap calls it)
+?DivNT@Vec3@@QBE?AU1@M@Z	420A60	Vec3::DivNT (game.cpp: operator/ as sky sees it, not throwing)
+?FromAxisAngleM@@YA?AUMatrix@@ABUVec3@@M@Z	45E220	FromAxisAngleM (game.cpp: game main's, a plain matrix)
+?SetCrossNT@Vec3@@QAEXABU1@0@Z	409600	Vec3::SetCrossNT (game.cpp: SetCross as game main sees it)
+?TranslationMath@@YA?AUMathMatrix@@ABUVec3@@@Z	4098E0	TranslationMath (game.cpp: game main's, a MathMatrix)
+??0Vec3@@QAE@ABUDVec@@@Z	4094B0	Vec3(const DVec &) (car.cpp: the physics step's debug positions; intro.cpp's copy)
+??0SVec@@QAE@ABUVec3@@@Z	4094B0	SVec(const Vec3 &) (car.cpp: ScaledDir's velocity; intro.cpp's copy)
+??1DVec@@QAE@XZ	409480	DVec::~DVec() (car.cpp; empty, folded)
+??1SVec@@QAE@XZ	409480	SVec::~SVec() (car.cpp; empty, folded)
+??0GVec@@QAE@ABUVec3@@@Z	4094B0	GVec(const Vec3 &) (game.cpp: game main's out-of-line copy)
+??0GVec@@QAE@MMM@Z	409490	GVec(float, float, float) (game.cpp: game main's out-of-line construction)
+?MulV@Matrix@@QBE?AUMatrixV@@ABU1@@Z	409740	Matrix::MulV (game.cpp: the product into game main's *= local)
+?g_empty_obj_9E294@@3UEmptyObject@@A	49E294	the empty-class object with start-up code at 0x410170 (nothing refers to it)
+?g_aux_005B43C0@@3PADA	5B43C0	1,280 bytes nothing refers to
+?g_unused_47F8D8@@3MA	47F8D8	the float 0.75 nothing refers to (world .data)
+?g_limit_points1@@3PAULimitPoint@@A	47E798	the limiter's table 1 (LimitPoint[])
+?g_limit_points2@@3PAULimitPoint@@A	47E8C8	the limiter's table 2 (LimitPoint[])
+?g_limit_points3@@3PAULimitPoint@@A	47EB30	the limiter's table 3 (LimitPoint[])
+?g_limit_points4@@3PAULimitPoint@@A	47ED20	the limiter's table 4 (LimitPoint[])
+?g_limit_points5@@3PAULimitPoint@@A	47EF88	the limiter's table 5 (LimitPoint[])
+?g_limit_points6@@3PAULimitPoint@@A	47F148	the limiter's table 6 (LimitPoint[])
+?g_limit_points7@@3PAULimitPoint@@A	47F398	the limiter's table 7 (LimitPoint[])
+?LerpOutNT@Vec3@@QAEXABU1@0M@Z	420B10	Vec3::LerpOutNT (game.cpp: Lerp's out-of-line copy as the camera views see it, not throwing)
+?AddNT@Vec3@@QAEXABU1@@Z	409500	Vec3::AddNT (game.cpp: += as the fourth camera view sees it, not throwing)
+?SetScaleNT@Matrix@@QAEXMMM@Z	409830	Matrix::SetScaleNT (game.cpp: SetScale as the camera views see it, not throwing)
+?g_ls_password@@3PADA	484458	the lstream key's built-in password (alibilstream.cpp, its first .data)
+?g_class_prefix_a@@3PADA	4820A0	window class A name prefix (alibiapp.cpp)
+?g_class_prefix_b@@3PADA	4820C0	window class B name prefix (alibiapp.cpp)
+?g_class_prefix_c@@3PADA	4820E0	window class C name prefix (alibiapp.cpp)
+?g_engine_notice@@3PAEA	481EA0	the engine's hidden copyright notice, unreferenced (alibiapp.cpp)
+?g_unused_5B4F28@@3HA	5B4F28	an int nothing refers to (alibiobject .bss)
+?g_unused_5B4F94@@3PAEA	5B4F94	0x104 bytes nothing refers to (alibikey .bss)
+?g_kb_not_used@@3HA	5B5298	an int nothing refers to (alibikey .bss)
+?g_unused_5B52B0@@3HA	5B52B0	an int nothing refers to (alibikey .bss)
+?g_unused_ras_5B9754@@3PAHA	5B9754	12 bytes nothing refers to (codecs .bss)
+?g_nq_alpha_decrement@@3HA	5BABAC	g_nq_alpha_decrement (quantiser .bss)
+?g_nq_radpowers@@3PAHA	5BBFB0	g_nq_radpowers (quantiser .bss)
+?g_unused_5B964C@@3HA	5B964C	an int nothing refers to (alibilstream .bss)
+?g_unused_data_5BDA18@@3HA	5BDA18	an int nothing refers to (nodes3dge .bss)
+?g_unused_quad_5C5AAC@@3PAHA	5C5AAC	16 bytes nothing refers to (nodes3dge .bss)
+?g_unused_obj_5C5B40@@3PAHA	5C5B40	8 bytes nothing refers to (nodes3dge .bss)
+?g_unused_5C5BB8@@3PAHA	5C5BB8	8 bytes nothing refers to (nodes3dge .bss)
+?g_unused_5d3bc0@@3PAHA	5D3BC0	8 bytes nothing refers to (objectnode3dge .bss)
+?g_unused_5D4144@@3PAHA	5D4144	8 bytes nothing refers to (mesh3dge .bss)
+?g_unused_5D42FC@@3PAHA	5D42FC	24 bytes nothing refers to (pick .bss)
+?g_unused_5D4358_a@@3PAHA	5D4358	0x30 bytes nothing refers to (load3ds .bss)
+?g_unused_mat_5D4394@@3HA	5D4394	an int nothing refers to (load3ds .bss)
+_CLSID_DirectDraw	476268	DirectX GUID (alibiobject .rdata)
+_g_guid_476278	476278	DirectX GUID (alibiobject .rdata)
+_CLSID_DirectDrawClipper	476288	DirectX GUID (alibiobject .rdata)
+_IID_IDirectDraw	476298	DirectX GUID (alibiobject .rdata)
+_g_guid_4762B8	4762B8	DirectX GUID (alibiobject .rdata)
+_g_guid_4762C8	4762C8	DirectX GUID (alibiobject .rdata)
+_IID_IDirectDrawSurface	4762D8	DirectX GUID (alibiobject .rdata)
+_IID_IDirectDrawSurface2	4762E8	DirectX GUID (alibiobject .rdata)
+_g_guid_476308	476308	DirectX GUID (alibiobject .rdata)
+_g_guid_476318	476318	DirectX GUID (alibiobject .rdata)
+_IID_IDirectDrawPalette	476328	DirectX GUID (alibiobject .rdata)
+_IID_IDirectDrawClipper	476338	DirectX GUID (alibiobject .rdata)
+_IID_IDirectDrawColorControl	476348	DirectX GUID (alibiobject .rdata)
+_g_guid_476358	476358	DirectX GUID (alibiobject .rdata)
+_CLSID_DirectInput	476368	DirectX GUID (alibiobject .rdata)
+_CLSID_DirectInputDevice	476378	DirectX GUID (alibiobject .rdata)
+_IID_IDirectInputA	476388	DirectX GUID (alibiobject .rdata)
+_IID_IDirectInputW	476398	DirectX GUID (alibiobject .rdata)
+_IID_IDirectInput2A	4763A8	DirectX GUID (alibiobject .rdata)
+_IID_IDirectInput2W	4763B8	DirectX GUID (alibiobject .rdata)
+_g_guid_4763C8	4763C8	DirectX GUID (alibiobject .rdata)
+_g_guid_4763D8	4763D8	DirectX GUID (alibiobject .rdata)
+_IID_IDirectInputDeviceA	4763E8	DirectX GUID (alibiobject .rdata)
+_IID_IDirectInputDeviceW	4763F8	DirectX GUID (alibiobject .rdata)
+_IID_IDirectInputDevice2W	476418	DirectX GUID (alibiobject .rdata)
+_IID_IDirectInputEffect	476428	DirectX GUID (alibiobject .rdata)
+_g_guid_476438	476438	DirectX GUID (alibiobject .rdata)
+_g_guid_476448	476448	DirectX GUID (alibiobject .rdata)
+_GUID_XAxis	476458	DirectX GUID (alibiobject .rdata)
+_GUID_YAxis	476468	DirectX GUID (alibiobject .rdata)
+_GUID_ZAxis	476478	DirectX GUID (alibiobject .rdata)
+_GUID_RxAxis	476488	DirectX GUID (alibiobject .rdata)
+_GUID_RyAxis	476498	DirectX GUID (alibiobject .rdata)
+_GUID_RzAxis	4764A8	DirectX GUID (alibiobject .rdata)
+_GUID_Slider	4764B8	DirectX GUID (alibiobject .rdata)
+_GUID_Button	4764C8	DirectX GUID (alibiobject .rdata)
+_GUID_Key	4764D8	DirectX GUID (alibiobject .rdata)
+_GUID_POV	4764E8	DirectX GUID (alibiobject .rdata)
+_GUID_Unknown	4764F8	DirectX GUID (alibiobject .rdata)
+_GUID_SysMouse	476508	DirectX GUID (alibiobject .rdata)
+_GUID_SysKeyboard	476518	DirectX GUID (alibiobject .rdata)
+_GUID_Joystick	476528	DirectX GUID (alibiobject .rdata)
+_g_guid_476538	476538	DirectX GUID (alibiobject .rdata)
+_g_guid_476548	476548	DirectX GUID (alibiobject .rdata)
+_g_guid_476558	476558	DirectX GUID (alibiobject .rdata)
+_g_guid_476568	476568	DirectX GUID (alibiobject .rdata)
+_GUID_RampForce	476588	DirectX GUID (alibiobject .rdata)
+_GUID_Spring	4765E8	DirectX GUID (alibiobject .rdata)
+_GUID_Damper	4765F8	DirectX GUID (alibiobject .rdata)
+_GUID_Inertia	476608	DirectX GUID (alibiobject .rdata)
+_GUID_Friction	476618	DirectX GUID (alibiobject .rdata)
+_GUID_CustomForce	476628	DirectX GUID (alibiobject .rdata)
+_IID_IDirectPlay2	476638	DirectX GUID (alibiobject .rdata)
+_IID_IDirectPlay2A	476648	DirectX GUID (alibiobject .rdata)
+_IID_IDirectPlay3	476658	DirectX GUID (alibiobject .rdata)
+_IID_IDirectPlay3A	476668	DirectX GUID (alibiobject .rdata)
+_g_guid_476678	476678	DirectX GUID (alibiobject .rdata)
+_g_guid_476688	476688	DirectX GUID (alibiobject .rdata)
+_CLSID_DirectPlay	476698	DirectX GUID (alibiobject .rdata)
+_DPSPGUID_IPX	4766A8	DirectX GUID (alibiobject .rdata)
+_DPSPGUID_TCPIP	4766B8	DirectX GUID (alibiobject .rdata)
+_DPSPGUID_SERIAL	4766C8	DirectX GUID (alibiobject .rdata)
+_DPSPGUID_MODEM	4766D8	DirectX GUID (alibiobject .rdata)
+_IID_IDirectPlay	4766E8	DirectX GUID (alibiobject .rdata)
+_IID_IDirectPlayLobby	4766F8	DirectX GUID (alibiobject .rdata)
+_IID_IDirectPlayLobbyA	476708	DirectX GUID (alibiobject .rdata)
+_IID_IDirectPlayLobby2	476718	DirectX GUID (alibiobject .rdata)
+_IID_IDirectPlayLobby2A	476728	DirectX GUID (alibiobject .rdata)
+_g_guid_476738	476738	DirectX GUID (alibiobject .rdata)
+_g_guid_476748	476748	DirectX GUID (alibiobject .rdata)
+_CLSID_DirectPlayLobby	476758	DirectX GUID (alibiobject .rdata)
+_DPLPROPERTY_MessagesSupported	476768	DirectX GUID (alibiobject .rdata)
+_DPLPROPERTY_LobbyGuid	476778	DirectX GUID (alibiobject .rdata)
+_DPLPROPERTY_PlayerGuid	476788	DirectX GUID (alibiobject .rdata)
+_DPLPROPERTY_PlayerScore	476798	DirectX GUID (alibiobject .rdata)
+_DPAID_TotalSize	4767A8	DirectX GUID (alibiobject .rdata)
+_DPAID_ServiceProvider	4767B8	DirectX GUID (alibiobject .rdata)
+_DPAID_LobbyProvider	4767C8	DirectX GUID (alibiobject .rdata)
+_DPAID_Phone	4767D8	DirectX GUID (alibiobject .rdata)
+_DPAID_PhoneW	4767E8	DirectX GUID (alibiobject .rdata)
+_DPAID_Modem	4767F8	DirectX GUID (alibiobject .rdata)
+_DPAID_ModemW	476808	DirectX GUID (alibiobject .rdata)
+_DPAID_INet	476818	DirectX GUID (alibiobject .rdata)
+_DPAID_INetW	476828	DirectX GUID (alibiobject .rdata)
+_g_guid_476838	476838	DirectX GUID (alibiobject .rdata)
+_DPAID_ComPort	476848	DirectX GUID (alibiobject .rdata)
+?kOne@@3MB	4751E8	kOne as game.cpp declares it (LineDistXZ's stand-in for the float constant 1.0)
+__real@4@3fff8000000000000000	4751E8	the float constant 1.0 (VC6's constant COMDAT, program-wide)
+??0WinApp@@QAE@XZ	42C2A0	AppInfo::AppInfo() as WinMain sees it (game.cpp: declared throw(), so no EH frame around its new)

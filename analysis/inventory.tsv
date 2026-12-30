@@ -1,0 +1,2579 @@
+# ar.bin function inventory (complete; built 2026-10-21, see MAP.md "Function inventory"). kind: code=to port; crt/unwind/eh-handler=toolchain/compiler, not ported
+addr	size	system	kind	source	ported	name
+00401000	78	cars	code	ghidra-export	yes	FUN_00401000
+00401050	95	cars	code	ghidra-export	yes	FUN_00401050
+004010b0	95	cars	code	ghidra-export	yes	FUN_004010b0
+00401110	130	cars	code	ghidra-export	yes	FUN_00401110
+004011a0	11	cars	code	ghidra-export	yes	FUN_004011a0
+004011b0	566	cars	code	ghidra-export	yes	FUN_004011b0
+004013f0	385	cars	code	gap scan: unreferenced code (dead)	yes	FUN_004013f0
+00401580	791	cars	code	ghidra-export	yes	FUN_00401580
+004018a0	925	cars	code	vtable/ptr-table .rdata@4751d8	yes	FUN_004018a0
+00401c40	30	cars	code	ghidra-export	yes	FUN_00401c40
+00401c60	45	cars	code	ghidra-export	yes	FUN_00401c60
+00401c90	45	cars	code	ghidra-export	yes	FUN_00401c90
+00401cc0	45	cars	code	ghidra-export	yes	FUN_00401cc0
+00401cf0	35	cars	code	ghidra-export	yes	FUN_00401cf0
+00401d20	6	cars	code	gap scan: unreferenced code (dead)	yes	FUN_00401d20
+00401d30	10	cars	code	static-init table (__xc_a..__xc_z) .data@47b00c	yes	FUN_00401d30
+00401d40	1	cars	code	ghidra-export	yes	FUN_00401d40
+00401d50	12	cars	code	ghidra-export	yes	FUN_00401d50
+00401d60	1	cars	code	push imm32 @401d50	yes	FUN_00401d60
+00401d70	198	cars	code	ghidra-export	yes	FUN_00401d70
+00401e40	73	cars	code	ghidra-export	yes	FUN_00401e40
+00401e90	265	cars	code	ghidra-export	yes	FUN_00401e90
+00401fa0	594	cars	code	ghidra-export	yes	FUN_00401fa0
+00402200	20	cars	code	ghidra-export	yes	FUN_00402200
+00402220	1	cars	code	ghidra-export	yes	FUN_00402220
+00402230	105	cars	code	gap scan: unreferenced code (dead)	yes	FUN_00402230
+004022a0	16	cars	code	ghidra-export	yes	FUN_004022a0
+004022b0	1	cars	code	ghidra-export	yes	FUN_004022b0
+004022c0	9	cars	code	gap scan: unreferenced code (dead)	yes	FUN_004022c0
+004022d0	372	cars	code	ghidra-export	yes	FUN_004022d0
+00402450	17	cars	code	ghidra-export	yes	FUN_00402450
+00402470	1	cars	code	ghidra-export	yes	FUN_00402470
+00402480	62	cars	code	ghidra-export	yes	FUN_00402480
+004024c0	6	cars	code	ghidra-export	yes	FUN_004024c0
+004024d0	218	cars	code	ghidra-export	yes	FUN_004024d0
+004025b0	131	cars	code	ghidra-export	yes	FUN_004025b0
+00402640	7	cars	code	ghidra-export	yes	FUN_00402640
+00402650	13	cars	code	ghidra-export	yes	FUN_00402650
+00402660	115	cars	code	ghidra-export	yes	FUN_00402660
+004026e0	629	cars	code	ghidra-export	yes	FUN_004026e0
+00402960	3	cars	code	ghidra-export	yes	FUN_00402960
+00402970	3	cars	code	ghidra-export	yes	FUN_00402970
+00402980	1	cars	code	ghidra-export	yes	FUN_00402980
+00402990	9	cars	code	gap scan: unreferenced code (dead)	yes	FUN_00402990
+004029a0	203	cars	code	ghidra-export	yes	FUN_004029a0
+00402a70	161	cars	code	ghidra-export	yes	FUN_00402a70
+00402b20	579	cars	code	ghidra-export	yes	FUN_00402b20
+00402d70	10	cars	code	push imm32 @402b81	yes	FUN_00402d70
+00402d80	376	cars	code	ghidra-export	yes	FUN_00402d80
+00402f00	20	cars	code	push imm32 @402ddb	yes	FUN_00402f00
+00402f20	6538	cars	code	ghidra-export	yes	FUN_00402f20
+004048b0	10	cars	code	static-init table (__xc_a..__xc_z) .data@47b010	yes	FUN_004048b0
+004048c0	10	cars	code	ghidra-export	yes	FUN_004048c0
+004048d0	12	cars	code	ghidra-export	yes	FUN_004048d0
+004048e0	10	cars	code	push imm32 @4048d0	yes	FUN_004048e0
+004048f0	38	cars	code	gap scan: unreferenced code (dead)	yes	FUN_004048f0
+00404920	3	cars	code	gap scan: unreferenced code (dead)	yes	FUN_00404920
+00404930	3288	cars	code	ghidra-export	yes	FUN_00404930
+00405610	2036	cars	code	ghidra-export	yes	FUN_00405610
+00405e10	2381	cars	code	ghidra-export	yes	FUN_00405e10
+00406760	20	cars	code	push imm32 @405eb5	yes	FUN_00406760
+00406780	721	cars	code	ghidra-export	yes	FUN_00406780
+00406a60	8	cars	code	gap scan: unreferenced code (dead)	yes	FUN_00406a60
+00406a70	726	cars	code	ghidra-export	yes	FUN_00406a70
+00406d50	8	cars	code	gap scan: unreferenced code (dead)	yes	FUN_00406d50
+00406d60	726	cars	code	ghidra-export	yes	FUN_00406d60
+00407040	8	cars	code	gap scan: unreferenced code (dead)	yes	FUN_00407040
+00407050	709	cars	code	ghidra-export	yes	FUN_00407050
+00407320	8	cars	code	gap scan: unreferenced code (dead)	yes	FUN_00407320
+00407330	735	cars	code	ghidra-export	yes	FUN_00407330
+00407610	8	cars	code	gap scan: unreferenced code (dead)	yes	FUN_00407610
+00407620	709	cars	code	ghidra-export	yes	FUN_00407620
+004078f0	8	cars	code	gap scan: unreferenced code (dead)	yes	FUN_004078f0
+00407900	726	cars	code	ghidra-export	yes	FUN_00407900
+00407be0	8	cars	code	gap scan: unreferenced code (dead)	yes	FUN_00407be0
+00407bf0	731	cars	code	ghidra-export	yes	FUN_00407bf0
+00407ed0	8	cars	code	gap scan: unreferenced code (dead)	yes	FUN_00407ed0
+00407ee0	647	cars	code	ghidra-export	yes	FUN_00407ee0
+00408170	8	cars	code	gap scan: unreferenced code (dead)	yes	FUN_00408170
+00408180	143	cars	code	ghidra-export	yes	FUN_00408180
+00408210	148	cars	code	ghidra-export	yes	FUN_00408210
+004082b0	1098	cars	code	ghidra-export	yes	FUN_004082b0
+00408700	1567	cars	code	ghidra-export	yes	FUN_00408700
+00408d20	214	cars	code	ghidra-export	yes	FUN_00408d20
+00408e00	40	cars	code	ghidra-export	yes	FUN_00408e00
+00408e30	1234	cars	code	ghidra-export	yes	FUN_00408e30
+00409310	17	cars	code	ghidra-export	yes	FUN_00409310
+00409330	9	cars	code	push imm32 @4020ee; push imm32 @4086db; push imm32 @40b6c5; push imm32 @40bc1b	yes	FUN_00409330
+00409340	30	cars	code	ghidra-export	yes	FUN_00409340
+00409360	27	cars	code	push imm32 @40251f	yes	FUN_00409360
+00409380	16	cars	code	push imm32 @40251a; push imm32 @4025d3	yes	FUN_00409380
+00409390	23	cars	code	ghidra-export	yes	FUN_00409390
+004093b0	30	cars	code	ghidra-export	yes	FUN_004093b0
+004093d0	67	cars	code	ghidra-export	yes	FUN_004093d0
+00409420	78	cars	code	ghidra-export	yes	FUN_00409420
+00409470	3	cars	code	ghidra-export	yes	FUN_00409470
+00409480	1	cars	code	ghidra-export	yes	FUN_00409480
+00409490	25	cars	code	ghidra-export	yes	FUN_00409490
+004094b0	25	cars	code	ghidra-export	yes	FUN_004094b0
+004094d0	39	cars	code	ghidra-export	yes	FUN_004094d0
+00409500	46	cars	code	ghidra-export	yes	FUN_00409500
+00409530	46	cars	code	ghidra-export	yes	FUN_00409530
+00409560	46	cars	code	ghidra-export	yes	FUN_00409560
+00409590	108	cars	code	ghidra-export	yes	FUN_00409590
+00409600	57	cars	code	ghidra-export	yes	FUN_00409600
+00409640	69	cars	code	ghidra-export	yes	FUN_00409640
+00409690	104	cars	code	ghidra-export	yes	FUN_00409690
+00409700	56	cars	code	ghidra-export	yes	FUN_00409700
+00409740	232	cars	code	ghidra-export	yes	FUN_00409740
+00409830	88	cars	code	ghidra-export	yes	FUN_00409830
+00409890	76	cars	code	ghidra-export	yes	FUN_00409890
+004098e0	43	cars	code	ghidra-export	yes	FUN_004098e0
+00409910	140	cars	code	ghidra-export	yes	FUN_00409910
+004099a0	43	cars	code	ghidra-export	yes	FUN_004099a0
+004099d0	100	cars	code	ghidra-export	yes	FUN_004099d0
+00409a40	23	cars	code	ghidra-export	yes	FUN_00409a40
+00409a60	10	cars	code	gap scan: unreferenced code (dead)	yes	FUN_00409a60
+00409a70	42	cars	code	ghidra-export	yes	FUN_00409a70
+00409aa0	41	cars	code	ghidra-export	yes	FUN_00409aa0
+00409ad0	1513	cars	code	ghidra-export	yes	FUN_00409ad0
+0040a0c0	1209	cars	code	ghidra-export	yes	FUN_0040a0c0
+0040a580	42	cars	code	ghidra-export	yes	FUN_0040a580
+0040a5b0	1012	cars	code	ghidra-export	yes	FUN_0040a5b0
+0040a9b0	300	cars	code	ghidra-export	yes	FUN_0040a9b0
+0040aae0	1963	cars	code	ghidra-export	yes	FUN_0040aae0
+0040b290	131	cars	code	ghidra-export	yes	FUN_0040b290
+0040b320	82	cars	code	gap scan: unreferenced code (dead)	yes	FUN_0040b320
+0040b380	93	cars	code	ghidra-export	yes	FUN_0040b380
+0040b3e0	1620	cars	code	ghidra-export	yes	FUN_0040b3e0
+0040ba40	5	cars	code	ghidra-export	yes	FUN_0040ba40
+0040ba50	142	cars	code	ghidra-export	yes	FUN_0040ba50
+0040bae0	69	cars	code	ghidra-export	yes	FUN_0040bae0
+0040bb30	10	cars	code	gap scan: unreferenced code (dead)	yes	FUN_0040bb30
+0040bb40	42	cars	code	ghidra-export	yes	FUN_0040bb40
+0040bb70	278	cars	code	ghidra-export	yes	FUN_0040bb70
+0040bc90	295	cars	code	ghidra-export	yes	FUN_0040bc90
+0040bdc0	981	cars	code	ghidra-export	yes	FUN_0040bdc0
+0040c1a0	273	cars	code	ghidra-export	yes	FUN_0040c1a0
+0040c2c0	405	cars	code	ghidra-export	yes	FUN_0040c2c0
+0040c460	10	cars	code	static-init table (__xc_a..__xc_z) .data@47b014	yes	FUN_0040c460
+0040c470	25	cars	code	ghidra-export	yes	FUN_0040c470
+0040c490	12	cars	code	ghidra-export	yes	FUN_0040c490
+0040c4a0	20	cars	code	push imm32 @40c490	yes	FUN_0040c4a0
+0040c4c0	231	cars	code	ghidra-export	yes	FUN_0040c4c0
+0040c5b0	73	cars	code	ghidra-export	yes	FUN_0040c5b0
+0040c600	21	cars	code	gap scan: unreferenced code (dead)	yes	FUN_0040c600
+0040c620	36	cars	code	ghidra-export	yes	FUN_0040c620
+0040c650	5	cars	code	static-init table (__xc_a..__xc_z) .data@47b018	yes	thunk_FUN_0040c660
+0040c660	10	cars	code	ghidra auto-analysis of new code	yes	FUN_0040c660
+0040c670	270	cars	code	ghidra-export	yes	FUN_0040c670
+0040c780	39	cars	code	ghidra-export	yes	FUN_0040c780
+0040c7b0	382	cars	code	gap scan: unreferenced code (dead)	yes	FUN_0040c7b0
+0040c930	20	cars	code	push imm32 @40c82f	yes	FUN_0040c930
+0040c950	1454	cars	code	ghidra-export	yes	FUN_0040c950
+0040cf00	634	cars	code	ghidra-export	yes	FUN_0040cf00
+0040d180	877	cars	code	ghidra-export	yes	FUN_0040d180
+0040d4f0	507	cars	code	ghidra-export	yes	FUN_0040d4f0
+0040d6f0	826	cars	code	ghidra-export	yes	FUN_0040d6f0
+0040da30	233	cars	code	ghidra-export	yes	FUN_0040da30
+0040db20	198	cars	code	ghidra-export	yes	FUN_0040db20
+0040dbf0	190	cars	code	ghidra-export	yes	FUN_0040dbf0
+0040dcb0	86	cars	code	ghidra-export	yes	FUN_0040dcb0
+0040dd10	94	cars	code	ghidra-export	yes	FUN_0040dd10
+0040dd70	13	cars	code	ghidra-export	yes	FUN_0040dd70
+0040dd80	1428	cars	code	ghidra-export	yes	FUN_0040dd80
+0040e320	850	world	code	ghidra-export	yes	FUN_0040e320
+0040e680	130	world	code	ghidra-export	yes	FUN_0040e680
+0040e710	14	world	code	gap scan: unreferenced code (dead)	yes	FUN_0040e710
+0040e720	14	world	code	ghidra-export	yes	FUN_0040e720
+0040e730	3961	world	code	ghidra-export	yes	FUN_0040e730
+0040f6b0	87	world	code	ghidra-export	yes	FUN_0040f6b0
+0040f710	120	world	code	ghidra-export	yes	FUN_0040f710
+0040f790	129	world	code	ghidra-export	yes	FUN_0040f790
+0040f820	276	world	code	ghidra-export	yes	FUN_0040f820
+0040f940	34	world	code	ghidra-export	yes	FUN_0040f940
+0040f970	542	world	code	ghidra-export	yes	FUN_0040f970
+0040fb90	43	world	code	ghidra-export	yes	FUN_0040fb90
+0040fbc0	64	world	code	ghidra-export	yes	FUN_0040fbc0
+0040fc00	219	world	code	ghidra-export	yes	FUN_0040fc00
+0040fce0	286	world	code	ghidra-export	yes	FUN_0040fce0
+0040fe00	1	world	code	ghidra-export	yes	FUN_0040fe00
+0040fe10	258	world	code	ghidra-export	yes	FUN_0040fe10
+0040ff20	89	world	code	gap scan: unreferenced code (dead)	yes	FUN_0040ff20
+0040ff80	10	world	code	static-init table (__xc_a..__xc_z) .data@47b01c	yes	FUN_0040ff80
+0040ff90	25	world	code	ghidra-export	yes	FUN_0040ff90
+0040ffb0	12	world	code	ghidra-export	yes	FUN_0040ffb0
+0040ffc0	20	world	code	push imm32 @40ffb0	yes	FUN_0040ffc0
+0040ffe0	10	world	code	static-init table (__xc_a..__xc_z) .data@47b020	yes	FUN_0040ffe0
+0040fff0	25	world	code	ghidra-export	yes	FUN_0040fff0
+00410010	12	world	code	ghidra-export	yes	FUN_00410010
+00410020	20	world	code	push imm32 @410010	yes	FUN_00410020
+00410040	117	world	code	ghidra-export	yes	FUN_00410040
+004100c0	167	world	code	ghidra-export	yes	FUN_004100c0
+00410170	10	world	code	static-init table (__xc_a..__xc_z) .data@47b024	yes	FUN_00410170
+00410180	1	world	code	ghidra-export	yes	FUN_00410180
+00410190	12	world	code	ghidra-export	yes	FUN_00410190
+004101a0	1	world	code	push imm32 @410190	yes	FUN_004101a0
+004101b0	1663	world	code	ghidra-export	yes	FUN_004101b0
+00410830	878	world	code	ghidra-export	yes	FUN_00410830
+00410ba0	20	world	code	push imm32 @410ab7	yes	FUN_00410ba0
+00410bc0	10	world	code	static-init table (__xc_a..__xc_z) .data@47b028	yes	FUN_00410bc0
+00410bd0	1	world	code	ghidra-export	yes	FUN_00410bd0
+00410be0	12	world	code	ghidra-export	yes	FUN_00410be0
+00410bf0	1	world	code	push imm32 @410be0	yes	FUN_00410bf0
+00410c00	493	world	code	ghidra-export	yes	FUN_00410c00
+00410df0	41	world	code	ghidra-export	yes	FUN_00410df0
+00410e20	1	world	code	ghidra-export	yes	FUN_00410e20
+00410e30	830	world	code	ghidra-export	yes	FUN_00410e30
+00411170	11	world	code	ghidra-export	yes	FUN_00411170
+00411180	14	world	code	gap scan: unreferenced code (dead)	yes	FUN_00411180
+00411190	7	world	code	ghidra-export	yes	FUN_00411190
+004111a0	34	world	code	gap scan: unreferenced code (dead)	yes	FUN_004111a0
+004111d0	1827	world	code	ghidra-export	yes	FUN_004111d0
+00411900	460	world	code	ghidra-export	yes	FUN_00411900
+00411ad0	20	world	code	push imm32 @4119a3	yes	FUN_00411ad0
+00411af0	340	world	code	ghidra-export	yes	FUN_00411af0
+00411c50	127	world	code	ghidra-export	yes	FUN_00411c50
+00411cd0	17	world	code	gap scan: unreferenced code (dead)	yes	FUN_00411cd0
+00411cf0	601	world	code	ghidra-export	yes	FUN_00411cf0
+00411f50	90	world	code	ghidra-export	yes	FUN_00411f50
+00411fb0	113	world	code	ghidra-export	yes	FUN_00411fb0
+00412030	692	world	code	ghidra-export	yes	FUN_00412030
+004122f0	1645	world	code	ghidra-export	yes	FUN_004122f0
+00412960	21	world	code	ghidra-export	yes	FUN_00412960
+00412980	462	world	code	ghidra-export	yes	FUN_00412980
+00412b50	204	world	code	ghidra-export	yes	FUN_00412b50
+00412c20	202	world	code	ghidra-export	yes	FUN_00412c20
+00412cf0	751	world	code	ghidra-export	yes	FUN_00412cf0
+00412fe0	214	world	code	ghidra-export	yes	FUN_00412fe0
+004130c0	6145	world	code	ghidra-export	yes	FUN_004130c0
+004148d0	1748	world	code	ghidra-export	yes	FUN_004148d0
+00414fb0	79	world	code	ghidra-export	yes	FUN_00414fb0
+00415000	1351	world	code	ghidra-export	yes	FUN_00415000
+00415550	51	world	code	ghidra-export	yes	FUN_00415550
+00415590	1212	world	code	ghidra-export	yes	FUN_00415590
+00415a50	7	world	code	gap scan: unreferenced code (dead)	yes	FUN_00415a50
+00415a60	9	world	code	ghidra-export	yes	FUN_00415a60
+00415a70	1	world	code	ghidra-export	yes	FUN_00415a70
+00415a80	840	world	code	ghidra-export	yes	FUN_00415a80
+00415dd0	20	world	code	push imm32 @415b5e	yes	FUN_00415dd0
+00415df0	2347	world	code	ghidra-export	yes	FUN_00415df0
+00416720	6	game main	code	ghidra-export	yes	FUN_00416720
+00416730	6	game main	code	ghidra-export	yes	FUN_00416730
+00416740	28	game main	code	ghidra-export	yes	FUN_00416740
+00416760	4934	game main	code	ghidra-export	yes	FUN_00416760
+00417ab0	10	game main	code	push imm32 @416c99	yes	FUN_00417ab0
+00417ac0	36076	game main	code	ghidra-export	yes	FUN_00417ac0
+004207f0	10	front-end	code	push imm32 @4200bc	yes	FUN_004207f0
+00420800	20	front-end	code	push imm32 @420091	yes	FUN_00420800
+00420820	20	front-end	code	push imm32 @41f40e	yes	FUN_00420820
+00420840	10	front-end	code	push imm32 @41f37a	yes	FUN_00420840
+00420850	30	front-end	code	ghidra-export	yes	FUN_00420850
+00420870	19	front-end	code	push imm32 @40c470; push imm32 @40c4a0	yes	FUN_00420870
+00420890	193	front-end	code	ghidra-export	yes	FUN_00420890
+00420960	147	front-end	code	ghidra-export	yes	FUN_00420960
+00420a00	17	front-end	code	ghidra-export	yes	FUN_00420a00
+00420a20	27	front-end	code	ghidra-export	yes	FUN_00420a20
+00420a40	30	front-end	code	ghidra-export	yes	FUN_00420a40
+00420a60	41	front-end	code	ghidra-export	yes	FUN_00420a60
+00420a90	90	front-end	code	ghidra-export	yes	FUN_00420a90
+00420af0	30	front-end	code	ghidra-export	yes	FUN_00420af0
+00420b10	55	front-end	code	ghidra-export	yes	FUN_00420b10
+00420b50	30	front-end	code	ghidra-export	yes	FUN_00420b50
+00420b70	11	front-end	code	ghidra-export	yes	FUN_00420b70
+00420b80	63	front-end	code	ghidra-export	yes	FUN_00420b80
+00420bc0	30	front-end	code	ghidra-export	yes	FUN_00420bc0
+00420be0	231	front-end	code	ghidra-export	yes	FUN_00420be0
+00420cd0	73	front-end	code	ghidra-export	yes	FUN_00420cd0
+00420d20	21	front-end	code	gap scan: unreferenced code (dead)	yes	FUN_00420d20
+00420d40	5	front-end	code	static-init table (__xc_a..__xc_z) .data@47b02c	yes	thunk_FUN_00420d50
+00420d50	10	front-end	code	ghidra auto-analysis of new code	yes	FUN_00420d50
+00420d60	545	front-end	code	ghidra-export	yes	FUN_00420d60
+00420f90	322	front-end	code	gap scan: unreferenced code (dead)	yes	FUN_00420f90
+004210e0	25	front-end	code	ghidra-export	yes	FUN_004210e0
+00421100	45	front-end	code	ghidra-export	yes	FUN_00421100
+00421130	255	front-end	code	ghidra-export	yes	FUN_00421130
+00421230	20	front-end	code	ghidra-export	yes	FUN_00421230
+00421250	6	front-end	code	ghidra-export	yes	FUN_00421250
+00421260	659	front-end	code	ghidra-export	yes	FUN_00421260
+00421500	16	front-end	code	ghidra-export	yes	FUN_00421500
+00421510	714	front-end	code	ghidra-export	yes	FUN_00421510
+004217e0	37	front-end	code	ghidra-export	yes	FUN_004217e0
+00421810	275	front-end	code	ghidra-export	yes	FUN_00421810
+00421930	56	front-end	code	ghidra-export	yes	FUN_00421930
+00421970	363	front-end	code	ghidra-export	yes	FUN_00421970
+00421ae0	87	front-end	code	ghidra-export	yes	FUN_00421ae0
+00421b40	33	front-end	code	ghidra-export	yes	FUN_00421b40
+00421b70	149	front-end	code	ghidra-export	yes	FUN_00421b70
+00421c10	349	front-end	code	ghidra-export	yes	FUN_00421c10
+00421d70	91	front-end	code	ghidra-export	yes	FUN_00421d70
+00421dd0	72	front-end	code	vtable/ptr-table .rdata@476124	yes	FUN_00421dd0
+00421e20	353	front-end	code	ghidra-export	yes	FUN_00421e20
+00421f90	127	front-end	code	ghidra-export	yes	FUN_00421f90
+00422010	72	front-end	code	vtable/ptr-table .rdata@47612c	yes	FUN_00422010
+00422060	424	front-end	code	ghidra-export	yes	FUN_00422060
+00422210	91	front-end	code	ghidra-export	yes	FUN_00422210
+00422270	72	front-end	code	vtable/ptr-table .rdata@476130	yes	FUN_00422270
+004222c0	424	front-end	code	ghidra-export	yes	FUN_004222c0
+00422470	91	front-end	code	ghidra-export	yes	FUN_00422470
+004224d0	72	front-end	code	vtable/ptr-table .rdata@476134	yes	FUN_004224d0
+00422520	1028	front-end	code	ghidra-export	yes	FUN_00422520
+00422930	153	front-end	code	ghidra-export	yes	FUN_00422930
+004229d0	72	front-end	code	vtable/ptr-table .rdata@476138	yes	FUN_004229d0
+00422a20	197	front-end	code	ghidra-export	yes	FUN_00422a20
+00422af0	388	front-end	code	ghidra-export	yes	FUN_00422af0
+00422c80	6	front-end	code	ghidra-export	yes	FUN_00422c80
+00422c90	6	front-end	code	ghidra-export	yes	FUN_00422c90
+00422ca0	6	front-end	code	ghidra-export	yes	FUN_00422ca0
+00422cb0	6	front-end	code	ghidra-export	yes	FUN_00422cb0
+00422cc0	6	front-end	code	gap scan: unreferenced code (dead)	yes	FUN_00422cc0
+00422cd0	6	front-end	code	ghidra-export	yes	FUN_00422cd0
+00422ce0	6	front-end	code	ghidra-export	yes	FUN_00422ce0
+00422cf0	6	front-end	code	ghidra-export	yes	FUN_00422cf0
+00422d00	6	front-end	code	ghidra-export	yes	FUN_00422d00
+00422d10	7	front-end	code	ghidra-export	yes	FUN_00422d10
+00422d20	6	front-end	code	gap scan: unreferenced code (dead)	yes	FUN_00422d20
+00422d30	6	front-end	code	gap scan: unreferenced code (dead)	yes	FUN_00422d30
+00422d40	6	front-end	code	ghidra-export	yes	FUN_00422d40
+00422d50	3	front-end	code	gap scan: unreferenced code (dead)	yes	FUN_00422d50
+00422d60	6	front-end	code	ghidra-export	yes	FUN_00422d60
+00422d70	6	front-end	code	ghidra-export	yes	FUN_00422d70
+00422d80	6	front-end	code	ghidra-export	yes	FUN_00422d80
+00422d90	6	front-end	code	ghidra-export	yes	FUN_00422d90
+00422da0	197	front-end	code	ghidra-export	yes	FUN_00422da0
+00422e70	6708	front-end	code	ghidra-export	yes	FUN_00422e70
+004248b0	7	front-end	code	ghidra-export	yes	FUN_004248b0
+004248c0	176	front-end	code	ghidra-export	yes	FUN_004248c0
+00424970	77	front-end	code	ghidra-export	yes	FUN_00424970
+004249c0	105	front-end	code	ghidra-export	yes	FUN_004249c0
+00424a30	95	front-end	code	gap scan: unreferenced code (dead)	yes	FUN_00424a30
+00424a90	107	front-end	code	gap scan: unreferenced code (dead)	yes	FUN_00424a90
+00424b00	295	front-end	code	ghidra-export	yes	FUN_00424b00
+00424c30	1	front-end	code	ghidra-export	yes	FUN_00424c30
+00424c40	473	front-end	code	ghidra-export	yes	FUN_00424c40
+00424e20	40	front-end	code	ghidra-export	yes	FUN_00424e20
+00424e50	25	front-end	code	ghidra-export	yes	FUN_00424e50
+00424e70	510	front-end	code	ghidra-export	yes	FUN_00424e70
+00425070	191	front-end	code	ghidra-export	yes	FUN_00425070
+00425130	355	front-end	code	ghidra-export	yes	FUN_00425130
+004252a0	395	front-end	code	vtable/ptr-table .rdata@476170	yes	FUN_004252a0
+00425430	771	front-end	code	ghidra-export	yes	FUN_00425430
+00425740	257	front-end	code	ghidra-export	yes	FUN_00425740
+00425850	418	front-end	code	ghidra-export	yes	FUN_00425850
+00425a00	549	front-end	code	ghidra-export	yes	FUN_00425a00
+00425c30	805	front-end	code	ghidra-export	yes	FUN_00425c30
+00425f60	269	front-end	code	ghidra-export	yes	FUN_00425f60
+00426070	537	front-end	code	ghidra-export	yes	FUN_00426070
+00426290	491	front-end	code	ghidra-export	yes	FUN_00426290
+00426480	715	front-end	code	ghidra-export	yes	FUN_00426480
+00426750	256	front-end	code	ghidra-export	yes	FUN_00426750
+00426850	395	front-end	code	ghidra-export	yes	FUN_00426850
+004269e0	270	front-end	code	vtable/ptr-table .rdata@4761c0	yes	FUN_004269e0
+00426af0	801	front-end	code	ghidra-export	yes	FUN_00426af0
+00426e20	269	front-end	code	ghidra-export	yes	FUN_00426e20
+00426f30	414	front-end	code	ghidra-export	yes	FUN_00426f30
+004270d0	653	front-end	code	ghidra-export	yes	FUN_004270d0
+00427360	792	front-end	code	ghidra-export	yes	FUN_00427360
+00427680	269	front-end	code	ghidra-export	yes	FUN_00427680
+00427790	134	front-end	code	ghidra-export	yes	FUN_00427790
+00427820	424	front-end	code	ghidra-export	yes	FUN_00427820
+004279d0	490	front-end	code	vtable/ptr-table .rdata@476210	yes	FUN_004279d0
+00427bc0	30	front-end	code	ghidra-export	yes	FUN_00427bc0
+00427be0	11	front-end	code	ghidra-export	yes	FUN_00427be0
+00427bf0	30	front-end	code	ghidra-export	yes	FUN_00427bf0
+00427c10	34	front-end	code	ghidra-export	yes	FUN_00427c10
+00427c40	30	front-end	code	ghidra-export	yes	FUN_00427c40
+00427c60	30	front-end	code	ghidra-export	yes	FUN_00427c60
+00427c80	30	front-end	code	ghidra-export	yes	FUN_00427c80
+00427ca0	30	front-end	code	ghidra-export	yes	FUN_00427ca0
+00427cc0	30	front-end	code	ghidra-export	yes	FUN_00427cc0
+00427ce0	398	front-end	code	ghidra-export	yes	FUN_00427ce0
+00427e70	161	front-end	code	ghidra-export	yes	FUN_00427e70
+00427f20	28	front-end	code	ghidra-export	yes	FUN_00427f20
+00427f40	7	front-end	code	gap scan: unreferenced code (dead)	yes	FUN_00427f40
+00427f50	7	front-end	code	gap scan: unreferenced code (dead)	yes	FUN_00427f50
+00427f60	7	front-end	code	gap scan: unreferenced code (dead)	yes	FUN_00427f60
+00427f70	7	front-end	code	gap scan: unreferenced code (dead)	yes	FUN_00427f70
+00427f80	7	front-end	code	gap scan: unreferenced code (dead)	yes	FUN_00427f80
+00427f90	7	front-end	code	gap scan: unreferenced code (dead)	yes	FUN_00427f90
+00427fa0	14	front-end	code	ghidra-export	yes	FUN_00427fa0
+00427fb0	537	front-end	code	ghidra-export	yes	FUN_00427fb0
+004281e0	1	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_004281e0
+004281f0	9	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_004281f0
+00428200	7	ALIBI platform	code	ghidra-export	yes	FUN_00428200
+00428210	7	ALIBI platform	code	ghidra-export	yes	FUN_00428210
+00428220	7	ALIBI platform	code	ghidra-export	yes	FUN_00428220
+00428230	7	ALIBI platform	code	ghidra-export	yes	FUN_00428230
+00428240	7	ALIBI platform	code	ghidra-export	yes	FUN_00428240
+00428250	10	ALIBI platform	code	ghidra-export	yes	FUN_00428250
+00428260	6	ALIBI platform	code	ghidra-export	yes	FUN_00428260
+00428270	43	ALIBI platform	code	push imm32 @42868e; push imm32 @428720; push imm32 @4288af; push imm32 @428991	yes	FUN_00428270
+004282a0	250	ALIBI platform	code	ghidra-export	yes	FUN_004282a0
+004283a0	718	ALIBI platform	code	ghidra-export	yes	FUN_004283a0
+00428670	142	ALIBI platform	code	ghidra-export	yes	FUN_00428670
+00428700	187	ALIBI platform	code	ghidra-export	yes	FUN_00428700
+004287c0	197	ALIBI platform	code	ghidra-export	yes	FUN_004287c0
+00428890	223	ALIBI platform	code	ghidra-export	yes	FUN_00428890
+00428970	319	ALIBI platform	code	ghidra-export	yes	FUN_00428970
+00428ab0	648	ALIBI platform	code	ghidra-export	yes	FUN_00428ab0
+00428d40	152	ALIBI platform	code	ghidra-export	yes	FUN_00428d40
+00428de0	587	ALIBI platform	code	ghidra-export	yes	FUN_00428de0
+00429030	80	ALIBI platform	code	ghidra-export	yes	FUN_00429030
+00429080	101	ALIBI platform	code	ghidra-export	yes	FUN_00429080
+004290f0	10	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_004290f0
+00429100	3	ALIBI platform	code	ghidra-export	yes	FUN_00429100
+00429110	16	ALIBI platform	code	push imm32 @428689; push imm32 @42871b; push imm32 @4288aa; push imm32 @42898c	yes	FUN_00429110
+00429120	6	ALIBI platform	code	ghidra-export	yes	FUN_00429120
+00429130	218	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_00429130
+00429210	170	ALIBI platform	code	direct call from new fn @4291a5	yes	FUN_00429210
+004292c0	38	ALIBI platform	code	vtable/ptr-table .rdata@476224; vtable/ptr-table .rdata@4772f4	yes	FUN_004292c0
+004292f0	16	ALIBI platform	code	ghidra-export	yes	FUN_004292f0
+00429300	32	ALIBI platform	code	ghidra-export	yes	CRect
+00429320	31	ALIBI platform	code	ghidra-export	yes	FUN_00429320
+00429340	30	ALIBI platform	code	ghidra-export	yes	FUN_00429340
+00429360	45	ALIBI platform	code	ghidra-export	yes	FUN_00429360
+00429390	64	ALIBI platform	code	ghidra-export	yes	FUN_00429390
+00429400	165	ALIBI platform	code	ghidra-export	yes	FUN_00429400
+004294b0	54	ALIBI platform	code	ghidra-export	yes	FUN_004294b0
+004294f0	61	ALIBI platform	code	ghidra-export	yes	FUN_004294f0
+00429530	61	ALIBI platform	code	ghidra-export	yes	FUN_00429530
+00429570	38	ALIBI platform	code	ghidra-export	yes	FUN_00429570
+004295a0	331	ALIBI platform	code	ghidra-export	yes	FUN_004295a0
+004296f0	281	ALIBI platform	code	ghidra-export	yes	FUN_004296f0
+00429810	101	ALIBI platform	code	ghidra-export	yes	FUN_00429810
+00429880	29	ALIBI platform	code	ghidra-export	yes	FUN_00429880
+004298a0	158	ALIBI platform	code	ghidra-export	yes	FUN_004298a0
+00429940	15	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_00429940
+00429950	273	ALIBI platform	code	direct call from new fn @429947	yes	FUN_00429950
+00429a70	2358	ALIBI platform	code	ghidra-export	yes	FUN_00429a70
+0042a3b0	10	ALIBI platform	code	static-init table (__xc_a..__xc_z) .data@47b030	yes	FUN_0042a3b0
+0042a3c0	322	ALIBI platform	code	ghidra-export	yes	FUN_0042a3c0
+0042a510	12	ALIBI platform	code	ghidra-export	yes	FUN_0042a510
+0042a520	27	ALIBI platform	code	push imm32 @42a510	yes	FUN_0042a520
+0042a540	1169	ALIBI platform	code	ghidra-export	yes	FUN_0042a540
+0042a9e0	167	ALIBI platform	code	ghidra-export	yes	FUN_0042a9e0
+0042aa90	515	ALIBI platform	code	ghidra-export	yes	FUN_0042aa90
+0042aca0	707	ALIBI platform	code	ghidra-export	yes	FUN_0042aca0
+0042af70	1030	ALIBI platform	code	ghidra-export	yes	FUN_0042af70
+0042b380	680	ALIBI platform	code	ghidra-export	yes	FUN_0042b380
+0042b630	1020	ALIBI platform	code	direct call from new fn @42bb33; direct call from new fn @42bb8e	yes	FUN_0042b630
+0042ba30	404	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042ba30
+0042bbd0	5	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042bbd0
+0042bbe0	5	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042bbe0
+0042bbf0	30	ALIBI platform	code	ghidra-export	yes	FUN_0042bbf0
+0042bc10	32	ALIBI platform	code	vtable/ptr-table .rdata@47622c	yes	FUN_0042bc10
+0042bc30	61	ALIBI platform	code	ghidra-export	yes	FUN_0042bc30
+0042bc70	6	ALIBI platform	code	ghidra-export	yes	FUN_0042bc70
+0042bc80	42	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042bc80
+0042bcb0	6	ALIBI platform	code	ghidra auto-analysis of new code	yes	FUN_0042bcb0
+0042bcc0	5	ALIBI platform	code	vtable/ptr-table .rdata@476230; vtable/ptr-table .rdata@4768dc	yes	thunk_FUN_0042bcb0
+0042bcd0	39	ALIBI platform	code	ghidra-export	yes	FUN_0042bcd0
+0042bd00	39	ALIBI platform	code	ghidra-export	yes	FUN_0042bd00
+0042bd30	89	ALIBI platform	code	ghidra-export	yes	FUN_0042bd30
+0042bd90	358	ALIBI platform	code	ghidra-export	yes	FUN_0042bd90
+0042bf00	88	ALIBI platform	code	ghidra-export	yes	FUN_0042bf00
+0042bf58	6	ALIBI platform	seh-filter	SEH scope table .rdata@47685c (__except filter of 0x42BF00)	yes (part of 0x42BF00)	FUN_0042bf58
+0042bf5e	29	ALIBI platform	seh-handler	SEH scope table .rdata@476860 (__except block of 0x42BF00)	yes (part of 0x42BF00)	FUN_0042bf5e
+0042bf80	43	ALIBI platform	code	ghidra-export	no	FUN_0042bf80
+0042bfb0	22	ALIBI platform	code	ghidra-export	yes	FUN_0042bfb0
+0042bfd0	709	ALIBI platform	code	ghidra-export	yes	FUN_0042bfd0
+0042c2a0	359	ALIBI platform	code	ghidra-export	yes	FUN_0042c2a0
+0042c420	34	ALIBI platform	code	ghidra-export	yes	FUN_0042c420
+0042c450	30	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042c450
+0042c470	30	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042c470
+0042c490	30	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042c490
+0042c4b0	30	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042c4b0
+0042c4d0	26	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042c4d0
+0042c4f0	7	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042c4f0
+0042c500	253	ALIBI platform	code	ghidra-export	yes	FUN_0042c500
+0042c600	253	ALIBI platform	code	ghidra-export	yes	FUN_0042c600
+0042c700	186	ALIBI platform	code	ghidra-export	yes	FUN_0042c700
+0042c7c0	10	ALIBI platform	code	static-init table (__xc_a..__xc_z) .data@47b034	yes	FUN_0042c7c0
+0042c7d0	18	ALIBI platform	code	ghidra-export	yes	FUN_0042c7d0
+0042c7f0	12	ALIBI platform	code	ghidra-export	yes	FUN_0042c7f0
+0042c800	89	ALIBI platform	code	push imm32 @42c7f0	yes	FUN_0042c800
+0042c860	182	ALIBI platform	code	mov imm32 (method ptr) @42cbf5; mov imm32 (method ptr) @42cc45	yes	FUN_0042c860
+0042c920	372	ALIBI platform	code	mov imm32 (method ptr) @42cc95	yes	FUN_0042c920
+0042cae0	22	ALIBI platform	code	ghidra-export	yes	FUN_0042cae0
+0042cb00	31	ALIBI platform	code	ghidra-export	yes	FUN_0042cb00
+0042cb20	22	ALIBI platform	code	ghidra-export	yes	FUN_0042cb20
+0042cb40	30	ALIBI platform	code	ghidra-export	yes	FUN_0042cb40
+0042cb60	139	ALIBI platform	code	ghidra-export	yes	FUN_0042cb60
+0042cbf0	69	ALIBI platform	code	ghidra-export	yes	FUN_0042cbf0
+0042cc40	69	ALIBI platform	code	ghidra-export	yes	FUN_0042cc40
+0042cc90	69	ALIBI platform	code	ghidra-export	yes	FUN_0042cc90
+0042cce0	39	ALIBI platform	code	ghidra-export	yes	FUN_0042cce0
+0042cd10	202	ALIBI platform	code	ghidra-export	yes	FUN_0042cd10
+0042cde0	172	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042cde0
+0042ce90	83	ALIBI platform	code	ghidra-export	yes	FUN_0042ce90
+0042cef0	300	ALIBI platform	code	ghidra-export	yes	FUN_0042cef0
+0042d020	159	ALIBI platform	code	ghidra-export	yes	FUN_0042d020
+0042d0c0	31	ALIBI platform	code	mov imm32 (method ptr) @43083d	yes	FUN_0042d0c0
+0042d0e0	44	ALIBI platform	code	ghidra-export	yes	FUN_0042d0e0
+0042d110	83	ALIBI platform	code	ghidra-export	yes	FUN_0042d110
+0042d170	77	ALIBI platform	code	ghidra-export	yes	FUN_0042d170
+0042d1c0	43	ALIBI platform	code	ghidra-export	yes	FUN_0042d1c0
+0042d1f0	76	ALIBI platform	code	ghidra-export	yes	FUN_0042d1f0
+0042d240	85	ALIBI platform	code	ghidra-export	yes	FUN_0042d240
+0042d2a0	68	ALIBI platform	code	ghidra-export	yes	FUN_0042d2a0
+0042d2f0	81	ALIBI platform	code	ghidra-export	yes	FUN_0042d2f0
+0042d350	80	ALIBI platform	code	ghidra-export	yes	FUN_0042d350
+0042d3a0	83	ALIBI platform	code	ghidra-export	yes	FUN_0042d3a0
+0042d400	57	ALIBI platform	code	ghidra-export	yes	FUN_0042d400
+0042d440	57	ALIBI platform	code	ghidra-export	yes	FUN_0042d440
+0042d480	92	ALIBI platform	code	ghidra-export	yes	FUN_0042d480
+0042d4e0	89	ALIBI platform	code	ghidra-export	yes	FUN_0042d4e0
+0042d540	75	ALIBI platform	code	ghidra-export	yes	FUN_0042d540
+0042d590	102	ALIBI platform	code	ghidra-export	yes	FUN_0042d590
+0042d600	70	ALIBI platform	code	ghidra-export	yes	FUN_0042d600
+0042d650	64	ALIBI platform	code	ghidra-export	yes	FUN_0042d650
+0042d690	69	ALIBI platform	code	ghidra-export	yes	FUN_0042d690
+0042d6e0	37	ALIBI platform	code	ghidra-export	yes	FUN_0042d6e0
+0042d710	12	ALIBI platform	code	ghidra-export	yes	FUN_0042d710
+0042d720	12	ALIBI platform	code	ghidra-export	yes	FUN_0042d720
+0042d730	12	ALIBI platform	code	ghidra-export	yes	FUN_0042d730
+0042d740	308	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042d740
+0042d880	548	ALIBI platform	code	ghidra-export	yes	FUN_0042d880
+0042dab0	109	ALIBI platform	code	ghidra-export	yes	FUN_0042dab0
+0042db20	21	ALIBI platform	code	ghidra-export	yes	FUN_0042db20
+0042db40	15	ALIBI platform	code	ghidra-export	yes	FUN_0042db40
+0042db50	584	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042db50
+0042dda0	543	ALIBI platform	code	ghidra-export	yes	FUN_0042dda0
+0042dfc0	356	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042dfc0
+0042e130	117	ALIBI platform	code	ghidra-export	yes	FUN_0042e130
+0042e1b0	107	ALIBI platform	code	ghidra-export	yes	FUN_0042e1b0
+0042e220	170	ALIBI platform	code	ghidra-export	yes	FUN_0042e220
+0042e2d0	62	ALIBI platform	code	ghidra-export	yes	FUN_0042e2d0
+0042e310	137	ALIBI platform	code	ghidra-export	yes	FUN_0042e310
+0042e3a0	84	ALIBI platform	code	ghidra-export	yes	FUN_0042e3a0
+0042e400	28	ALIBI platform	code	ghidra-export	yes	FUN_0042e400
+0042e420	32	ALIBI platform	code	ghidra-export	yes	FUN_0042e420
+0042e440	32	ALIBI platform	code	ghidra-export	yes	FUN_0042e440
+0042e460	113	ALIBI platform	code	ghidra-export	yes	FUN_0042e460
+0042e4e0	28	ALIBI platform	code	ghidra-export	yes	FUN_0042e4e0
+0042e500	643	ALIBI platform	code	ghidra-export	yes	FUN_0042e500
+0042e790	173	ALIBI platform	code	direct call from new fn @42dcb2	yes	FUN_0042e790
+0042e840	233	ALIBI platform	code	direct call from new fn @42dcd0	yes	FUN_0042e840
+0042e930	20	ALIBI platform	code	direct call from new fn @42dce6; direct call from new fn @42dd02	yes	FUN_0042e930
+0042e950	151	ALIBI platform	code	ghidra-export	yes	FUN_0042e950
+0042e9f0	38	ALIBI platform	code	vtable/ptr-table .rdata@476870	yes	FUN_0042e9f0
+0042ea20	108	ALIBI platform	code	ghidra-export	yes	FUN_0042ea20
+0042ea90	71	ALIBI platform	code	ghidra-export	yes	FUN_0042ea90
+0042eae0	52	ALIBI platform	code	ghidra-export	yes	FUN_0042eae0
+0042eb20	6	ALIBI platform	code	ghidra-export	yes	FUN_0042eb20
+0042eb30	19	ALIBI platform	code	ghidra-export	yes	FUN_0042eb30
+0042eb50	6	ALIBI platform	code	ghidra-export	yes	FUN_0042eb50
+0042eb60	6	ALIBI platform	code	ghidra-export	yes	FUN_0042eb60
+0042eb70	12	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042eb70
+0042eb80	6	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042eb80
+0042eb90	277	ALIBI platform	code	ghidra auto-analysis of new code	yes	FUN_0042eb90
+0042ecd0	30	ALIBI platform	code	ghidra-export	yes	FUN_0042ecd0
+0042ecf0	38	ALIBI platform	code	vtable/ptr-table .rdata@4768a0	yes	FUN_0042ecf0
+0042ed20	34	ALIBI platform	code	push imm32 @42edbb; push imm32 @42edd5	yes	FUN_0042ed20
+0042ed50	628	ALIBI platform	code	ghidra-export	yes	FUN_0042ed50
+0042efd0	10	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042efd0
+0042efe0	10	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042efe0
+0042eff0	99	ALIBI platform	code	ghidra-export	yes	FUN_0042eff0
+0042f060	408	ALIBI platform	code	direct call from new fn @42f466	yes	FUN_0042f060
+0042f210	16	ALIBI platform	code	ghidra-export	yes	FUN_0042f210
+0042f220	37	ALIBI platform	code	ghidra-export	yes	FUN_0042f220
+0042f250	25	ALIBI platform	code	vtable/ptr-table .rdata@47687c	yes	FUN_0042f250
+0042f270	21	ALIBI platform	code	vtable/ptr-table .rdata@476880	yes	FUN_0042f270
+0042f290	43	ALIBI platform	code	vtable/ptr-table .rdata@476884	yes	FUN_0042f290
+0042f2c0	173	ALIBI platform	code	ghidra-export	yes	FUN_0042f2c0
+0042f370	36	ALIBI platform	code	ghidra-export	yes	FUN_0042f370
+0042f3a0	171	ALIBI platform	code	ghidra-export	yes	FUN_0042f3a0
+0042f450	35	ALIBI platform	code	direct call from new fn @42f7d8	yes	FUN_0042f450
+0042f480	87	ALIBI platform	code	ghidra-export	yes	FUN_0042f480
+0042f4e0	98	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f4e0
+0042f550	55	ALIBI platform	code	ghidra-export	yes	FUN_0042f550
+0042f590	25	ALIBI platform	code	ghidra-export	yes	FUN_0042f590
+0042f5b0	39	ALIBI platform	code	ghidra-export	yes	FUN_0042f5b0
+0042f5e0	40	ALIBI platform	code	ghidra-export	yes	FUN_0042f5e0
+0042f610	40	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f610
+0042f640	40	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f640
+0042f670	40	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f670
+0042f6a0	40	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f6a0
+0042f6d0	36	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f6d0
+0042f700	52	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f700
+0042f740	5	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f740
+0042f750	3	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f750
+0042f760	5	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f760
+0042f770	5	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f770
+0042f780	23	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f780
+0042f7a0	23	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f7a0
+0042f7c0	37	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f7c0
+0042f7f0	30	ALIBI platform	code	ghidra-export	yes	FUN_0042f7f0
+0042f810	32	ALIBI platform	code	vtable/ptr-table .rdata@476888	yes	FUN_0042f810
+0042f830	30	ALIBI platform	code	ghidra-export	yes	FUN_0042f830
+0042f850	38	ALIBI platform	code	vtable/ptr-table .rdata@4768a8	yes	FUN_0042f850
+0042f880	179	ALIBI platform	code	ghidra-export	yes	FUN_0042f880
+0042f940	108	ALIBI platform	code	ghidra-export	yes	FUN_0042f940
+0042f9b0	12	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f9b0
+0042f9c0	6	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_0042f9c0
+0042f9d0	333	ALIBI platform	code	ghidra auto-analysis of new code	yes	FUN_0042f9d0
+0042fb20	30	ALIBI platform	code	ghidra auto-analysis of new code	yes	FUN_0042fb20
+0042fb40	30	ALIBI platform	code	ghidra-export	yes	FUN_0042fb40
+0042fb60	32	ALIBI platform	code	ghidra-export	yes	FUN_0042fb60
+0042fb80	67	ALIBI platform	code	ghidra-export	yes	FUN_0042fb80
+0042fbd0	195	ALIBI platform	code	ghidra-export	yes	FUN_0042fbd0
+0042fca0	1001	ALIBI platform	code	ghidra-export	yes	FUN_0042fca0
+00430090	33	ALIBI platform	code	vtable/ptr-table .rdata@4768b4	yes	FUN_00430090
+004300c0	1156	ALIBI platform	code	ghidra-export	yes	FUN_004300c0
+00430550	278	ALIBI platform	code	ghidra-export	yes	FUN_00430550
+00430670	89	ALIBI platform	code	ghidra-export	yes	FUN_00430670
+004306d0	78	ALIBI platform	code	ghidra-export	yes	FUN_004306d0
+00430720	122	ALIBI platform	code	vtable/ptr-table .rdata@4768c8	yes	FUN_00430720
+004307a0	1222	ALIBI platform	code	vtable/ptr-table .rdata@4768cc	yes	FUN_004307a0
+00430c70	188	ALIBI platform	code	vtable/ptr-table .rdata@4768d0	yes	FUN_00430c70
+00430d30	33	ALIBI platform	code	ghidra-export	yes	FUN_00430d30
+00430d60	10	ALIBI platform	code	static-init table (__xc_a..__xc_z) .data@47b038	yes	FUN_00430d60
+00430d70	10	ALIBI platform	code	ghidra-export	yes	FUN_00430d70
+00430d80	12	ALIBI platform	code	ghidra-export	yes	FUN_00430d80
+00430d90	10	ALIBI platform	code	push imm32 @430d80	yes	FUN_00430d90
+00430da0	379	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_00430da0
+00430f20	61	ALIBI platform	code	ghidra-export	yes	FUN_00430f20
+00430f60	10	ALIBI platform	code	ghidra-export	yes	FUN_00430f60
+00430f70	69	ALIBI platform	code	ghidra-export	yes	FUN_00430f70
+00430fc0	4	ALIBI platform	code	vtable/ptr-table .rdata@4768b0	yes	FUN_00430fc0
+00430fd0	1463	ALIBI platform	code	ghidra-export	yes	FUN_00430fd0
+00431920	363	ALIBI platform	code	mov imm32 (method ptr) @431bd3	yes	FUN_00431920
+00431ac0	92	ALIBI platform	code	push imm32 @42fe1b	yes	FUN_00431ac0
+00431b20	92	ALIBI platform	code	push imm32 @42fe5c	yes	FUN_00431b20
+00431b80	181	ALIBI platform	code	ghidra-export	yes	FUN_00431b80
+00431c40	141	ALIBI platform	code	ghidra-export	yes	FUN_00431c40
+00431cd0	313	ALIBI platform	code	ghidra-export	yes	FUN_00431cd0
+00431e10	1	ALIBI platform	code	ghidra-export	yes	FUN_00431e10
+00431e20	30	ALIBI platform	code	ghidra-export	yes	FUN_00431e20
+00431e40	72	ALIBI platform	code	ghidra-export	yes	FUN_00431e40
+00431e90	60	ALIBI platform	code	ghidra-export	yes	FUN_00431e90
+00431ed0	39	ALIBI platform	code	ghidra-export	yes	FUN_00431ed0
+00431f00	183	ALIBI platform	code	ghidra-export	yes	FUN_00431f00
+00431fc0	87	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_00431fc0
+00432020	87	ALIBI platform	code	ghidra-export	yes	FUN_00432020
+00432080	86	ALIBI platform	code	ghidra-export	yes	FUN_00432080
+004320e0	205	ALIBI platform	code	ghidra-export	yes	FUN_004320e0
+004321b0	56	ALIBI platform	code	ghidra-export	yes	FUN_004321b0
+004321f0	46	ALIBI platform	code	ghidra-export	yes	FUN_004321f0
+00432220	30	ALIBI platform	code	ghidra-export	yes	FUN_00432220
+00432240	51	ALIBI platform	code	ghidra auto-analysis of new code	yes	FUN_00432240
+00432280	432	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_00432280
+00432430	436	ALIBI platform	code	ghidra-export	yes	FUN_00432430
+004325f0	191	ALIBI platform	code	ghidra-export	yes	FUN_004325f0
+004326b0	185	ALIBI platform	code	ghidra-export	yes	FUN_004326b0
+00432770	10	ALIBI platform	code	static-init table (__xc_a..__xc_z) .data@47b03c	yes	FUN_00432770
+00432780	13	ALIBI platform	code	ghidra-export	yes	FUN_00432780
+00432790	12	ALIBI platform	code	ghidra-export	yes	FUN_00432790
+004327a0	10	ALIBI platform	code	push imm32 @432790	yes	FUN_004327a0
+004327b0	10	ALIBI platform	code	static-init table (__xc_a..__xc_z) .data@47b040	yes	FUN_004327b0
+004327c0	18	ALIBI platform	code	ghidra-export	yes	FUN_004327c0
+004327e0	12	ALIBI platform	code	ghidra-export	yes	FUN_004327e0
+004327f0	120	ALIBI platform	code	push imm32 @4327e0	yes	FUN_004327f0
+00432870	10	ALIBI platform	code	static-init table (__xc_a..__xc_z) .data@47b044	yes	FUN_00432870
+00432880	18	ALIBI platform	code	ghidra-export	yes	FUN_00432880
+004328a0	12	ALIBI platform	code	ghidra-export	yes	FUN_004328a0
+004328b0	89	ALIBI platform	code	push imm32 @4328a0	yes	FUN_004328b0
+00432910	350	ALIBI platform	code	ghidra-export	yes	FUN_00432910
+00432a70	92	ALIBI platform	code	ghidra-export	yes	FUN_00432a70
+00432ad0	86	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_00432ad0
+00432b30	184	ALIBI platform	code	ghidra-export	yes	FUN_00432b30
+00432bf0	35	ALIBI platform	code	ghidra-export	yes	FUN_00432bf0
+00432c20	123	ALIBI platform	code	ghidra-export	yes	FUN_00432c20
+00432ca0	139	ALIBI platform	code	ghidra-export	yes	FUN_00432ca0
+00432d30	103	ALIBI platform	code	ghidra-export	yes	FUN_00432d30
+00432da0	103	ALIBI platform	code	ghidra-export	yes	FUN_00432da0
+00432e10	103	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_00432e10
+00432e80	36	ALIBI platform	code	ghidra-export	yes	FUN_00432e80
+00432eb0	55	ALIBI platform	code	ghidra-export	yes	FUN_00432eb0
+00432ef0	49	ALIBI platform	code	ghidra-export	yes	FUN_00432ef0
+00432f30	1077	ALIBI platform	code	ghidra-export	yes	FUN_00432f30
+00433370	240	ALIBI platform	code	ghidra-export	yes	FUN_00433370
+00433460	73	ALIBI platform	code	ghidra-export	yes	FUN_00433460
+004334b0	404	ALIBI platform	code	ghidra-export	yes	FUN_004334b0
+00433650	124	ALIBI platform	code	ghidra-export	yes	FUN_00433650
+004336d0	562	ALIBI platform	code	gap scan: unreferenced code (dead)	yes	FUN_004336d0
+00433910	45	ALIBI platform	code	vtable/ptr-table .rdata@476a48	yes	FUN_00433910
+00433940	81	ALIBI platform	code	ghidra-export	yes	FUN_00433940
+004339a0	1494	ALIBI platform	code	vtable/ptr-table .rdata@476a64	yes	FUN_004339a0
+00433f80	932	ALIBI platform	code	vtable/ptr-table .rdata@476a68	yes	FUN_00433f80
+00434330	24	image codecs	code	ghidra-export	yes	FUN_00434330
+00434350	1429	image codecs	code	ghidra-export	yes	FUN_00434350
+004348f0	430	image codecs	code	vtable/ptr-table .rdata@476a70	yes	FUN_004348f0
+00434aa0	646	image codecs	code	vtable/ptr-table .rdata@476a74	yes	FUN_00434aa0
+00434d30	24	image codecs	code	ghidra-export	yes	FUN_00434d30
+00434d50	2213	image codecs	code	vtable/ptr-table .rdata@476a7c	yes	FUN_00434d50
+00435720	5	image codecs	code	vtable/ptr-table .rdata@476a80	yes	FUN_00435720
+00435730	24	image codecs	code	ghidra-export	yes	FUN_00435730
+00435750	2086	image codecs	code	vtable/ptr-table .rdata@476a88	yes	FUN_00435750
+00435ff0	5	image codecs	code	vtable/ptr-table .rdata@476a8c	yes	FUN_00435ff0
+00436000	24	image codecs	code	ghidra-export	yes	FUN_00436000
+00436020	246	image codecs	code	ghidra-export	yes	FUN_00436020
+00436120	392	image codecs	code	ghidra-export	yes	FUN_00436120
+004362b0	282	image codecs	code	vtable/ptr-table .rdata@476a94	yes	FUN_004362b0
+004363d0	5	image codecs	code	vtable/ptr-table .rdata@476a98	yes	FUN_004363d0
+004363e0	24	image codecs	code	ghidra-export	yes	FUN_004363e0
+00436400	691	image codecs	code	vtable/ptr-table .rdata@476aa0	yes	FUN_00436400
+004366c0	378	image codecs	code	vtable/ptr-table .rdata@476aa4	yes	FUN_004366c0
+00436840	24	image codecs	code	ghidra-export	yes	FUN_00436840
+00436860	1427	image codecs	code	vtable/ptr-table .rdata@476aac	yes	FUN_00436860
+00436e00	5	image codecs	code	vtable/ptr-table .rdata@476ab0	yes	FUN_00436e00
+00436e10	24	image codecs	code	gap scan: unreferenced code (dead)	yes	FUN_00436e10
+00436e30	17	image codecs	code	vtable/ptr-table .rdata@476ab8	yes	FUN_00436e30
+00436e50	5	image codecs	code	vtable/ptr-table .rdata@476abc	yes	FUN_00436e50
+00436e60	24	image codecs	code	gap scan: unreferenced code (dead)	yes	FUN_00436e60
+00436e80	17	image codecs	code	vtable/ptr-table .rdata@476ac4	yes	FUN_00436e80
+00436ea0	5	image codecs	code	vtable/ptr-table .rdata@476ac8	yes	FUN_00436ea0
+00436eb0	24	image codecs	code	gap scan: unreferenced code (dead)	yes	FUN_00436eb0
+00436ed0	1331	image codecs	code	vtable/ptr-table .rdata@476ad0	yes	FUN_00436ed0
+00437440	281	image codecs	code	ghidra-export	yes	FUN_00437440
+00437560	60	image codecs	code	ghidra-export	yes	FUN_00437560
+004375a0	156	image codecs	code	ghidra-export	yes	FUN_004375a0
+00437640	36	image codecs	code	ghidra-export	yes	FUN_00437640
+00437670	1017	image codecs	code	vtable/ptr-table .rdata@476ad4	yes	FUN_00437670
+00437a70	178	image codecs	code	ghidra-export	yes	FUN_00437a70
+00437b30	24	image codecs	code	ghidra-export	yes	FUN_00437b30
+00437b50	32	image codecs	code	vtable/ptr-table .rdata@476864; vtable/ptr-table .rdata@476868; vtable/ptr-table .rdata@476904; vtable/ptr-table .rdata@476a5c	yes	FUN_00437b50
+00437b70	450	image codecs	code	ghidra-export	yes	FUN_00437b70
+00437d40	5	image codecs	code	vtable/ptr-table .rdata@476ae0	yes	FUN_00437d40
+00437d50	24	image codecs	code	ghidra-export	yes	FUN_00437d50
+00437d70	5	image codecs	code	vtable/ptr-table .rdata@476aec	yes	FUN_00437d70
+00437d80	24	image codecs	code	ghidra-export	yes	FUN_00437d80
+00437da0	59	image codecs	code	ghidra-export	yes	FUN_00437da0
+00437de0	86	image codecs	code	ghidra-export	yes	FUN_00437de0
+00437e40	785	image codecs	code	ghidra-export	yes	FUN_00437e40
+00438160	1041	image codecs	code	vtable/ptr-table .rdata@476ae8	yes	FUN_00438160
+00438580	428	image codecs	code	vtable/ptr-table .rdata@476af4	yes	FUN_00438580
+00438730	169	image codecs	code	vtable/ptr-table .rdata@476af8	yes	FUN_00438730
+004387e0	24	image codecs	code	ghidra-export	yes	FUN_004387e0
+00438800	10	image codecs	code	gap scan: unreferenced code (dead)	yes	FUN_00438800
+00438810	42	image codecs	code	ghidra-export	yes	FUN_00438810
+00438840	174	image codecs	code	ghidra-export	yes	FUN_00438840
+004388f0	109	image codecs	code	ghidra-export	yes	FUN_004388f0
+00438960	48	image codecs	code	ghidra-export	yes	FUN_00438960
+00438990	43	image codecs	code	ghidra-export	yes	FUN_00438990
+004389c0	263	image codecs	code	ghidra-export	yes	FUN_004389c0
+00438ad0	244	image codecs	code	ghidra-export	yes	FUN_00438ad0
+00438bd0	1101	image codecs	code	ghidra-export	yes	FUN_00438bd0
+00439020	967	image codecs	code	ghidra-export	yes	FUN_00439020
+004393f0	226	image codecs	code	ghidra-export	yes	FUN_004393f0
+004394e0	60	image codecs	code	ghidra-export	yes	FUN_004394e0
+0043951c	56	image codecs	code	ghidra-export	yes	FUN_0043951c
+00439560	6	image codecs	code	ghidra-export	yes	FUN_00439560
+00439570	6	image codecs	code	ghidra-export	yes	FUN_00439570
+00439580	6	image codecs	code	ghidra-export	yes	FUN_00439580
+00439590	6	image codecs	code	ghidra-export	yes	FUN_00439590
+004395a0	6	image codecs	code	ghidra-export	yes	FUN_004395a0
+004395b0	6	image codecs	code	ghidra-export	yes	FUN_004395b0
+004395c0	1281	image codecs	code	ghidra-export	yes	FUN_004395c0
+00439ad0	49	image codecs	code	push imm32 @43979a	yes	FUN_00439ad0
+00439b10	7	image codecs	code	push imm32 @43970d	yes	FUN_00439b10
+00439b20	6	image codecs	code	ghidra-export	yes	FUN_00439b20
+00439b30	6	image codecs	code	ghidra-export	yes	FUN_00439b30
+00439b40	6	image codecs	code	ghidra-export	yes	FUN_00439b40
+00439b50	6	image codecs	code	ghidra-export	yes	FUN_00439b50
+00439b60	6	image codecs	code	ghidra-export	yes	FUN_00439b60
+00439b70	6	image codecs	code	ghidra-export	yes	FUN_00439b70
+00439b80	6	image codecs	code	ghidra-export	yes	FUN_00439b80
+00439b90	734	image codecs	code	ghidra-export	yes	FUN_00439b90
+00439e70	348	image codecs	code	ghidra-export	yes	FUN_00439e70
+00439fd0	263	image codecs	code	ghidra-export	yes	FUN_00439fd0
+0043a0e0	184	zlib/libpng	code	ghidra-export	yes	FUN_0043a0e0
+0043a1a0	301	zlib/libpng	code	ghidra-export	yes	FUN_0043a1a0
+0043a2f0	189	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043a2f0
+0043a3e0	850	zlib/libpng	code	ghidra-export	yes	FUN_0043a3e0
+0043a740	36	zlib/libpng	code	ghidra-export	yes	FUN_0043a740
+0043a770	20	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043a770
+0043a790	1034	zlib/libpng	code	ghidra-export	yes	FUN_0043a790
+0043abc0	95	zlib/libpng	code	ghidra-export	yes	FUN_0043abc0
+0043ac20	93	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043ac20
+0043ac80	685	zlib/libpng	code	ghidra-export	yes	FUN_0043ac80
+0043af30	123	zlib/libpng	code	ghidra-export	yes	FUN_0043af30
+0043afb0	626	zlib/libpng	code	ghidra-export	yes	FUN_0043afb0
+0043b230	9	zlib/libpng	code	ghidra-export	yes	FUN_0043b230
+0043b240	21	zlib/libpng	code	ghidra-export	yes	FUN_0043b240
+0043b260	30	zlib/libpng	code	ghidra-export	yes	FUN_0043b260
+0043b280	21	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043b280
+0043b2a0	36	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043b2a0
+0043b2d0	35	zlib/libpng	code	ghidra-export	yes	FUN_0043b2d0
+0043b300	74	zlib/libpng	code	ghidra-export	yes	FUN_0043b300
+0043b350	12	zlib/libpng	code	ghidra-export	yes	FUN_0043b350
+0043b360	9	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043b360
+0043b370	48	zlib/libpng	code	ghidra-export	yes	FUN_0043b370
+0043b3a0	65	zlib/libpng	code	ghidra-export	yes	FUN_0043b3a0
+0043b3f0	77	zlib/libpng	code	ghidra-export	yes	FUN_0043b3f0
+0043b440	574	zlib/libpng	code	ghidra-export	yes	FUN_0043b440
+0043b680	244	zlib/libpng	code	ghidra-export	yes	FUN_0043b680
+0043b780	110	zlib/libpng	code	ghidra-export	yes	FUN_0043b780
+0043b7f0	14	zlib/libpng	code	ghidra-export	yes	FUN_0043b7f0
+0043b800	12	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043b800
+0043b810	1975	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043b810
+0043bfd0	59	zlib/libpng	code	ghidra-export	yes	FUN_0043bfd0
+0043c010	14	zlib/libpng	code	ghidra-export	yes	FUN_0043c010
+0043c020	14	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043c020
+0043c030	2583	zlib/libpng	code	ghidra-export	yes	FUN_0043c030
+0043ca70	299	zlib/libpng	code	ghidra-export	yes	FUN_0043ca70
+0043cba0	762	zlib/libpng	code	ghidra-export	yes	FUN_0043cba0
+0043cea0	298	zlib/libpng	code	ghidra-export	yes	FUN_0043cea0
+0043cfd0	480	zlib/libpng	code	ghidra-export	yes	FUN_0043cfd0
+0043d1e0	91	zlib/libpng	code	ghidra-export	yes	FUN_0043d1e0
+0043d240	289	zlib/libpng	code	ghidra-export	yes	FUN_0043d240
+0043d370	189	zlib/libpng	code	ghidra-export	yes	FUN_0043d370
+0043d430	366	zlib/libpng	code	ghidra-export	yes	FUN_0043d430
+0043d5a0	107	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043d5a0
+0043d630	4007	zlib/libpng	code	ghidra-export	yes	FUN_0043d630
+0043e620	773	zlib/libpng	code	ghidra-export	yes	FUN_0043e620
+0043e950	562	zlib/libpng	code	ghidra-export	yes	FUN_0043e950
+0043eb90	908	zlib/libpng	code	ghidra-export	yes	FUN_0043eb90
+0043ef20	303	zlib/libpng	code	ghidra-export	yes	FUN_0043ef20
+0043f050	1418	zlib/libpng	code	ghidra-export	yes	FUN_0043f050
+0043f5e0	21	zlib/libpng	code	ghidra-export	yes	FUN_0043f5e0
+0043f600	15	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043f600
+0043f610	15	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043f610
+0043f620	15	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043f620
+0043f630	36	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043f630
+0043f660	156	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043f660
+0043f700	36	zlib/libpng	code	ghidra-export	yes	FUN_0043f700
+0043f730	36	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043f730
+0043f760	126	zlib/libpng	code	ghidra-export	yes	FUN_0043f760
+0043f7e0	72	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043f7e0
+0043f830	170	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043f830
+0043f8e0	70	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043f8e0
+0043f930	48	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043f930
+0043f960	36	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043f960
+0043f990	49	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043f990
+0043f9d0	38	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043f9d0
+0043fa00	67	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043fa00
+0043fa50	43	zlib/libpng	code	ghidra-export	yes	FUN_0043fa50
+0043fa80	51	zlib/libpng	code	ghidra-export	yes	FUN_0043fa80
+0043fac0	51	zlib/libpng	code	ghidra-export	yes	FUN_0043fac0
+0043fb00	48	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043fb00
+0043fb30	82	zlib/libpng	code	ghidra-export	yes	FUN_0043fb30
+0043fb90	26	zlib/libpng	code	ghidra-export	yes	FUN_0043fb90
+0043fbb0	100	zlib/libpng	code	ghidra-export	yes	FUN_0043fbb0
+0043fc20	19	zlib/libpng	code	mov imm32 (method ptr) @43a263; mov imm32 (method ptr) @43a352	yes	FUN_0043fc20
+0043fc40	25	zlib/libpng	code	ghidra-export	yes	FUN_0043fc40
+0043fc60	82	zlib/libpng	code	ghidra-export	yes	FUN_0043fc60
+0043fcc0	30	zlib/libpng	code	ghidra-export	yes	FUN_0043fcc0
+0043fce0	50	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043fce0
+0043fd20	16	zlib/libpng	code	ghidra-export	yes	FUN_0043fd20
+0043fd30	187	zlib/libpng	code	ghidra-export	yes	FUN_0043fd30
+0043fdf0	8	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043fdf0
+0043fe00	12	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_0043fe00
+0043fe10	208	libjpeg	code	ghidra-export	yes	FUN_0043fe10
+0043fee0	14	libjpeg	code	ghidra-export	yes	FUN_0043fee0
+0043fef0	14	libjpeg	code	gap scan: unreferenced code (dead)	yes	FUN_0043fef0
+0043ff00	95	libjpeg	code	gap scan: unreferenced code (dead)	yes	FUN_0043ff00
+0043ff60	117	libjpeg	code	ghidra-export	yes	FUN_0043ff60
+0043ffe0	163	libjpeg	code	ghidra-export	yes	FUN_0043ffe0
+004400b0	417	libjpeg	code	ghidra-export	yes	FUN_004400b0
+00440260	58	libjpeg	code	gap scan: unreferenced code (dead)	yes	FUN_00440260
+004402a0	58	libjpeg	code	gap scan: unreferenced code (dead)	yes	FUN_004402a0
+004402e0	195	libjpeg	code	ghidra-export	yes	FUN_004402e0
+004403b0	228	libjpeg	code	ghidra-export	yes	FUN_004403b0
+004404a0	112	libjpeg	code	ghidra-export	yes	FUN_004404a0
+00440510	160	libjpeg	code	ghidra-export	yes	FUN_00440510
+004405b0	188	libjpeg	code	ghidra-export	yes	FUN_004405b0
+00440670	102	libjpeg	code	gap scan: unreferenced code (dead)	yes	FUN_00440670
+004406e0	170	libjpeg	code	gap scan: unreferenced code (dead)	yes	FUN_004406e0
+00440790	547	libjpeg	code	ghidra-export	yes	FUN_00440790
+004409d0	131	libjpeg	code	ghidra-export	yes	FUN_004409d0
+00440a60	117	libjpeg	code	gap scan: unreferenced code (dead)	yes	FUN_00440a60
+00440ae0	55	libjpeg	code	ghidra-export	yes	FUN_00440ae0
+00440b20	499	libjpeg	code	ghidra-export	yes	FUN_00440b20
+00440d20	121	libjpeg	code	ghidra-export	yes	FUN_00440d20
+00440da0	328	libjpeg	code	ghidra-export	yes	FUN_00440da0
+00440ef0	40	libjpeg	code	mov imm32 (method ptr) @440afe	yes	FUN_00440ef0
+00440f20	133	libjpeg	code	ghidra-export	yes	FUN_00440f20
+00440fb0	15	libjpeg	code	mov imm32 (method ptr) @440f74	yes	FUN_00440fb0
+00440fc0	194	libjpeg	code	ghidra-export	yes	FUN_00440fc0
+00441090	61	libjpeg	code	ghidra-export	yes	FUN_00441090
+004410d0	1	libjpeg	code	mov imm32 (method ptr) @440f90	yes	FUN_004410d0
+004410e0	6	libjpeg	code	ghidra-export	yes	FUN_004410e0
+004410f0	76	libjpeg	code	ghidra-export	yes	FUN_004410f0
+00441140	25	libjpeg	code	mov imm32 (method ptr) @4410f6	yes	FUN_00441140
+00441160	1	libjpeg	code	mov imm32 (method ptr) @441103	yes	FUN_00441160
+00441170	54	libjpeg	code	mov imm32 (method ptr) @4410fc	yes	FUN_00441170
+004411b0	1	libjpeg	code	mov imm32 (method ptr) @44110a	yes	FUN_004411b0
+004411c0	17	libjpeg	code	mov imm32 (method ptr) @441111	yes	FUN_004411c0
+004411e0	184	libjpeg	code	ghidra-export	yes	FUN_004411e0
+004412a0	14	libjpeg	code	ghidra-export	yes	FUN_004412a0
+004412b0	14	libjpeg	code	gap scan: unreferenced code (dead)	yes	FUN_004412b0
+004412c0	78	libjpeg	code	ghidra-export	yes	FUN_004412c0
+00441310	264	libjpeg	code	ghidra-export	yes	FUN_00441310
+00441420	87	libjpeg	code	gap scan: unreferenced code (dead)	yes	FUN_00441420
+00441480	98	libjpeg	code	gap scan: unreferenced code (dead)	yes	FUN_00441480
+004414f0	126	libjpeg	code	ghidra-export	yes	FUN_004414f0
+00441570	196	libjpeg	code	ghidra-export	yes	FUN_00441570
+00441640	201	libjpeg	code	gap scan: unreferenced code (dead)	yes	FUN_00441640
+00441710	184	libjpeg	code	ghidra-export	yes	FUN_00441710
+004417d0	55	libjpeg	code	ghidra-export	yes	FUN_004417d0
+00441810	47	libjpeg	code	ghidra-export	yes	FUN_00441810
+00441840	33	libjpeg	code	ghidra-export	yes	FUN_00441840
+00441870	242	libjpeg	code	ghidra-export	yes	FUN_00441870
+00441970	99	libjpeg	code	ghidra-export	yes	FUN_00441970
+004419e0	93	libjpeg	code	ghidra-export	yes	FUN_004419e0
+00441a40	97	libjpeg	code	ghidra-export	yes	FUN_00441a40
+00441ac0	724	libjpeg	code	ghidra-export	yes	FUN_00441ac0
+00441db0	61	libjpeg	code	ghidra-export	yes	FUN_00441db0
+00441df0	38	libjpeg	code	mov imm32 (method ptr) @441dd4	yes	FUN_00441df0
+00441e20	76	libjpeg	code	mov imm32 (method ptr) @441ddb	yes	FUN_00441e20
+00441e70	102	libjpeg	code	ghidra-export	yes	FUN_00441e70
+00441ee0	37	zlib/libpng	code	ghidra-export	yes	FUN_00441ee0
+00441f05	725	zlib/libpng	code	ghidra-export	yes	FUN_00441f05
+004421da	416	zlib/libpng	code	ghidra-export	yes	FUN_004421da
+0044237a	209	zlib/libpng	code	ghidra-export	yes	FUN_0044237a
+0044244b	281	zlib/libpng	code	ghidra-export	yes	FUN_0044244b
+00442564	898	zlib/libpng	code	ghidra-export	yes	FUN_00442564
+004428e6	80	zlib/libpng	code	ghidra-export	yes	FUN_004428e6
+00442936	197	zlib/libpng	code	ghidra-export	yes	FUN_00442936
+004429fb	242	zlib/libpng	code	ghidra-export	yes	FUN_004429fb
+00442aed	55	zlib/libpng	code	ghidra-export	yes	FUN_00442aed
+00442b24	238	zlib/libpng	code	ghidra-export	yes	FUN_00442b24
+00442c12	423	zlib/libpng	code	ghidra-export	yes	FUN_00442c12
+00442db9	571	zlib/libpng	code	ghidra-export	yes	FUN_00442db9
+00442ff4	152	zlib/libpng	code	ghidra-export	yes	FUN_00442ff4
+0044308c	982	zlib/libpng	code	ghidra-export	yes	FUN_0044308c
+00443462	815	zlib/libpng	code	ghidra-export	yes	FUN_00443462
+00443791	1252	zlib/libpng	code	ghidra-export	yes	FUN_00443791
+00443c80	112	zlib/libpng	code	ghidra-export	yes	FUN_00443c80
+00443cf0	112	zlib/libpng	code	ghidra-export	yes	FUN_00443cf0
+00443d60	358	zlib/libpng	code	ghidra-export	yes	FUN_00443d60
+00443ec6	27	zlib/libpng	code	ghidra-export	yes	FUN_00443ec6
+00443ee1	1678	zlib/libpng	code	ghidra-export	yes	FUN_00443ee1
+004445a7	190	zlib/libpng	code	ghidra-export	yes	FUN_004445a7
+00444665	348	zlib/libpng	code	ghidra-export	yes	FUN_00444665
+004447d0	71	zlib/libpng	code	ghidra-export	yes	FUN_004447d0
+00444820	18	zlib/libpng	code	ghidra-export	yes	FUN_00444820
+00444840	57	zlib/libpng	code	ghidra-export	yes	FUN_00444840
+00444880	26	zlib/libpng	code	ghidra-export	yes	FUN_00444880
+004448a0	37	zlib/libpng	code	ghidra-export	yes	FUN_004448a0
+004448d0	38	zlib/libpng	code	ghidra-export	yes	FUN_004448d0
+00444900	12	zlib/libpng	code	ghidra-export	yes	FUN_00444900
+00444910	1	zlib/libpng	code	ghidra-export	yes	FUN_00444910
+00444920	26	zlib/libpng	code	ghidra-export	yes	FUN_00444920
+00444940	8	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_00444940
+00444950	39	zlib/libpng	code	ghidra-export	yes	FUN_00444950
+00444980	39	zlib/libpng	code	ghidra-export	yes	FUN_00444980
+004449b0	19	zlib/libpng	code	ghidra-export	yes	FUN_004449b0
+004449d0	138	zlib/libpng	code	gap scan: unreferenced code (dead)	yes	FUN_004449d0
+00444a80	41	zlib/libpng	code	ghidra-export	yes	FUN_00444a80
+00444ab0	195	zlib/libpng	code	ghidra-export	yes	FUN_00444ab0
+00444b80	100	zlib/libpng	code	ghidra-export	yes	FUN_00444b80
+00444bf0	583	zlib/libpng	code	ghidra-export	yes	FUN_00444bf0
+00444e60	453	zlib/libpng	code	ghidra-export	yes	FUN_00444e60
+00445030	75	zlib/libpng	code	ghidra-export	yes	FUN_00445030
+00445080	293	zlib/libpng	code	ghidra-export	yes	FUN_00445080
+004451b0	353	zlib/libpng	code	ghidra-export	yes	FUN_004451b0
+00445320	1319	zlib/libpng	code	ghidra-export	yes	FUN_00445320
+00445850	545	zlib/libpng	code	ghidra-export	yes	FUN_00445850
+00445a80	480	zlib/libpng	code	ghidra-export	yes	FUN_00445a80
+00445c60	334	zlib/libpng	code	ghidra-export	yes	FUN_00445c60
+00445db0	260	zlib/libpng	code	ghidra-export	yes	FUN_00445db0
+00445ec0	262	zlib/libpng	code	ghidra-export	yes	FUN_00445ec0
+00445fd0	591	zlib/libpng	code	ghidra-export	yes	FUN_00445fd0
+00446220	256	zlib/libpng	code	ghidra-export	yes	FUN_00446220
+00446320	187	zlib/libpng	code	ghidra-export	yes	FUN_00446320
+004463e0	882	zlib/libpng	code	ghidra-export	yes	FUN_004463e0
+00446760	96	zlib/libpng	code	ghidra-export	yes	FUN_00446760
+004467c0	151	zlib/libpng	code	ghidra-export	yes	FUN_004467c0
+00446860	831	zlib/libpng	code	ghidra-export	yes	FUN_00446860
+00446ba0	1095	zlib/libpng	code	ghidra-export	yes	FUN_00446ba0
+00446ff0	520	zlib/libpng	code	ghidra-export	yes	FUN_00446ff0
+00447210	701	zlib/libpng	code	ghidra-export	yes	FUN_00447210
+004474d0	526	zlib/libpng	code	ghidra-export	yes	FUN_004474d0
+004476e0	10	zlib/libpng	code	ghidra-export	yes	FUN_004476e0
+004476ea	475	zlib/libpng	code	ghidra-export	yes	FUN_004476ea
+004478d0	74	libjpeg	code	ghidra-export	yes	FUN_004478d0
+00447920	66	libjpeg	code	ghidra-export	yes	FUN_00447920
+00447970	427	libjpeg	code	ghidra-export	yes	FUN_00447970
+00447b20	170	libjpeg	code	ghidra-export	yes	FUN_00447b20
+00447bd0	17	libjpeg	code	mov imm32 (method ptr) @4478fc	yes	FUN_00447bd0
+00447bf0	208	libjpeg	code	ghidra-export	yes	FUN_00447bf0
+00447cc0	507	libjpeg	code	ghidra-export	yes	FUN_00447cc0
+00447ec0	71	libjpeg	code	ghidra-export	yes	FUN_00447ec0
+00447f10	256	libjpeg	code	ghidra-export	yes	FUN_00447f10
+00448010	284	libjpeg	code	ghidra-export	yes	FUN_00448010
+00448130	133	libjpeg	code	ghidra-export	yes	FUN_00448130
+004481c0	685	libjpeg	code	mov imm32 (method ptr) @448197	yes	FUN_004481c0
+00448470	482	libjpeg	code	mov imm32 (method ptr) @4481a4	yes	FUN_00448470
+00448660	164	libjpeg	code	ghidra-export	yes	FUN_00448660
+00448710	567	libjpeg	code	ghidra-export	yes	FUN_00448710
+00448aa0	169	libjpeg	code	ghidra-export	yes	FUN_00448aa0
+00448b50	797	libjpeg	code	ghidra-export	yes	FUN_00448b50
+00448e70	792	libjpeg	code	ghidra-export	yes	FUN_00448e70
+00449190	401	libjpeg	code	ghidra-export	yes	FUN_00449190
+00449330	857	libjpeg	code	ghidra-export	yes	FUN_00449330
+00449690	645	libjpeg	code	ghidra-export	yes	FUN_00449690
+00449920	240	libjpeg	code	ghidra-export	yes	FUN_00449920
+00449a10	158	libjpeg	code	ghidra-export	yes	FUN_00449a10
+00449ab0	139	libjpeg	code	ghidra-export	yes	FUN_00449ab0
+00449b40	52	libjpeg	code	ghidra-export	yes	FUN_00449b40
+00449b80	314	libjpeg	code	ghidra-export	yes	FUN_00449b80
+00449cc0	301	libjpeg	code	ghidra-export	yes	FUN_00449cc0
+00449df0	31	libjpeg	code	ghidra-export	yes	FUN_00449df0
+00449e10	161	libjpeg	code	ghidra-export	yes	FUN_00449e10
+00449ec0	168	libjpeg	code	ghidra-export	yes	FUN_00449ec0
+00449f70	176	libjpeg	code	ghidra-export	yes	FUN_00449f70
+0044a020	110	libjpeg	code	ghidra-export	yes	FUN_0044a020
+0044a090	110	libjpeg	code	ghidra-export	yes	FUN_0044a090
+0044a100	407	libjpeg	code	ghidra-export	yes	FUN_0044a100
+0044a2a0	318	libjpeg	code	mov imm32 (method ptr) @449bfa	yes	FUN_0044a2a0
+0044a3e0	156	libjpeg	code	ghidra-export	yes	FUN_0044a3e0
+0044a480	313	libjpeg	code	mov imm32 (method ptr) @449c01	yes	FUN_0044a480
+0044a5c0	159	libjpeg	code	ghidra-export	yes	FUN_0044a5c0
+0044a660	241	libjpeg	code	ghidra-export	yes	FUN_0044a660
+0044a760	58	libjpeg	code	mov imm32 (method ptr) @449c0f	yes	FUN_0044a760
+0044a7a0	46	libjpeg	code	ghidra-export	yes	FUN_0044a7a0
+0044a7d0	35	libjpeg	code	ghidra-export	yes	FUN_0044a7d0
+0044a800	31	libjpeg	code	ghidra-export	yes	FUN_0044a800
+0044a820	31	libjpeg	code	ghidra-export	yes	FUN_0044a820
+0044a840	16	libjpeg	code	ghidra-export	yes	FUN_0044a840
+0044a850	24	libjpeg	code	ghidra-export	yes	FUN_0044a850
+0044a870	70	libjpeg	code	ghidra-export	yes	FUN_0044a870
+0044a8c0	34	libjpeg	code	ghidra-export	yes	FUN_0044a8c0
+0044a8f0	27	libjpeg	code	ghidra-export	yes	FUN_0044a8f0
+0044a910	219	libjpeg	code	ghidra-export	yes	FUN_0044a910
+0044a9f0	173	libjpeg	code	ghidra-export	yes	FUN_0044a9f0
+0044aaa0	103	libjpeg	code	mov imm32 (method ptr) @44a933	yes	FUN_0044aaa0
+0044ab10	340	libjpeg	code	ghidra-export	yes	FUN_0044ab10
+0044ac70	116	libjpeg	code	ghidra-export	yes	FUN_0044ac70
+0044acf0	322	libjpeg	code	ghidra-export	yes	FUN_0044acf0
+0044ae40	276	libjpeg	code	ghidra-export	yes	FUN_0044ae40
+0044af60	153	libjpeg	code	ghidra-export	yes	FUN_0044af60
+0044b000	264	libjpeg	code	ghidra-export	yes	FUN_0044b000
+0044b110	24	libjpeg	code	mov imm32 (method ptr) @44b029	yes	FUN_0044b110
+0044b130	81	libjpeg	code	ghidra-export	yes	FUN_0044b130
+0044b190	79	libjpeg	code	ghidra-export	yes	FUN_0044b190
+0044b1e0	620	libjpeg	code	mov imm32 (method ptr) @44b0fd	yes	FUN_0044b1e0
+0044b450	3	libjpeg	code	mov imm32 (method ptr) @44b0f6	yes	FUN_0044b450
+0044b460	520	libjpeg	code	mov imm32 (method ptr) @44b0b5	yes	FUN_0044b460
+0044b670	434	libjpeg	code	mov imm32 (method ptr) @44b0bc; mov imm32 (method ptr) @44b1cb	yes	FUN_0044b670
+0044b830	284	libjpeg	code	ghidra-export	yes	FUN_0044b830
+0044b950	1636	libjpeg	code	mov imm32 (method ptr) @44b1b7	yes	FUN_0044b950
+0044bfc0	491	libjpeg	code	ghidra-export	yes	FUN_0044bfc0
+0044c1b0	253	libjpeg	code	ghidra-export	yes	FUN_0044c1b0
+0044c2b0	249	libjpeg	code	ghidra-export	yes	FUN_0044c2b0
+0044c3b0	60	libjpeg	code	ghidra-export	yes	FUN_0044c3b0
+0044c3f0	328	libjpeg	code	mov imm32 (method ptr) @44c3c5	yes	FUN_0044c3f0
+0044c540	1110	libjpeg	code	mov imm32 (method ptr) @44c3cb	yes	FUN_0044c540
+0044c9a0	124	libjpeg	code	ghidra-export	yes	FUN_0044c9a0
+0044ca20	113	libjpeg	code	ghidra-export	yes	FUN_0044ca20
+0044caa0	800	libjpeg	code	mov imm32 (method ptr) @44ca36	yes	FUN_0044caa0
+0044cdc0	582	libjpeg	code	mov imm32 (method ptr) @44cc5d	yes	FUN_0044cdc0
+0044d010	131	libjpeg	code	ghidra-export	yes	FUN_0044d010
+0044d0a0	609	libjpeg	code	mov imm32 (method ptr) @44cc66	yes	FUN_0044d0a0
+0044d310	278	libjpeg	code	mov imm32 (method ptr) @44cc73	yes	FUN_0044d310
+0044d430	1076	libjpeg	code	mov imm32 (method ptr) @44cc7c	yes	FUN_0044d430
+0044d870	121	libjpeg	code	ghidra-export	yes	FUN_0044d870
+0044d8f0	395	libjpeg	code	mov imm32 (method ptr) @44d886	yes	FUN_0044d8f0
+0044daa0	112	libjpeg	code	ghidra-export	yes	FUN_0044daa0
+0044db10	142	libjpeg	code	mov imm32 (method ptr) @44dabd	yes	FUN_0044db10
+0044dba0	126	libjpeg	code	mov imm32 (method ptr) @44db4e	yes	FUN_0044dba0
+0044dc20	532	libjpeg	code	ghidra-export	yes	FUN_0044dc20
+0044de40	26	libjpeg	code	mov imm32 (method ptr) @44dc49	yes	FUN_0044de40
+0044de60	244	libjpeg	code	mov imm32 (method ptr) @44dc4f	yes	FUN_0044de60
+0044df60	11	libjpeg	code	mov imm32 (method ptr) @44dd10	yes	FUN_0044df60
+0044df70	11	libjpeg	code	mov imm32 (method ptr) @44dcf1	yes	FUN_0044df70
+0044df80	276	libjpeg	code	mov imm32 (method ptr) @44dda3	yes	FUN_0044df80
+0044e0a0	86	libjpeg	code	mov imm32 (method ptr) @44dd46	yes	FUN_0044e0a0
+0044e100	135	libjpeg	code	mov imm32 (method ptr) @44dd81	yes	FUN_0044e100
+0044e190	193	libjpeg	code	mov imm32 (method ptr) @44dd3b	yes	FUN_0044e190
+0044e260	338	libjpeg	code	mov imm32 (method ptr) @44dd72	yes	FUN_0044e260
+0044e3c0	423	libjpeg	code	ghidra-export	yes	FUN_0044e3c0
+0044e580	201	libjpeg	code	ghidra-export	yes	FUN_0044e580
+0044e650	310	libjpeg	code	mov imm32 (method ptr) @44e4c6	yes	FUN_0044e650
+0044e790	135	libjpeg	code	ghidra-export	yes	FUN_0044e790
+0044e820	41	libjpeg	code	mov imm32 (method ptr) @44e51f	yes	FUN_0044e820
+0044e850	362	libjpeg	code	mov imm32 (method ptr) @44e47b	yes	FUN_0044e850
+0044e9c0	1	libjpeg	code	mov imm32 (method ptr) @44e3db	yes	FUN_0044e9c0
+0044e9d0	133	libjpeg	code	ghidra-export	yes	FUN_0044e9d0
+0044ea60	201	libjpeg	code	ghidra-export	yes	FUN_0044ea60
+0044eb30	24	libjpeg	code	mov imm32 (method ptr) @44e9ed	yes	FUN_0044eb30
+0044eb50	207	libjpeg	code	mov imm32 (method ptr) @44ea0e	yes	FUN_0044eb50
+0044ec20	58	libjpeg	code	ghidra-export	yes	FUN_0044ec20
+0044ec60	391	libjpeg	code	mov imm32 (method ptr) @44ea40	yes	FUN_0044ec60
+0044edf0	540	libjpeg	code	mov imm32 (method ptr) @44ea15	yes	FUN_0044edf0
+0044f010	97	libjpeg	code	ghidra-export	yes	FUN_0044f010
+0044f080	82	libjpeg	code	ghidra-export	yes	FUN_0044f080
+0044f0e0	60	libjpeg	code	ghidra-export	yes	FUN_0044f0e0
+0044f120	35	libjpeg	code	ghidra-export	yes	FUN_0044f120
+0044f150	43	libjpeg	code	ghidra-export	yes	FUN_0044f150
+0044f180	59	libjpeg	code	ghidra-export	yes	FUN_0044f180
+0044f1c0	187	libjpeg	code	ghidra-export	yes	FUN_0044f1c0
+0044f280	170	libjpeg	code	ghidra-export	yes	FUN_0044f280
+0044f330	246	libjpeg	code	ghidra-export	yes	FUN_0044f330
+0044f430	224	libjpeg	code	ghidra-export	yes	FUN_0044f430
+0044f510	202	libjpeg	code	ghidra-export	yes	FUN_0044f510
+0044f5e0	171	libjpeg	code	ghidra-export	yes	FUN_0044f5e0
+0044f690	194	libjpeg	code	ghidra-export	yes	FUN_0044f690
+0044f760	1	libjpeg	code	ghidra-export	yes	FUN_0044f760
+0044f770	48	libjpeg	code	ghidra-export	yes	FUN_0044f770
+0044f7a0	233	libjpeg	code	ghidra-export	yes	FUN_0044f7a0
+0044f890	19	libjpeg	code	mov imm32 (method ptr) @44f05b	yes	FUN_0044f890
+0044f8b0	128	libjpeg	code	ghidra-export	yes	FUN_0044f8b0
+0044f930	210	libjpeg	code	ghidra-export	yes	FUN_0044f930
+0044fa10	10	zlib/libpng	code	ghidra-export	yes	FUN_0044fa10
+0044fa1a	41	zlib/libpng	code	ghidra-export	yes	FUN_0044fa1a
+0044fa43	17	zlib/libpng	code	ghidra-export	yes	FUN_0044fa43
+0044fa60	631	zlib/libpng	code	ghidra-export	yes	FUN_0044fa60
+0044fce0	166	zlib/libpng	code	ghidra-export	yes	FUN_0044fce0
+0044fd86	683	zlib/libpng	code	ghidra-export	yes	FUN_0044fd86
+00450031	201	zlib/libpng	code	ghidra-export	yes	FUN_00450031
+004500fa	197	zlib/libpng	code	ghidra-export	yes	FUN_004500fa
+004501bf	368	zlib/libpng	code	ghidra-export	yes	FUN_004501bf
+0045032f	1305	zlib/libpng	code	ghidra-export	yes	FUN_0045032f
+00450848	1051	zlib/libpng	code	ghidra-export	yes	FUN_00450848
+00450c63	928	zlib/libpng	code	ghidra-export	yes	FUN_00450c63
+00451003	415	zlib/libpng	code	ghidra-export	yes	FUN_00451003
+004511a2	819	zlib/libpng	code	ghidra-export	yes	FUN_004511a2
+004514d5	183	zlib/libpng	code	ghidra-export	yes	FUN_004514d5
+0045158c	413	zlib/libpng	code	ghidra-export	yes	FUN_0045158c
+00451729	1315	zlib/libpng	code	ghidra-export	yes	FUN_00451729
+00451c4c	2776	zlib/libpng	code	ghidra-export	yes	FUN_00451c4c
+00452724	484	zlib/libpng	code	ghidra-export	yes	FUN_00452724
+00452908	2120	zlib/libpng	code	ghidra-export	yes	FUN_00452908
+00453150	178	zlib/libpng	code	ghidra-export	yes	FUN_00453150
+00453202	65	zlib/libpng	code	ghidra-export	yes	FUN_00453202
+00453243	233	zlib/libpng	code	ghidra-export	yes	FUN_00453243
+0045332c	188	zlib/libpng	code	ghidra-export	yes	FUN_0045332c
+004533e8	278	zlib/libpng	code	ghidra-export	yes	FUN_004533e8
+00453500	224	zlib/libpng	code	ghidra-export	yes	FUN_00453500
+004535e0	162	zlib/libpng	code	ghidra-export	yes	FUN_004535e0
+00453682	5022	zlib/libpng	code	ghidra-export	yes	FUN_00453682
+00454a58	70	zlib/libpng	code	ghidra-export	yes	FUN_00454a58
+00454a9e	55	zlib/libpng	code	ghidra-export	yes	FUN_00454a9e
+00454ae0	45	zlib/libpng	code	ghidra-export	yes	FUN_00454ae0
+00454b10	95	zlib/libpng	code	ghidra-export	yes	FUN_00454b10
+00454b70	25	zlib/libpng	code	ghidra-export	yes	FUN_00454b70
+00454b90	25	zlib/libpng	code	ghidra-export	yes	FUN_00454b90
+00454bb0	114	zlib/libpng	code	ghidra-export	yes	FUN_00454bb0
+00454c30	39	zlib/libpng	code	ghidra-export	yes	FUN_00454c30
+00454c60	314	zlib/libpng	code	ghidra-export	yes	FUN_00454c60
+00454da0	39	zlib/libpng	code	ghidra-export	yes	FUN_00454da0
+00454dd0	34	zlib/libpng	code	ghidra-export	yes	FUN_00454dd0
+00454e00	37	zlib/libpng	code	ghidra-export	yes	FUN_00454e00
+00454e30	256	zlib/libpng	code	ghidra-export	yes	FUN_00454e30
+00454f30	33	zlib/libpng	code	ghidra-export	yes	FUN_00454f30
+00454f60	69	zlib/libpng	code	ghidra-export	yes	FUN_00454f60
+00454fb0	14	libjpeg	code	ghidra-export	yes	FUN_00454fb0
+00454fc0	14	libjpeg	code	ghidra-export	yes	FUN_00454fc0
+00454fd0	14	libjpeg	code	ghidra-export	yes	FUN_00454fd0
+00454fe0	14	libjpeg	code	ghidra-export	yes	FUN_00454fe0
+00454ff0	5	libjpeg	code	ghidra-export	yes	FUN_00454ff0
+00455000	22	libjpeg	code	ghidra-export	yes	FUN_00455000
+00455020	3	libjpeg	code	ghidra-export	yes	FUN_00455020
+00455030	1	libjpeg	code	ghidra-export	yes	FUN_00455030
+00455040	1577	libjpeg	code	mov imm32 (method ptr) @44d999	yes	FUN_00455040
+00455670	1192	libjpeg	code	mov imm32 (method ptr) @44d989	yes	FUN_00455670
+00455b20	967	libjpeg	code	mov imm32 (method ptr) @44d95b	yes	FUN_00455b20
+00455ef0	526	libjpeg	code	mov imm32 (method ptr) @44d94b	yes	FUN_00455ef0
+00456100	62	libjpeg	code	mov imm32 (method ptr) @44d93b	yes	FUN_00456100
+00456140	137	libjpeg	code	ghidra-export	yes	FUN_00456140
+004561d0	78	libjpeg	code	mov imm32 (method ptr) @456158	yes	FUN_004561d0
+00456220	176	libjpeg	code	ghidra-export	yes	FUN_00456220
+004562d0	109	libjpeg	code	ghidra-export	yes	FUN_004562d0
+00456340	90	libjpeg	code	ghidra-export	yes	FUN_00456340
+004563a0	78	libjpeg	code	ghidra-export	yes	FUN_004563a0
+004563f0	613	libjpeg	code	mov imm32 (method ptr) @456390	yes	FUN_004563f0
+00456660	292	libjpeg	code	ghidra-export	yes	FUN_00456660
+00456790	53	libjpeg	code	ghidra-export	yes	FUN_00456790
+004567d0	327	libjpeg	code	mov imm32 (method ptr) @4567a5	yes	FUN_004567d0
+00456920	314	libjpeg	code	mov imm32 (method ptr) @456802	yes	FUN_00456920
+00456a60	338	libjpeg	code	ghidra-export	yes	FUN_00456a60
+00456bc0	214	libjpeg	code	ghidra-export	yes	FUN_00456bc0
+00456ca0	44	libjpeg	code	ghidra-export	yes	FUN_00456ca0
+00456cd0	140	libjpeg	code	ghidra-export	yes	FUN_00456cd0
+00456d60	39	libjpeg	code	ghidra-export	yes	FUN_00456d60
+00456d90	127	libjpeg	code	mov imm32 (method ptr) @456809	yes	FUN_00456d90
+00456e10	149	libjpeg	code	ghidra-export	yes	FUN_00456e10
+00456eb0	305	libjpeg	code	mov imm32 (method ptr) @456e2b	yes	FUN_00456eb0
+00456ff0	410	libjpeg	code	mov imm32 (method ptr) @456e68; mov imm32 (method ptr) @456e89	yes	FUN_00456ff0
+00457190	175	libjpeg	code	ghidra-export	yes	FUN_00457190
+00457240	53	libjpeg	code	mov imm32 (method ptr) @4571c1	yes	FUN_00457240
+00457280	383	libjpeg	code	mov imm32 (method ptr) @4571ed	yes	FUN_00457280
+00457400	52	libjpeg	code	ghidra-export	yes	FUN_00457400
+00457440	258	libjpeg	code	ghidra-export	yes	FUN_00457440
+00457550	1	libjpeg	code	mov imm32 (method ptr) @45745f	yes	FUN_00457550
+00457560	134	libjpeg	code	mov imm32 (method ptr) @457465	yes	FUN_00457560
+004575f0	328	libjpeg	code	mov imm32 (method ptr) @45750a	yes	FUN_004575f0
+00457740	92	libjpeg	code	ghidra-export	yes	FUN_00457740
+004577a0	73	libjpeg	code	ghidra-export	yes	FUN_004577a0
+004577f0	167	libjpeg	code	mov imm32 (method ptr) @4574d4	yes	FUN_004577f0
+004578a0	218	libjpeg	code	mov imm32 (method ptr) @4574ee	yes	FUN_004578a0
+00457980	528	libjpeg	code	ghidra-export	yes	FUN_00457980
+00457bc0	221	libjpeg	code	mov imm32 (method ptr) @457a44; mov imm32 (method ptr) @457abe; mov imm32 (method ptr) @457b3a	yes	FUN_00457bc0
+00457ca0	297	libjpeg	code	mov imm32 (method ptr) @457ac4	yes	FUN_00457ca0
+00457dd0	175	libjpeg	code	ghidra-export	yes	FUN_00457dd0
+00457e80	359	libjpeg	code	mov imm32 (method ptr) @457b40	yes	FUN_00457e80
+00457ff0	103	libjpeg	code	ghidra-export	yes	FUN_00457ff0
+00458060	147	libjpeg	code	mov imm32 (method ptr) @457b85	yes	FUN_00458060
+00458100	1	libjpeg	code	mov imm32 (method ptr) @4579a1	yes	FUN_00458100
+00458110	202	libjpeg	code	ghidra-export	yes	FUN_00458110
+004581e0	478	libjpeg	code	ghidra-export	yes	FUN_004581e0
+004583c0	356	libjpeg	code	ghidra-export	yes	FUN_004583c0
+00458530	134	libjpeg	code	ghidra-export	yes	FUN_00458530
+004585c0	463	libjpeg	code	ghidra-export	yes	FUN_004585c0
+00458790	46	libjpeg	code	ghidra-export	yes	FUN_00458790
+004587c0	120	libjpeg	code	mov imm32 (method ptr) @45813c	yes	FUN_004587c0
+00458840	105	zlib/libpng	code	ghidra-export	yes	FUN_00458840
+004588a9	2234	zlib/libpng	code	ghidra-export	yes	FUN_004588a9
+00459163	266	zlib/libpng	code	ghidra-export	yes	FUN_00459163
+0045926d	498	zlib/libpng	code	ghidra-export	yes	FUN_0045926d
+0045945f	32	zlib/libpng	code	ghidra-export	yes	FUN_0045945f
+0045947f	115	zlib/libpng	code	ghidra-export	yes	FUN_0045947f
+00459500	85	zlib/libpng	code	ghidra-export	yes	FUN_00459500
+00459555	3353	zlib/libpng	code	ghidra-export	yes	FUN_00459555
+0045a296	25	zlib/libpng	code	ghidra-export	yes	FUN_0045a296
+0045a2b0	467	zlib/libpng	code	ghidra-export	yes	FUN_0045a2b0
+0045a490	1028	libjpeg	code	ghidra-export	yes	FUN_0045a490
+0045a8a0	581	libjpeg	code	mov imm32 (method ptr) @456e6f	yes	FUN_0045a8a0
+0045aaf0	1564	zlib/libpng	code	ghidra-export	yes	FUN_0045aaf0
+0045b110	49	3DGE	code	ghidra-export	yes	FUN_0045b110
+0045b150	42	3DGE	code	ghidra-export	yes	FUN_0045b150
+0045b180	9	3DGE	code	ghidra-export	yes	FUN_0045b180
+0045b190	10	3DGE	code	ghidra-export	yes	FUN_0045b190
+0045b1a0	78	3DGE	code	ghidra-export	yes	FUN_0045b1a0
+0045b1f0	12	3DGE	code	ghidra-export	yes	FUN_0045b1f0
+0045b200	72	3DGE	code	ghidra-export	yes	FUN_0045b200
+0045b250	85	3DGE	code	ghidra-export	yes	FUN_0045b250
+0045b2b0	5	3DGE	code	static-init table (__xc_a..__xc_z) .data@47b048	yes	thunk_FUN_0045b2c0
+0045b2c0	10	3DGE	code	ghidra auto-analysis of new code	yes	FUN_0045b2c0
+0045b2d0	90	3DGE	code	tail jmp from static-init thunk @45b2c5	yes	FUN_0045b2d0
+0045b330	264	3DGE	code	ghidra-export	yes	FUN_0045b330
+0045b440	30	3DGE	code	ghidra-export	yes	FUN_0045b440
+0045b460	24	3DGE	code	ghidra-export	yes	FUN_0045b460
+0045b480	111	3DGE	code	ghidra-export	yes	FUN_0045b480
+0045b4f0	126	3DGE	code	ghidra-export	yes	FUN_0045b4f0
+0045b570	45	3DGE	code	ghidra-export	yes	FUN_0045b570
+0045b5a0	10	3DGE	code	ghidra-export	yes	FUN_0045b5a0
+0045b5b0	522	3DGE	code	ghidra-export	yes	FUN_0045b5b0
+0045b7c0	94	3DGE	code	ghidra-export	yes	FUN_0045b7c0
+0045b820	1	3DGE	code	push imm32 @45b7d3	yes	FUN_0045b820
+0045b830	295	3DGE	code	ghidra-export	yes	FUN_0045b830
+0045b960	3	3DGE	code	vtable/ptr-table .rdata@4751d4; vtable/ptr-table .rdata@475204; vtable/ptr-table .rdata@47521c; vtable/ptr-table .rdata@475a0c	yes	FUN_0045b960
+0045b970	5	3DGE	code	vtable/ptr-table .rdata@475208; vtable/ptr-table .rdata@475220; vtable/ptr-table .rdata@475a10; vtable/ptr-table .rdata@475a4c	yes	FUN_0045b970
+0045b980	479	3DGE	code	ghidra-export	yes	FUN_0045b980
+0045bb60	36	3DGE	code	push imm32 @45b9ef	yes	FUN_0045bb60
+0045bb90	10	3DGE	code	push imm32 @45b9ad	yes	FUN_0045bb90
+0045bba0	564	3DGE	code	ghidra-export	yes	FUN_0045bba0
+0045bde0	36	3DGE	code	push imm32 @45bc15	yes	FUN_0045bde0
+0045be10	10	3DGE	code	push imm32 @45bbd3	yes	FUN_0045be10
+0045be20	62	3DGE	code	ghidra-export	yes	FUN_0045be20
+0045be60	37	3DGE	code	ghidra-export	yes	FUN_0045be60
+0045be90	90	3DGE	code	ghidra-export	yes	FUN_0045be90
+0045bef0	8	3DGE	code	ghidra-export	yes	FUN_0045bef0
+0045bf00	110	3DGE	code	ghidra-export	yes	FUN_0045bf00
+0045bf70	9	3DGE	code	ghidra-export	yes	FUN_0045bf70
+0045bf80	15	3DGE	code	ghidra-export	yes	FUN_0045bf80
+0045bf90	22	3DGE	code	ghidra-export	yes	FUN_0045bf90
+0045bfb0	113	3DGE	code	ghidra-export	yes	FUN_0045bfb0
+0045c030	145	3DGE	code	ghidra-export	yes	FUN_0045c030
+0045c0d0	30	3DGE	code	ghidra-export	yes	FUN_0045c0d0
+0045c0f0	223	3DGE	code	ghidra-export	yes	FUN_0045c0f0
+0045c1d0	26	3DGE	code	ghidra-export	yes	FUN_0045c1d0
+0045c1f0	63	3DGE	code	ghidra-export	yes	FUN_0045c1f0
+0045c230	106	3DGE	code	ghidra-export	yes	FUN_0045c230
+0045c2a0	45	3DGE	code	ghidra-export	yes	FUN_0045c2a0
+0045c2d0	976	3DGE	code	ghidra-export	yes	FUN_0045c2d0
+0045c6a0	13	3DGE	code	ghidra-export	yes	FUN_0045c6a0
+0045c6b0	103	3DGE	code	ghidra-export	yes	FUN_0045c6b0
+0045c720	252	3DGE	code	direct call from new fn @462327; direct call from new fn @4623e0	yes	FUN_0045c720
+0045c850	134	3DGE	code	ghidra-export	yes	FUN_0045c850
+0045c8e0	109	3DGE	code	ghidra-export	yes	FUN_0045c8e0
+0045c950	36	3DGE	code	ghidra-export	yes	FUN_0045c950
+0045c980	36	3DGE	code	ghidra-export	yes	FUN_0045c980
+0045c9b0	8	3DGE	code	ghidra-export	yes	FUN_0045c9b0
+0045c9c0	10	3DGE	code	ghidra-export	yes	FUN_0045c9c0
+0045c9d0	10	3DGE	code	static-init table (__xc_a..__xc_z) .data@47b04c	yes	FUN_0045c9d0
+0045c9e0	36	3DGE	code	ghidra-export	yes	FUN_0045c9e0
+0045ca10	12	3DGE	code	ghidra-export	yes	FUN_0045ca10
+0045ca20	36	3DGE	code	push imm32 @45ca10	yes	FUN_0045ca20
+0045ca50	95	3DGE	code	ghidra-export	yes	FUN_0045ca50
+0045cab0	30	3DGE	code	ghidra-export	yes	FUN_0045cab0
+0045cad0	109	3DGE	code	ghidra-export	yes	FUN_0045cad0
+0045cb40	65	3DGE	code	ghidra-export	yes	FUN_0045cb40
+0045cb90	59	3DGE	code	ghidra-export	yes	FUN_0045cb90
+0045cbd0	78	3DGE	code	ghidra-export	yes	FUN_0045cbd0
+0045cc20	890	3DGE	code	vtable/ptr-table .rdata@477304	yes	FUN_0045cc20
+0045cfa0	1	3DGE	code	push imm32 @45cddd	yes	FUN_0045cfa0
+0045cfb0	10	3DGE	code	push imm32 @45cdb6	yes	FUN_0045cfb0
+0045cfc0	45	3DGE	code	ghidra-export	yes	FUN_0045cfc0
+0045cff0	11	3DGE	code	ghidra-export	yes	FUN_0045cff0
+0045d000	54	3DGE	code	ghidra-export	yes	FUN_0045d000
+0045d040	439	3DGE	code	direct call from new fn @462c4a	yes	FUN_0045d040
+0045d200	49	3DGE	code	ghidra-export	yes	FUN_0045d200
+0045d240	195	3DGE	code	ghidra-export	yes	FUN_0045d240
+0045d310	80	3DGE	code	ghidra-export	yes	FUN_0045d310
+0045d360	558	3DGE	code	ghidra-export	yes	FUN_0045d360
+0045d590	17	3DGE	code	ghidra-export	yes	FUN_0045d590
+0045d5b0	569	3DGE	code	ghidra-export	yes	FUN_0045d5b0
+0045d7f0	83	3DGE	code	ghidra-export	yes	FUN_0045d7f0
+0045d850	268	3DGE	code	ghidra-export	yes	FUN_0045d850
+0045d960	200	3DGE	code	ghidra-export	yes	FUN_0045d960
+0045da30	395	3DGE	code	ghidra-export	yes	FUN_0045da30
+0045dbc0	10	3DGE	code	push imm32 @45da8c	yes	FUN_0045dbc0
+0045dbd0	1	3DGE	code	push imm32 @45da5b	yes	FUN_0045dbd0
+0045dbe0	497	3DGE	code	ghidra-export	yes	FUN_0045dbe0
+0045dde0	10	3DGE	code	push imm32 @45dc3c	yes	FUN_0045dde0
+0045ddf0	1	3DGE	code	push imm32 @45dc0b	yes	FUN_0045ddf0
+0045de00	656	3DGE	code	ghidra-export	yes	FUN_0045de00
+0045e090	10	3DGE	code	static-init table (__xc_a..__xc_z) .data@47b050	yes	FUN_0045e090
+0045e0a0	1	3DGE	code	ghidra-export	yes	FUN_0045e0a0
+0045e0b0	12	3DGE	code	ghidra-export	yes	FUN_0045e0b0
+0045e0c0	21	3DGE	code	push imm32 @45e0b0	yes	FUN_0045e0c0
+0045e0e0	312	3DGE	code	ghidra-export	yes	FUN_0045e0e0
+0045e220	298	3DGE	code	ghidra-export	yes	FUN_0045e220
+0045e350	87	3DGE	code	ghidra-export	yes	FUN_0045e350
+0045e3b0	422	3DGE	code	direct call from new fn @462e2e	yes	FUN_0045e3b0
+0045e560	63	3DGE	code	ghidra-export	yes	FUN_0045e560
+0045e5a0	254	3DGE	code	ghidra-export	yes	FUN_0045e5a0
+0045e6a0	301	3DGE	code	ghidra-export	yes	FUN_0045e6a0
+0045e7d0	242	3DGE	code	ghidra-export	yes	FUN_0045e7d0
+0045e8d0	111	3DGE	code	ghidra-export	yes	FUN_0045e8d0
+0045e940	242	3DGE	code	ghidra-export	yes	FUN_0045e940
+0045ea40	40	3DGE	code	ghidra-export	yes	FUN_0045ea40
+0045ea70	85	3DGE	code	ghidra-export	yes	FUN_0045ea70
+0045ead0	30	3DGE	code	ghidra-export	yes	FUN_0045ead0
+0045eaf0	11	3DGE	code	ghidra-export	yes	FUN_0045eaf0
+0045eb00	31	3DGE	code	ghidra-export	yes	FUN_0045eb00
+0045eb20	1028	3DGE	code	ghidra-export	yes	FUN_0045eb20
+0045ef30	103	3DGE	code	ghidra-export	yes	FUN_0045ef30
+0045efa0	45	3DGE	code	ghidra-export	yes	FUN_0045efa0
+0045efd0	443	3DGE	code	ghidra-export	yes	FUN_0045efd0
+0045f1b0	256	3DGE	code	ghidra-export	yes	FUN_0045f1b0
+0045f2b0	269	3DGE	code	ghidra-export	yes	FUN_0045f2b0
+0045f3c0	8	3DGE	code	vtable/ptr-table .rdata@477310	yes	FUN_0045f3c0
+0045f3d0	10	3DGE	code	static-init table (__xc_a..__xc_z) .data@47b054	yes	FUN_0045f3d0
+0045f3e0	10	3DGE	code	ghidra-export	yes	FUN_0045f3e0
+0045f3f0	12	3DGE	code	ghidra-export	yes	FUN_0045f3f0
+0045f400	10	3DGE	code	push imm32 @45f3f0	yes	FUN_0045f400
+0045f410	10	3DGE	code	static-init table (__xc_a..__xc_z) .data@47b058	yes	FUN_0045f410
+0045f420	1	3DGE	code	ghidra-export	yes	FUN_0045f420
+0045f430	12	3DGE	code	ghidra-export	yes	FUN_0045f430
+0045f440	1	3DGE	code	push imm32 @45f430	yes	FUN_0045f440
+0045f450	325	3DGE	code	ghidra-export	yes	FUN_0045f450
+0045f5a0	30	3DGE	code	ghidra-export	yes	FUN_0045f5a0
+0045f5c0	46	3DGE	code	ghidra-export	yes	FUN_0045f5c0
+0045f5f0	18	3DGE	code	ghidra-export	yes	FUN_0045f5f0
+0045f610	60	3DGE	code	ghidra-export	yes	FUN_0045f610
+0045f650	39	3DGE	code	ghidra-export	yes	FUN_0045f650
+0045f680	18	3DGE	code	ghidra-export	yes	FUN_0045f680
+0045f6a0	18	3DGE	code	ghidra-export	yes	FUN_0045f6a0
+0045f6c0	18	3DGE	code	ghidra-export	yes	FUN_0045f6c0
+0045f6e0	18	3DGE	code	ghidra-export	yes	FUN_0045f6e0
+0045f700	39	3DGE	code	ghidra-export	yes	FUN_0045f700
+0045f730	965	3DGE	code	ghidra-export	yes	FUN_0045f730
+0045fb00	1655	3DGE	code	vtable/ptr-table .rdata@47731c	yes	FUN_0045fb00
+00460180	231	3DGE	code	ghidra-export	yes	FUN_00460180
+00460270	30	3DGE	code	ghidra-export	yes	FUN_00460270
+00460290	41	3DGE	code	ghidra-export	yes	FUN_00460290
+004602c0	11	3DGE	code	ghidra-export	yes	FUN_004602c0
+004602d0	48	3DGE	code	ghidra-export	yes	FUN_004602d0
+00460300	8	3DGE	code	ghidra-export	yes	FUN_00460300
+00460310	101	3DGE	code	ghidra-export	yes	FUN_00460310
+00460380	70	3DGE	code	ghidra-export	yes	FUN_00460380
+004603d0	66	3DGE	code	direct call from new fn @462868	yes	FUN_004603d0
+00460420	36	3DGE	code	ghidra-export	yes	FUN_00460420
+00460450	13	3DGE	code	ghidra-export	yes	FUN_00460450
+00460460	34	3DGE	code	ghidra-export	yes	FUN_00460460
+00460490	29	3DGE	code	ghidra-export	yes	FUN_00460490
+004604b0	63	3DGE	code	ghidra-export	yes	FUN_004604b0
+004604f0	285	3DGE	code	ghidra-export	yes	FUN_004604f0
+00460610	36	3DGE	code	push imm32 @460566	yes	FUN_00460610
+00460640	10	3DGE	code	push imm32 @460520	yes	FUN_00460640
+00460650	487	3DGE	code	ghidra-export	yes	FUN_00460650
+00460840	1	3DGE	code	push imm32 @4606ac	yes	FUN_00460840
+00460850	10	3DGE	code	push imm32 @460683	yes	FUN_00460850
+00460860	457	3DGE	code	ghidra-export	yes	FUN_00460860
+00460a30	111	3DGE	code	ghidra-export	yes	FUN_00460a30
+00460aa0	22	3DGE	code	ghidra-export	yes	FUN_00460aa0
+00460ac0	45	3DGE	code	ghidra-export	yes	FUN_00460ac0
+00460af0	45	3DGE	code	ghidra-export	yes	FUN_00460af0
+00460b20	10	3DGE	code	static-init table (__xc_a..__xc_z) .data@47b05c	yes	FUN_00460b20
+00460b30	1	3DGE	code	ghidra-export	yes	FUN_00460b30
+00460b40	12	3DGE	code	ghidra-export	yes	FUN_00460b40
+00460b50	1	3DGE	code	push imm32 @460b40	yes	FUN_00460b50
+00460b60	10	3DGE	code	static-init table (__xc_a..__xc_z) .data@47b060	yes	FUN_00460b60
+00460b70	1	3DGE	code	ghidra-export	yes	FUN_00460b70
+00460b80	12	3DGE	code	ghidra-export	yes	FUN_00460b80
+00460b90	1	3DGE	code	push imm32 @460b80	yes	FUN_00460b90
+00460ba0	77	3DGE	code	ghidra-export	yes	FUN_00460ba0
+00460bf0	233	3DGE	code	ghidra-export	yes	FUN_00460bf0
+00460ce0	305	3DGE	code	ghidra-export	yes	FUN_00460ce0
+00460e20	418	3DGE	code	ghidra-export	yes	FUN_00460e20
+00460fd0	16	3DGE	code	ghidra-export	yes	FUN_00460fd0
+00460fe0	1129	3DGE	code	ghidra-export	yes	FUN_00460fe0
+00461450	42	3DGE	code	ghidra-export	yes	FUN_00461450
+00461480	53	3DGE	code	ghidra-export	yes	FUN_00461480
+004614c0	264	3DGE	code	vtable/ptr-table .rdata@47733c	yes	FUN_004614c0
+004615d0	4	3DGE	code	ghidra-export	yes	FUN_004615d0
+004615e0	49	3DGE	code	ghidra-export	yes	FUN_004615e0
+00461620	4	3DGE	code	ghidra-export	yes	FUN_00461620
+00461630	35	3DGE	code	ghidra-export	yes	FUN_00461630
+00461660	99	3DGE	code	ghidra-export	yes	FUN_00461660
+004616d0	25	3DGE	code	ghidra-export	yes	FUN_004616d0
+004616f0	26	3DGE	code	ghidra-export	yes	FUN_004616f0
+00461710	96	3DGE	code	ghidra-export	yes	FUN_00461710
+00461770	1	3DGE	code	ghidra-export	yes	FUN_00461770
+00461780	959	3DGE	code	ghidra-export	yes	FUN_00461780
+00461b40	1	3DGE	code	push imm32 @4617c0	yes	FUN_00461b40
+00461b50	133	3DGE	code	ghidra-export	yes	FUN_00461b50
+00461be0	30	3DGE	code	ghidra-export	yes	FUN_00461be0
+00461c00	264	3DGE	code	ghidra-export	yes	FUN_00461c00
+00461d10	75	3DGE	code	ghidra-export	yes	FUN_00461d10
+00461d60	36	3DGE	code	ghidra-export	yes	FUN_00461d60
+00461d90	274	3DGE	code	vtable/ptr-table .rdata@476154; vtable/ptr-table .rdata@476168; vtable/ptr-table .rdata@476184; vtable/ptr-table .rdata@4761a0	yes	FUN_00461d90
+00461eb0	70	3DGE	code	ghidra-export	yes	FUN_00461eb0
+00461f00	10	3DGE	code	static-init table (__xc_a..__xc_z) .data@47b064	yes	FUN_00461f00
+00461f10	1	3DGE	code	ghidra-export	yes	FUN_00461f10
+00461f20	12	3DGE	code	ghidra-export	yes	FUN_00461f20
+00461f30	1	3DGE	code	push imm32 @461f20	yes	FUN_00461f30
+00461f40	10	3DGE	code	static-init table (__xc_a..__xc_z) .data@47b068	yes	FUN_00461f40
+00461f50	1	3DGE	code	ghidra-export	yes	FUN_00461f50
+00461f60	12	3DGE	code	ghidra-export	yes	FUN_00461f60
+00461f70	1	3DGE	code	push imm32 @461f60	yes	FUN_00461f70
+00461f80	5	3DGE	code	ptr-table .data@4864c4	yes	thunk_FUN_00461f90
+00461f90	29	3DGE	code	ghidra auto-analysis of new code	yes	FUN_00461f90
+00461fb0	71	3DGE	code	ptr-table .data@486458	yes	FUN_00461fb0
+00462000	19	3DGE	code	ptr-table .data@486464	yes	FUN_00462000
+00462020	19	3DGE	code	ptr-table .data@486470	yes	FUN_00462020
+00462040	19	3DGE	code	ptr-table .data@48647c	yes	FUN_00462040
+00462060	106	3DGE	code	ptr-table .data@486488	yes	FUN_00462060
+004620d0	16	3DGE	code	ptr-table .data@486494	yes	FUN_004620d0
+004620e0	21	3DGE	code	ghidra-export	yes	FUN_004620e0
+00462100	12	3DGE	code	ptr-table .data@48644c	yes	FUN_00462100
+00462110	225	3DGE	code	ptr-table .data@4864a0	yes	FUN_00462110
+00462200	24	3DGE	code	ptr-table .data@4864ac	yes	FUN_00462200
+00462220	141	3DGE	code	ptr-table .data@4864b8	yes	FUN_00462220
+004622b0	172	3DGE	code	ptr-table .data@4864d0	yes	FUN_004622b0
+00462360	185	3DGE	code	ptr-table .data@4864dc	yes	FUN_00462360
+00462420	242	3DGE	code	ptr-table .data@4864e8	yes	FUN_00462420
+00462520	10	3DGE	code	ptr-table .data@4864f4	yes	FUN_00462520
+00462530	75	3DGE	code	ptr-table .data@486500	yes	FUN_00462530
+00462580	149	3DGE	code	ptr-table .data@48650c	yes	FUN_00462580
+00462620	11	3DGE	code	ptr-table .data@486518	yes	FUN_00462620
+00462630	169	3DGE	code	ptr-table .data@486530	yes	FUN_00462630
+004626e0	309	3DGE	code	ptr-table .data@48653c	yes	FUN_004626e0
+00462820	37	3DGE	code	ptr-table .data@486548	yes	FUN_00462820
+00462850	404	3DGE	code	ptr-table .data@486554	yes	FUN_00462850
+004629f0	47	3DGE	code	direct call from new fn @4628a0; direct call from new fn @462e38; direct call from new fn @463041; direct call from new fn @46373c	yes	FUN_004629f0
+00462a20	863	3DGE	code	ptr-table .data@486560	yes	FUN_00462a20
+00462d80	436	3DGE	code	ptr-table .data@48659c	yes	FUN_00462d80
+00462f40	113	3DGE	code	direct call from new fn @462e19	yes	FUN_00462f40
+00462fc0	156	3DGE	code	ptr-table .data@48656c	yes	FUN_00462fc0
+00463060	10	3DGE	code	static-init table (__xc_a..__xc_z) .data@47b06c	yes	FUN_00463060
+00463070	10	3DGE	code	ghidra-export	yes	FUN_00463070
+00463080	12	3DGE	code	ghidra-export	yes	FUN_00463080
+00463090	10	3DGE	code	push imm32 @463080	yes	FUN_00463090
+004630a0	136	3DGE	code	ptr-table .data@486578	yes	FUN_004630a0
+00463130	108	3DGE	code	ptr-table .data@486584	yes	FUN_00463130
+004631a0	200	3DGE	code	ptr-table .data@486590	yes	FUN_004631a0
+00463270	10	3DGE	code	static-init table (__xc_a..__xc_z) .data@47b070	yes	FUN_00463270
+00463280	1	3DGE	code	ghidra-export	yes	FUN_00463280
+00463290	12	3DGE	code	ghidra-export	yes	FUN_00463290
+004632a0	1	3DGE	code	push imm32 @463290	yes	FUN_004632a0
+004632b0	12	3DGE	code	ptr-table .data@4865a8	yes	FUN_004632b0
+004632c0	53	3DGE	code	ptr-table .data@4865b4	yes	FUN_004632c0
+00463300	19	3DGE	code	ptr-table .data@4865f0	yes	FUN_00463300
+00463320	12	3DGE	code	ptr-table .data@4865c0	yes	FUN_00463320
+00463330	12	3DGE	code	ptr-table .data@4865cc	yes	FUN_00463330
+00463340	12	3DGE	code	ptr-table .data@4865d8	yes	FUN_00463340
+00463350	248	3DGE	code	ptr-table .data@4865e4	yes	FUN_00463350
+00463450	221	3DGE	code	ptr-table .data@486608	yes	FUN_00463450
+00463530	293	3DGE	code	ptr-table .data@4865fc	yes	FUN_00463530
+00463660	267	3DGE	code	ptr-table .data@486620	yes	FUN_00463660
+00463770	176	3DGE	code	direct call from new fn @463722; direct call from new fn @463910; direct call from new fn @463b8c; direct call from new fn @463cbe	yes	FUN_00463770
+00463820	450	3DGE	code	ptr-table .data@48662c	yes	FUN_00463820
+004639f0	134	3DGE	code	direct call from new fn @46396a	yes	FUN_004639f0
+00463a80	61	3DGE	code	direct call from new fn @463954	yes	FUN_00463a80
+00463ac0	275	3DGE	code	ptr-table .data@486638	yes	FUN_00463ac0
+00463be0	303	3DGE	code	ptr-table .data@486644	yes	FUN_00463be0
+00463d10	146	3DGE	code	ptr-table .data@486650	yes	FUN_00463d10
+00463db0	1	3DGE	code	ptr-table .data@486614	yes	FUN_00463db0
+00463dc0	259	3DGE	code	ghidra-export	yes	FUN_00463dc0
+00463ed0	540	3DGE	code	ghidra-export	yes	FUN_00463ed0
+004640f0	49	3DGE	code	ghidra-export	yes	FUN_004640f0
+00464130	30	3DGE	code	ghidra-export	yes	FUN_00464130
+00464150	244	3DGE	code	ghidra-export	yes	FUN_00464150
+00464250	100	3DGE	code	ghidra-export	yes	FUN_00464250
+004642c0	44	3DGE	code	ghidra-export	yes	FUN_004642c0
+004642f0	91	3DGE	code	ghidra-export	yes	FUN_004642f0
+00464350	354	3DGE	code	ghidra-export	yes	FUN_00464350
+004644c0	1045	3DGE	code	vtable/ptr-table .rdata@477354	yes	FUN_004644c0
+004648e0	193	3DGE	code	ghidra-export	yes	FUN_004648e0
+004649b0	128	3DGE	code	ghidra-export	yes	FUN_004649b0
+00464a30	1145	3DGE	code	ghidra-export	yes	FUN_00464a30
+00464eb0	32	3DGE	code	ghidra-export	yes	CRect
+00464ed0	29	3DGE	code	ghidra-export	yes	FUN_00464ed0
+00464ef0	741	3DGE	code	vtable/ptr-table .rdata@47735c	yes	FUN_00464ef0
+004651e0	106	3DGE	code	ghidra-export	yes	FUN_004651e0
+00465250	72	3DGE	code	ghidra-export	yes	FUN_00465250
+004652a0	124	CRT	crt	ghidra-export	n/a	FUN_004652a0
+0046531c	34	CRT	crt	ghidra-export	n/a	FUN_0046531c
+0046533e	41	CRT	crt	ghidra-export	n/a	FUN_0046533e
+00465367	128	CRT	crt	ghidra-export	n/a	FUN_00465367
+004653e7	41	CRT	crt	ghidra-export	n/a	FUN_004653e7
+00465410	40	CRT	crt	ghidra-export	n/a	FUN_00465410
+00465438	43	CRT	crt	vtable/ptr-table .rdata@477370	n/a	FUN_00465438
+00465463	101	CRT	crt	ghidra-export	n/a	FUN_00465463
+004654c8	15	CRT	crt	ghidra-export	n/a	FUN_004654c8
+004654d7	43	CRT	crt	vtable/ptr-table .rdata@477380	n/a	FUN_004654d7
+00465502	94	CRT	crt	ghidra-export	n/a	FUN_00465502
+00465560	19	CRT	crt	ghidra-export	n/a	FUN_00465560
+00465573	364	CRT	crt	ghidra-export	n/a	FUN_00465573
+004656df	10	CRT	crt	static-init table (__xc_a..__xc_z) .data@47b004	n/a	FUN_004656df
+004656e9	69	CRT	crt	ghidra-export	n/a	FUN_004656e9
+0046572e	12	CRT	crt	ghidra-export	n/a	FUN_0046572e
+0046573a	22	CRT	crt	push imm32 @46572e	n/a	FUN_0046573a
+00465750	10	CRT	crt	static-init table (__xc_a..__xc_z) .data@47b008	n/a	FUN_00465750
+0046575a	35	CRT	crt	ghidra-export	n/a	FUN_0046575a
+0046577d	12	CRT	crt	ghidra-export	n/a	FUN_0046577d
+00465789	10	CRT	crt	push imm32 @46577d	n/a	FUN_00465789
+00465793	36	CRT	crt	ghidra-export	n/a	FUN_00465793
+004657b7	1	CRT	crt	ptr-table .data@48694c; ptr-table .data@486950	n/a	FUN_004657b7
+004657b8	177	CRT	crt	ghidra-export	n/a	FUN_004657b8
+00465869	50	CRT	crt	ghidra-export	n/a	FUN_00465869
+0046589b	28	CRT	crt	ghidra-export	n/a	FUN_0046589b
+004658b7	41	CRT	crt	ghidra-export	n/a	FUN_004658b7
+004658e0	47	CRT	crt	ghidra-export	n/a	FUN_004658e0
+0046590f	150	CRT	crt	ghidra-export	n/a	FUN_0046590f
+004659a5	43	CRT	crt	vtable/ptr-table .rdata@4773ac	n/a	FUN_004659a5
+004659d0	201	CRT	crt	ghidra-export	n/a	FUN_004659d0
+00465a99	19	CRT	crt	ghidra-export	n/a	FUN_00465a99
+00465aac	68	CRT	crt	ghidra-export	n/a	FUN_00465aac
+00465af0	65	CRT	crt	ghidra-export	n/a	FUN_00465af0
+00465b31	52	CRT	crt	ghidra-export	n/a	FUN_00465b31
+00465b65	44	CRT	crt	ghidra-export	n/a	FUN_00465b65
+00465b91	26	CRT	crt	ghidra-export	n/a	FUN_00465b91
+00465bab	28	CRT	crt	ghidra-export	n/a	FUN_00465bab
+00465bc7	31	CRT	crt	ghidra-export	n/a	FUN_00465bc7
+00465be6	69	CRT	crt	ghidra-export	n/a	FUN_00465be6
+00465c2b	49	CRT	crt	ghidra-export	n/a	FUN_00465c2b
+00465c5c	113	CRT	crt	ghidra-export	n/a	FUN_00465c5c
+00465ccd	144	CRT	crt	ghidra-export	n/a	FUN_00465ccd
+00465d5d	16	CRT	crt	ghidra-export	n/a	FUN_00465d5d
+00465d6d	68	CRT	crt	vtable/ptr-table .rdata@4773e8	n/a	FUN_00465d6d
+00465db1	216	CRT	crt	ghidra-export	n/a	FUN_00465db1
+00465e89	63	CRT	crt	ghidra-export	n/a	FUN_00465e89
+00465ec8	67	CRT	crt	ghidra-export	n/a	FUN_00465ec8
+00465f0b	43	CRT	crt	vtable/ptr-table .rdata@47740c	n/a	FUN_00465f0b
+00465f36	117	CRT	crt	ghidra-export	n/a	FUN_00465f36
+00465fab	77	CRT	crt	ghidra-export	n/a	FUN_00465fab
+00465ff8	329	CRT	crt	ghidra-export	n/a	FUN_00465ff8
+00466141	76	CRT	crt	ghidra-export	n/a	FUN_00466141
+0046618d	37	CRT	crt	ghidra-export	n/a	FUN_0046618d
+004661b2	43	CRT	crt	vtable/ptr-table .rdata@477424	n/a	FUN_004661b2
+004661dd	118	CRT	crt	ghidra-export	n/a	FUN_004661dd
+00466253	15	CRT	crt	ghidra-export	n/a	FUN_00466253
+00466262	130	CRT	crt	ghidra-export	n/a	FUN_00466262
+004662e4	37	CRT	crt	ghidra-export	n/a	FUN_004662e4
+00466309	65	CRT	crt	ghidra-export	n/a	FUN_00466309
+0046634a	45	CRT	crt	ghidra-export	n/a	FUN_0046634a
+00466377	28	CRT	crt	ghidra-export	n/a	FUN_00466377
+00466393	36	CRT	crt	ghidra-export	n/a	FUN_00466393
+004663b7	52	CRT	crt	vtable/ptr-table .rdata@47743c	n/a	FUN_004663b7
+004663eb	86	CRT	crt	ghidra-export	n/a	FUN_004663eb
+00466441	151	CRT	crt	ghidra-export	n/a	FUN_00466441
+004664d8	23	CRT	crt	ghidra-export	n/a	FUN_004664d8
+004664ef	30	CRT	crt	ghidra-export	n/a	FUN_004664ef
+0046650d	45	CRT	crt	ghidra-export	n/a	FUN_0046650d
+0046653a	48	CRT	crt	ghidra-export	n/a	FUN_0046653a
+0046656a	6	CRT	crt	vtable/ptr-table .rdata@477440	n/a	FUN_0046656a
+00466570	18	CRT	crt	vtable/ptr-table .rdata@4773ec; vtable/ptr-table .rdata@477444	n/a	FUN_00466570
+00466582	92	CRT	crt	ghidra-export	n/a	FUN_00466582
+004665de	23	CRT	crt	ghidra-export	n/a	FUN_004665de
+004665f5	56	CRT	crt	ghidra-export	n/a	FUN_004665f5
+0046662d	45	CRT	crt	ghidra-export	n/a	FUN_0046662d
+00466661	7	CRT	crt	ghidra-export	n/a	FUN_00466661
+00466668	7	CRT	crt	ghidra-export	n/a	FUN_00466668
+0046666f	79	CRT	crt	ghidra-export	n/a	FUN_0046666f
+004666be	54	CRT	crt	ghidra-export	n/a	FUN_004666be
+004666f4	84	CRT	crt	ghidra-export	n/a	FUN_004666f4
+00466748	37	CRT	crt	ghidra-export	n/a	FUN_00466748
+0046676d	180	CRT	crt	ghidra-export	n/a	FUN_0046676d
+00466821	114	CRT	crt	ghidra-export	n/a	FUN_00466821
+00466896	123	CRT	crt	ghidra-export	n/a	FUN_00466896
+00466914	32	CRT	crt	ghidra-export	n/a	__global_unwind2
+00466934	34	CRT	crt	push imm32 @466960	n/a	FUN_00466934
+00466956	104	CRT	crt	ghidra-export	n/a	__local_unwind2
+004669be	35	CRT	crt	ghidra-export	n/a	__abnormal_termination
+004669e1	9	CRT	crt	ghidra-export	n/a	__NLG_Notify1
+004669ea	24	CRT	crt	ghidra-export	n/a	FUN_004669ea
+00466a02	11	CRT	crt	ghidra-export	n/a	FUN_00466a02
+00466a0d	14	CRT	crt	ghidra-export	n/a	operator_new
+00466a1b	30	CRT	crt	ghidra-export	n/a	FUN_00466a1b
+00466a3c	39	CRT	crt	ghidra-export	n/a	__ftol
+00466a63	109	CRT	crt	ghidra-export	n/a	FUN_00466a63
+00466ad0	18	CRT	crt	ghidra-export	n/a	FUN_00466ad0
+00466ae2	47	CRT	crt	static-init table (__xc_a..__xc_z) .data@47b07c	n/a	FUN_00466ae2
+00466b20	133	CRT	crt	ghidra-export	n/a	FUN_00466b20
+00466ba0	106	CRT	crt	ghidra-export	n/a	FUN_00466ba0
+00466c0a	24	CRT	crt	ghidra-export	n/a	FUN_00466c0a
+00466c22	104	CRT	crt	ghidra-export	n/a	FUN_00466c22
+00466c8a	24	CRT	crt	ghidra-export	n/a	FUN_00466c8a
+00466ca2	81	CRT	crt	ghidra-export	n/a	FUN_00466ca2
+00466d00	22	CRT	crt	direct call from new fn @466ce1; direct call from new fn @4699f1	n/a	FUN_00466d00
+00466d20	20	CRT	crt	ghidra-export	n/a	FUN_00466d20
+00466d3d	174	CRT	crt	ghidra-export	n/a	FUN_00466d3d
+00466dfa	10	CRT	crt	ghidra-export	n/a	FUN_00466dfa
+00466e04	30	CRT	crt	ptr-table .data@486990	n/a	FUN_00466e04
+00466e30	170	CRT	crt	ghidra-export	n/a	__alldiv
+00466ee0	52	CRT	crt	ghidra-export	n/a	__allmul
+00466f20	47	CRT	crt	ghidra-export	n/a	FUN_00466f20
+00466f4f	9	CRT	crt	vtable/ptr-table .rdata@476128; vtable/ptr-table .rdata@476158; vtable/ptr-table .rdata@47615c; vtable/ptr-table .rdata@47688c	n/a	FUN_00466f4f
+00466f60	31	CRT	crt	ghidra-export	n/a	__allshl
+00466f7f	81	CRT	crt	ghidra-export	n/a	FUN_00466f7f
+00466fd0	77	CRT	crt	ghidra-export	n/a	FUN_00466fd0
+0046701d	215	CRT	crt	ghidra-export	n/a	entry
+00467108	11	CRT	crt	vtable/ptr-table .rdata@477498	n/a	FUN_00467108
+00467113	34	CRT	crt	ghidra-export	n/a	__amsg_exit
+00467138	35	CRT	crt	ghidra-export	n/a	FUN_00467138
+00467164	189	CRT	crt	push imm32 @42bf0a; push imm32 @466baa; push imm32 @466c2c; push imm32 @466cac	n/a	__except_handler3
+00467221	27	CRT	crt	ghidra-export	n/a	__seh_longjmp_unwind@4
+0046723c	45	CRT	crt	ghidra-export	n/a	FUN_0046723c
+00467269	17	CRT	crt	ghidra-export	n/a	FUN_00467269
+0046727a	17	CRT	crt	ghidra-export	n/a	__exit
+0046728b	153	CRT	crt	ghidra-export	n/a	FUN_0046728b
+00467324	26	CRT	crt	ghidra-export	n/a	FUN_00467324
+0046733e	139	CRT	crt	ghidra-export	n/a	FUN_0046733e
+004673c9	11	CRT	crt	ghidra-export	n/a	FUN_004673c9
+004673e0	56	CRT	crt	ghidra-export	n/a	_strncmp
+00467418	123	CRT	crt	ghidra-export	n/a	__setjmp3
+00467493	86	CRT	crt	ghidra-export	n/a	FUN_00467493
+004674e9	32	CRT	crt	ghidra-export	n/a	FUN_004674e9
+00467509	19	CRT	crt	ghidra-export	n/a	FUN_00467509
+00467520	25	CRT	crt	ghidra-export	n/a	FUN_00467520
+00467542	467	CRT	crt	ghidra-export	n/a	FUN_00467542
+00467715	40	CRT	crt	ghidra-export	n/a	FUN_00467715
+0046773d	82	CRT	crt	ghidra-export	n/a	FUN_0046773d
+0046778f	232	CRT	crt	ghidra-export	n/a	FUN_0046778f
+00467878	120	CRT	crt	ghidra-export	n/a	_longjmp
+004678f1	266	CRT	crt	ghidra-export	n/a	FUN_004678f1
+004679fb	59	CRT	crt	ghidra-export	n/a	FUN_004679fb
+00467a36	92	CRT	crt	ghidra-export	n/a	FUN_00467a36
+00467a92	9	CRT	crt	direct call from new fn @468370	n/a	__flushall
+00467a9b	109	CRT	crt	ghidra-export	n/a	flsall
+00467b10	664	CRT	crt	ghidra-export	n/a	FUN_00467b10
+00467e50	88	CRT	crt	ghidra-export	n/a	_memset
+00467ea8	18	CRT	crt	ghidra-export	n/a	_malloc
+00467eba	44	CRT	crt	ghidra-export	n/a	__nh_malloc
+00467ee6	116	CRT	crt	ghidra-export	n/a	FUN_00467ee6
+00467f5a	105	CRT	crt	ghidra-export	n/a	FUN_00467f5a
+00467fc3	52	CRT	crt	ghidra-export	n/a	FUN_00467fc3
+00467ff7	125	CRT	crt	ghidra-export	n/a	FUN_00467ff7
+00468074	177	CRT	crt	ghidra-export	n/a	FUN_00468074
+00468125	207	CRT	crt	ghidra-export	n/a	FUN_00468125
+00468200	20	CRT	crt	ghidra-export	n/a	FUN_00468200
+0046821d	174	CRT	crt	ghidra-export	n/a	FUN_0046821d
+004682cb	165	CRT	crt	static-init table (__xc_a..__xc_z) .data@47b080	n/a	FUN_004682cb
+00468370	20	CRT	crt	static-init table (__xc_a..__xc_z) .data@47b094	n/a	FUN_00468370
+00468384	21	CRT	crt	ghidra-export	n/a	FUN_00468384
+00468399	28	CRT	crt	ghidra-export	n/a	FUN_00468399
+004683b8	31	CRT	crt	ghidra-export	n/a	FUN_004683b8
+004683e0	123	CRT	crt	ghidra-export	n/a	_strlen
+0046845b	179	CRT	crt	ghidra-export	n/a	FUN_0046845b
+0046850e	429	CRT	crt	ghidra-export	n/a	FUN_0046850e
+004686bb	502	CRT	crt	ghidra-export	n/a	FUN_004686bb
+004688b1	154	CRT	crt	ghidra-export	n/a	FUN_004688b1
+0046894b	427	CRT	crt	ghidra-export	n/a	FUN_0046894b
+00468b00	664	CRT	crt	ghidra-export	n/a	FUN_00468b00
+00468e35	697	CRT	crt	ghidra-export	n/a	FUN_00468e35
+004690ee	118	CRT	crt	ghidra-export	n/a	FUN_004690ee
+00469164	40	CRT	crt	ghidra-export	n/a	FUN_00469164
+0046918c	18	CRT	crt	ghidra-export	n/a	FUN_0046918c
+0046919e	62	CRT	crt	ghidra-export	n/a	FUN_0046919e
+004691dc	41	CRT	crt	ghidra-export	n/a	FUN_004691dc
+00469205	90	CRT	crt	ghidra-export	n/a	FUN_00469205
+0046925f	78	CRT	crt	mov imm32 (method ptr) @4665fa	n/a	FUN_0046925f
+004692ad	24	CRT	crt	mov imm32 (method ptr) @46661d	n/a	FUN_004692ad
+004692c5	62	CRT	crt	ghidra-export	n/a	__fassign
+00469303	260	CRT	crt	ghidra-export	n/a	FUN_00469303
+00469407	222	CRT	crt	ghidra-export	n/a	FUN_00469407
+004694e5	155	CRT	crt	ghidra-export	n/a	FUN_004694e5
+00469580	39	CRT	crt	ghidra-export	n/a	FUN_00469580
+004695a7	35	CRT	crt	ghidra-export	n/a	FUN_004695a7
+004695ca	81	CRT	crt	ghidra-export	n/a	__cfltcvt
+0046961b	37	CRT	crt	ghidra-export	n/a	FUN_0046961b
+00469640	155	CRT	crt	ghidra-export	n/a	FUN_00469640
+004696db	423	CRT	crt	ghidra-export	n/a	FUN_004696db
+00469882	168	CRT	crt	ghidra-export	n/a	FUN_00469882
+0046992a	93	CRT	crt	ghidra-export	n/a	FUN_0046992a
+00469987	132	CRT	crt	ghidra-export	n/a	FUN_00469987
+00469a25	123	CRT	crt	ghidra-export	n/a	FUN_00469a25
+00469aa0	156	CRT	crt	ghidra-export	n/a	FUN_00469aa0
+00469b3c	10	CRT	crt	vtable/ptr-table .rdata@477508	n/a	FUN_00469b3c
+00469b46	24	CRT	crt	vtable/ptr-table .rdata@47750c	n/a	FUN_00469b46
+00469b5e	8	CRT	crt	vtable/ptr-table .rdata@477500	n/a	FUN_00469b5e
+00469b66	70	CRT	crt	ghidra-export	n/a	FUN_00469b66
+00469bac	42	CRT	crt	direct call from new fn @469b3f	n/a	FUN_00469bac
+00469bd6	440	CRT	crt	ghidra-export	n/a	FUN_00469bd6
+00469d8e	4	CRT	crt	vtable/ptr-table .rdata@477514	n/a	FUN_00469d8e
+00469d92	8	CRT	crt	vtable/ptr-table .rdata@477518	n/a	FUN_00469d92
+00469d9a	86	CRT	crt	ghidra-export	n/a	FUN_00469d9a
+00469df0	9	CRT	crt	vtable/ptr-table .rdata@477524	n/a	FUN_00469df0
+00469df9	8	CRT	crt	vtable/ptr-table .rdata@477528	n/a	FUN_00469df9
+00469e01	35	CRT	crt	ghidra-export	n/a	FUN_00469e01
+00469e30	76	CRT	crt	ghidra-export	n/a	__CallSettingFrame@12
+00469e7c	79	CRT	crt	ghidra-export	n/a	FUN_00469e7c
+00469ed2	79	CRT	crt	ghidra-export	n/a	FUN_00469ed2
+00469f28	672	CRT	crt	ghidra-export	n/a	FUN_00469f28
+0046a1c8	97	CRT	crt	ghidra-export	n/a	FUN_0046a1c8
+0046a240	188	CRT	crt	ghidra-export	n/a	FUN_0046a240
+0046a300	103	CRT	crt	ghidra-export	n/a	__trandisp1
+0046a367	140	CRT	crt	ghidra-export	n/a	__trandisp2
+0046a3f8	5	CRT	crt	ghidra-export	n/a	FUN_0046a3f8
+0046a404	7	CRT	crt	ptr-table .data@4869a0	n/a	FUN_0046a404
+0046a40d	5	CRT	crt	ptr-table .data@487218	n/a	FUN_0046a40d
+0046a412	43	CRT	crt	ptr-table .data@48721c	n/a	FUN_0046a412
+0046a43d	2	CRT	crt	ptr-table .data@4869b0; ptr-table .data@4869b4; ptr-table .data@4869bc	n/a	FUN_0046a43d
+0046a43f	40	CRT	crt	ptr-table .data@486998; ptr-table .data@4869a8; ptr-table .data@4869c8	n/a	FUN_0046a43f
+0046a467	63	CRT	crt	ptr-table .data@4869b8	n/a	__nan2
+0046a4a6	29	CRT	crt	ptr-table .data@486994; ptr-table .data@48699c; ptr-table .data@4869a4; ptr-table .data@4869ac	n/a	FUN_0046a4a6
+0046a4d0	23	CRT	crt	ghidra-export	n/a	FUN_0046a4d0
+0046a4e7	60	CRT	crt	ghidra-export	n/a	__startOneArgErrorHandling
+0046a530	21	CRT	crt	ghidra-export	n/a	FUN_0046a530
+0046a545	23	CRT	crt	ghidra-export	n/a	FUN_0046a545
+0046a55c	25	CRT	crt	ghidra-export	n/a	FUN_0046a55c
+0046a575	67	CRT	crt	ghidra-export	n/a	__fload_withFB
+0046a5b8	22	CRT	crt	ghidra-export	n/a	FUN_0046a5b8
+0046a5ce	13	CRT	crt	ghidra-export	n/a	FUN_0046a5ce
+0046a5db	42	CRT	crt	ghidra-export	n/a	__math_exit
+0046a619	163	CRT	crt	ghidra-export	n/a	FUN_0046a619
+0046a6c0	62	CRT	crt	ghidra-export	n/a	__cintrindisp2
+0046a6fe	54	CRT	crt	ghidra-export	n/a	__cintrindisp1
+0046a734	58	CRT	crt	ghidra-export	n/a	__ctrandisp2
+0046a76e	7	CRT	crt	ghidra-export	n/a	FUN_0046a76e
+0046a775	304	CRT	crt	ghidra-export	n/a	FUN_0046a775
+0046a8a5	44	CRT	crt	ghidra-export	n/a	__ctrandisp1
+0046a8d1	60	CRT	crt	ghidra-export	n/a	__fload
+0046a910	279	CRT	crt	ghidra-export	n/a	FUN_0046a910
+0046aec6	19	CRT	crt	direct call from new fn @46af0a; direct call from new fn @46af1f; direct call from new fn @46af56; direct call from new fn @46af6b	n/a	__fdivp_sti_st
+0046aed9	19	CRT	crt	direct call from new fn @46b00a; direct call from new fn @46b01f; direct call from new fn @46b056; direct call from new fn @46b06b	n/a	FUN_0046aed9
+0046aeec	76	CRT	crt	ghidra auto-analysis of new code	n/a	__adj_fdiv_m32
+0046af38	76	CRT	crt	ghidra auto-analysis of new code	n/a	__adj_fdiv_m64
+0046b101	21	CRT	crt	ghidra-export	n/a	FUN_0046b101
+0046b116	518	CRT	crt	ghidra-export	n/a	FUN_0046b116
+0046b31c	178	CRT	crt	ghidra-export	n/a	FUN_0046b31c
+0046b3ce	518	CRT	crt	direct call from new fn @46b5ef; direct call from new fn @46b678	n/a	FUN_0046b3ce
+0046b5d4	181	CRT	crt	direct call from new fn @46b68f	n/a	FUN_0046b5d4
+0046b69b	277	CRT	crt	ghidra-export	n/a	FUN_0046b69b
+0046b7b0	1825	CRT	crt	ghidra-export	n/a	FUN_0046b7b0
+0046bef1	53	CRT	crt	ghidra-export	n/a	FUN_0046bef1
+0046bf26	49	CRT	crt	ghidra-export	n/a	FUN_0046bf26
+0046bf57	56	CRT	crt	ghidra-export	n/a	FUN_0046bf57
+0046bf8f	13	CRT	crt	ghidra-export	n/a	FUN_0046bf8f
+0046bf9c	16	CRT	crt	ghidra-export	n/a	FUN_0046bf9c
+0046bfac	14	CRT	crt	ghidra-export	n/a	FUN_0046bfac
+0046bfba	145	CRT	crt	ghidra-export	n/a	FUN_0046bfba
+0046c04b	117	CRT	crt	ghidra-export	n/a	FUN_0046c04b
+0046c0c0	321	CRT	crt	ghidra-export	n/a	FUN_0046c0c0
+0046c201	67	CRT	crt	ghidra-export	n/a	FUN_0046c201
+0046c244	88	CRT	crt	ghidra-export	n/a	FUN_0046c244
+0046c29c	185	CRT	crt	ghidra-export	n/a	FUN_0046c29c
+0046c355	153	CRT	crt	ghidra-export	n/a	FUN_0046c355
+0046c3ee	436	CRT	crt	ghidra-export	n/a	FUN_0046c3ee
+0046c5a2	306	CRT	crt	ghidra-export	n/a	FUN_0046c5a2
+0046c6d4	45	CRT	crt	ghidra-export	n/a	FUN_0046c6d4
+0046c701	328	CRT	crt	ghidra-export	n/a	FUN_0046c701
+0046c849	93	CRT	crt	ghidra-export	n/a	FUN_0046c849
+0046c8a6	57	CRT	crt	ghidra-export	n/a	FUN_0046c8a6
+0046c8df	339	CRT	crt	ghidra-export	n/a	FUN_0046c8df
+0046ca32	43	CRT	crt	ghidra-export	n/a	__freebuf
+0046ca5d	368	CRT	crt	ghidra-export	n/a	FUN_0046ca5d
+0046cbcd	120	CRT	crt	ghidra-export	n/a	FUN_0046cbcd
+0046cc61	69	CRT	crt	ptr-table .data@487214	n/a	FUN_0046cc61
+0046cda1	18	CRT	crt	ptr-table .data@487220	n/a	FUN_0046cda1
+0046cdae	67	CRT	crt	ghidra-export	n/a	FUN_0046cdae
+0046ce57	304	CRT	crt	ghidra-export	n/a	FUN_0046ce57
+0046cf87	101	CRT	crt	ghidra-export	n/a	FUN_0046cf87
+0046cfec	217	CRT	crt	ghidra-export	n/a	FUN_0046cfec
+0046d0c5	76	CRT	crt	ghidra-export	n/a	FUN_0046d0c5
+0046d12a	87	CRT	crt	ghidra-export	n/a	FUN_0046d12a
+0046d181	27	CRT	crt	ghidra-export	n/a	FUN_0046d181
+0046d19c	72	CRT	crt	ghidra-export	n/a	FUN_0046d19c
+0046d1e4	43	CRT	crt	ghidra-export	n/a	FUN_0046d1e4
+0046d20f	809	CRT	crt	ghidra-export	n/a	FUN_0046d20f
+0046d538	777	CRT	crt	ghidra-export	n/a	FUN_0046d538
+0046d841	177	CRT	crt	ghidra-export	n/a	FUN_0046d841
+0046d8f2	251	CRT	crt	ghidra-export	n/a	FUN_0046d8f2
+0046d9ed	758	CRT	crt	ghidra-export	n/a	FUN_0046d9ed
+0046dce3	324	CRT	crt	ghidra-export	n/a	FUN_0046dce3
+0046de27	86	CRT	crt	ghidra-export	n/a	FUN_0046de27
+0046de7d	194	CRT	crt	ghidra-export	n/a	FUN_0046de7d
+0046df3f	87	CRT	crt	ghidra-export	n/a	FUN_0046df3f
+0046df96	69	CRT	crt	ghidra-export	n/a	FUN_0046df96
+0046dfdb	520	CRT	crt	ghidra-export	n/a	FUN_0046dfdb
+0046e1e3	292	CRT	crt	ghidra-export	n/a	FUN_0046e1e3
+0046e307	169	CRT	crt	ghidra-export	n/a	FUN_0046e307
+0046e3b0	2597	CRT	crt	ghidra-export	n/a	FUN_0046e3b0
+0046edd5	55	CRT	crt	ghidra-export	n/a	FUN_0046edd5
+0046ee0c	26	CRT	crt	ghidra-export	n/a	FUN_0046ee0c
+0046ee26	23	CRT	crt	ghidra-export	n/a	FUN_0046ee26
+0046ee3d	36	CRT	crt	ghidra-export	n/a	FUN_0046ee3d
+0046ee61	63	CRT	crt	ghidra-export	n/a	__mbsnbicoll
+0046eea0	110	CRT	crt	ghidra-export	n/a	FUN_0046eea0
+0046ef0e	83	CRT	crt	ghidra-export	n/a	FUN_0046ef0e
+0046ef61	152	CRT	crt	ghidra-export	n/a	FUN_0046ef61
+0046eff9	691	CRT	crt	ghidra-export	n/a	FUN_0046eff9
+0046f2ac	535	CRT	crt	ghidra-export	n/a	FUN_0046f2ac
+0046f4c3	136	CRT	crt	ghidra-export	n/a	FUN_0046f4c3
+0046f54b	38	CRT	crt	ghidra-export	n/a	FUN_0046f54b
+0046f571	37	CRT	crt	ghidra-export	n/a	FUN_0046f571
+0046f596	45	CRT	crt	ghidra-export	n/a	FUN_0046f596
+0046f5c3	18	CRT	crt	ghidra-export	n/a	__frnd
+0046f5d5	41	CRT	crt	ghidra-export	n/a	FUN_0046f5d5
+0046f5fe	90	CRT	crt	ghidra-export	n/a	FUN_0046f5fe
+0046f658	193	CRT	crt	ghidra-export	n/a	FUN_0046f658
+0046f719	14	CRT	crt	ghidra-export	n/a	FUN_0046f719
+0046f727	15	CRT	crt	ghidra-export	n/a	FUN_0046f727
+0046f736	35	CRT	crt	ghidra-export	n/a	FUN_0046f736
+0046f759	86	CRT	crt	ghidra-export	n/a	FUN_0046f759
+0046f7af	88	CRT	crt	ghidra auto-analysis of new code	n/a	FUN_0046f7af
+0046f810	129	CRT	crt	ghidra-export	n/a	_strcmp
+0046f894	103	CRT	crt	ghidra-export	n/a	FUN_0046f894
+0046f8fb	149	CRT	crt	ghidra-export	n/a	FUN_0046f8fb
+0046f990	119	CRT	crt	ghidra-export	n/a	FUN_0046f990
+0046fa07	122	CRT	crt	ghidra-export	n/a	FUN_0046fa07
+0046fa81	61	CRT	crt	ghidra-export	n/a	FUN_0046fa81
+0046fabe	326	CRT	crt	ghidra-export	n/a	FUN_0046fabe
+0046fc04	53	CRT	crt	ghidra-export	n/a	FUN_0046fc04
+0046fc39	22	CRT	crt	ghidra-export	n/a	FUN_0046fc39
+0046fc4f	146	CRT	crt	ghidra-export	n/a	FUN_0046fc4f
+0046fce1	137	CRT	crt	ghidra-export	n/a	FUN_0046fce1
+0046fd6a	203	CRT	crt	ghidra-export	n/a	FUN_0046fd6a
+0046fe35	73	CRT	crt	ghidra-export	n/a	FUN_0046fe35
+0046fe7e	86	CRT	crt	ghidra-export	n/a	FUN_0046fe7e
+0046fed4	140	CRT	crt	ghidra-export	n/a	FUN_0046fed4
+0046ff60	27	CRT	crt	ghidra-export	n/a	FUN_0046ff60
+0046ff7b	12	CRT	crt	ghidra-export	n/a	FUN_0046ff7b
+0046ff87	27	CRT	crt	ghidra-export	n/a	FUN_0046ff87
+0046ffa2	141	CRT	crt	ghidra-export	n/a	FUN_0046ffa2
+0047002f	364	CRT	crt	ghidra-export	n/a	FUN_0047002f
+0047019b	22	CRT	crt	ghidra-export	n/a	FUN_0047019b
+004701b1	22	CRT	crt	ghidra-export	n/a	FUN_004701b1
+004701c7	45	CRT	crt	ghidra-export	n/a	FUN_004701c7
+004701f4	45	CRT	crt	ghidra-export	n/a	FUN_004701f4
+00470230	7	CRT	crt	ghidra-export	n/a	FUN_00470230
+00470240	224	CRT	crt	ghidra-export	n/a	FUN_00470240
+00470320	119	CRT	crt	ghidra-export	n/a	FUN_00470320
+00470397	100	CRT	crt	ghidra-export	n/a	FUN_00470397
+004703fb	182	CRT	crt	ghidra-export	n/a	FUN_004703fb
+004704b1	9	CRT	crt	ghidra-export	n/a	FUN_004704b1
+004704ba	70	CRT	crt	ghidra-export	n/a	FUN_004704ba
+00470500	17	CRT	crt	static-init table (__xc_a..__xc_z) .data@47b088	n/a	FUN_00470500
+00470511	13	CRT	crt	static-init table (__xc_a..__xc_z) .data@47b0a0	n/a	FUN_00470511
+0047051e	28	CRT	crt	ghidra-export	n/a	FUN_0047051e
+0047053a	28	CRT	crt	ghidra-export	n/a	FUN_0047053a
+00470556	24	CRT	crt	ghidra-export	n/a	FUN_00470556
+0047056e	23	CRT	crt	ghidra-export	n/a	FUN_0047056e
+00470585	208	CRT	crt	ghidra-export	n/a	FUN_00470585
+00470655	68	CRT	crt	ghidra-export	n/a	FUN_00470655
+00470699	38	CRT	crt	ghidra-export	n/a	FUN_00470699
+004706bf	104	CRT	crt	ghidra-export	n/a	FUN_004706bf
+00470730	104	CRT	crt	ghidra-export	n/a	__aulldiv
+004707a0	117	CRT	crt	ghidra-export	n/a	__aullrem
+00470815	1185	CRT	crt	ghidra-export	n/a	FUN_00470815
+00470ce6	318	CRT	crt	ghidra-export	n/a	FUN_00470ce6
+00470e2f	17	CRT	crt	ghidra-export	n/a	FUN_00470e2f
+00470e40	49	CRT	crt	ghidra-export	n/a	FUN_00470e40
+00470e71	409	CRT	crt	ghidra-export	n/a	FUN_00470e71
+0047100a	74	CRT	crt	ghidra-export	n/a	FUN_0047100a
+00471054	51	CRT	crt	ghidra-export	n/a	FUN_00471054
+00471087	41	CRT	crt	ghidra-export	n/a	FUN_00471087
+004710b0	389	CRT	crt	ghidra-export	n/a	FUN_004710b0
+00471235	28	CRT	crt	ghidra-export	n/a	FUN_00471235
+00471251	23	CRT	crt	ghidra-export	n/a	FUN_00471251
+00471268	520	CRT	crt	ghidra-export	n/a	FUN_00471268
+00471470	137	CRT	crt	ghidra-export	n/a	FUN_00471470
+00471500	254	CRT	crt	ghidra-export	n/a	_strncpy
+004715fe	146	CRT	crt	ghidra-export	n/a	FUN_004715fe
+00471690	200	CRT	crt	ghidra-export	n/a	FUN_00471690
+00471758	110	CRT	crt	ghidra-export	n/a	FUN_00471758
+004717c6	597	CRT	crt	ghidra-export	n/a	FUN_004717c6
+00471a43	43	CRT	crt	ghidra-export	n/a	FUN_00471a43
+00471a6e	391	CRT	crt	ghidra-export	n/a	FUN_00471a6e
+00471bf5	88	CRT	crt	ghidra-export	n/a	FUN_00471bf5
+00471c4d	103	CRT	crt	ghidra-export	n/a	FUN_00471c4d
+00471cb4	3	CRT	crt	ghidra-export	n/a	FUN_00471cb4
+00471cb7	511	CRT	crt	ghidra-export	n/a	FUN_00471cb7
+00471edb	33	CRT	crt	ghidra-export	n/a	FUN_00471edb
+00471efc	94	CRT	crt	ghidra-export	n/a	___add_12
+00471f5a	46	CRT	crt	ghidra-export	n/a	FUN_00471f5a
+00471f88	45	CRT	crt	ghidra-export	n/a	FUN_00471f88
+00471fb5	199	CRT	crt	ghidra-export	n/a	FUN_00471fb5
+0047207c	659	CRT	crt	ghidra-export	n/a	FUN_0047207c
+0047230f	301	CRT	crt	ghidra-export	n/a	FUN_0047230f
+0047243c	69	CRT	crt	ghidra-export	n/a	FUN_0047243c
+00472481	544	CRT	crt	ghidra-export	n/a	FUN_00472481
+004726a1	124	CRT	crt	ghidra-export	n/a	FUN_004726a1
+0047271d	204	CRT	crt	ghidra-export	n/a	FUN_0047271d
+004727e9	115	CRT	crt	ghidra-export	n/a	FUN_004727e9
+0047285c	43	CRT	crt	ghidra-export	n/a	FUN_0047285c
+00472890	6	CRT	crt	ghidra-export	n/a	RtlUnwind
+004728a0	22	3DGE	code	direct call from new fn @463699; direct call from new fn @4636a5; direct call from new fn @463864; direct call from new fn @463870	yes	FUN_004728a0
+004728c0	183	3DGE	code	direct call from new fn @463756; direct call from new fn @4639ca; direct call from new fn @463bbf; direct call from new fn @463cf6	yes	FUN_004728c0
+00472980	321	3DGE	code	ghidra-export	yes	FUN_00472980
+00472ad0	99	3DGE	code	ghidra-export	yes	FUN_00472ad0
+00472b40	85	3DGE	code	ghidra-export	yes	FUN_00472b40
+00472ba0	89	3DGE	code	ghidra-export	yes	FUN_00472ba0
+00472c00	65	3DGE	code	ghidra-export	yes	FUN_00472c00
+00472c50	69	3DGE	code	ghidra-export	yes	FUN_00472c50
+00472ca0	312	3DGE	code	ghidra-export	yes	FUN_00472ca0
+00472de0	241	3DGE	code	ghidra-export	yes	FUN_00472de0
+00472ee0	102	3DGE	code	ghidra-export	yes	FUN_00472ee0
+00472f50	46	3DGE	code	direct call from new fn @46394a	yes	FUN_00472f50
+00472f80	428	3DGE	code	ghidra-export	yes	FUN_00472f80
+00473130	45	CRT	crt	ghidra-export	n/a	FUN_00473130
+0047315d	92	CRT	crt	ghidra-export	n/a	FUN_0047315d
+004731c0	173	CRT	crt	ghidra-export	n/a	FUN_004731c0
+00473270	140	CRT	crt	ghidra-export	n/a	__strcmpi
+00473300	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473300
+00473308	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473308
+00473316	10	compiler EH	eh-handler	push imm32 @401052	n/a	FUN_00473316
+00473320	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473320
+00473328	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473328
+00473336	10	compiler EH	eh-handler	push imm32 @4010b2	n/a	FUN_00473336
+00473340	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473340
+00473348	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473348
+00473356	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473356
+00473361	10	compiler EH	eh-handler	push imm32 @401112	n/a	FUN_00473361
+0047336b	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047336b
+00473376	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473376
+00473381	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473381
+0047338c	10	compiler EH	eh-handler	push imm32 @4011b2	n/a	FUN_0047338c
+00473396	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473396
+0047339e	8	compiler EH	unwind	ghidra-export	n/a	Unwind@0047339e
+004733a6	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004733a6
+004733ae	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004733ae
+004733b9	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004733b9
+004733c1	10	compiler EH	eh-handler	push imm32 @401582	n/a	FUN_004733c1
+004733cb	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004733cb
+004733d3	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004733d3
+004733db	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004733db
+004733e3	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004733e3
+004733eb	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004733eb
+004733f3	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004733f3
+004733fb	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004733fb
+00473403	10	compiler EH	eh-handler	push imm32 @4018a8	n/a	FUN_00473403
+00473410	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473410
+0047341b	10	compiler EH	eh-handler	push imm32 @401d72	n/a	FUN_0047341b
+00473425	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473425
+00473430	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473430
+0047343b	10	compiler EH	eh-handler	push imm32 @401e92	n/a	FUN_0047343b
+00473445	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473445
+00473450	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473450
+0047345b	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047345b
+00473466	10	compiler EH	eh-handler	push imm32 @401fa2	n/a	FUN_00473466
+00473470	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473470
+00473478	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473478
+00473480	10	compiler EH	eh-handler	push imm32 @4022d2	n/a	FUN_00473480
+0047348a	8	compiler EH	unwind	ghidra-export	n/a	Unwind@0047348a
+00473492	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473492
+004734a0	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004734a0
+004734ae	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004734ae
+004734bc	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004734bc
+004734ca	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004734ca
+004734d8	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004734d8
+004734e6	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004734e6
+004734f4	10	compiler EH	eh-handler	push imm32 @4024d2	n/a	FUN_004734f4
+004734fe	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004734fe
+00473506	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473506
+00473514	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473514
+00473522	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473522
+00473530	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473530
+0047353e	14	compiler EH	unwind	ghidra-export	n/a	Unwind@0047353e
+0047354c	14	compiler EH	unwind	ghidra-export	n/a	Unwind@0047354c
+0047355a	14	compiler EH	unwind	ghidra-export	n/a	Unwind@0047355a
+00473568	10	compiler EH	eh-handler	push imm32 @4025b2	n/a	FUN_00473568
+00473572	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473572
+0047357a	10	compiler EH	eh-handler	push imm32 @402662	n/a	FUN_0047357a
+00473584	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473584
+0047358c	8	compiler EH	unwind	ghidra-export	n/a	Unwind@0047358c
+00473594	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473594
+0047359c	8	compiler EH	unwind	ghidra-export	n/a	Unwind@0047359c
+004735a4	10	compiler EH	eh-handler	push imm32 @4026e2	n/a	FUN_004735a4
+004735ae	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004735ae
+004735b6	27	compiler EH	unwind	ghidra-export	n/a	Unwind@004735b6
+004735d1	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004735d1
+004735df	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004735df
+004735ed	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004735ed
+004735fb	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004735fb
+00473609	24	compiler EH	unwind	ghidra-export	n/a	Unwind@00473609
+00473621	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473621
+0047362f	14	compiler EH	unwind	ghidra-export	n/a	Unwind@0047362f
+0047363d	14	compiler EH	unwind	ghidra-export	n/a	Unwind@0047363d
+0047364b	10	compiler EH	eh-handler	push imm32 @4029a2	n/a	FUN_0047364b
+00473655	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473655
+0047365d	27	compiler EH	unwind	ghidra-export	n/a	Unwind@0047365d
+00473678	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473678
+00473686	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473686
+00473694	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473694
+004736a2	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004736a2
+004736b0	24	compiler EH	unwind	ghidra-export	n/a	Unwind@004736b0
+004736c8	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004736c8
+004736d6	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004736d6
+004736e4	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004736e4
+004736f2	10	compiler EH	eh-handler	push imm32 @402a72	n/a	FUN_004736f2
+004736fc	10	compiler EH	unwind	ghidra-export	n/a	Unwind@004736fc
+00473706	10	compiler EH	unwind	ghidra-export	n/a	Unwind@00473706
+00473710	10	compiler EH	unwind	ghidra-export	n/a	Unwind@00473710
+0047371a	8	compiler EH	unwind	ghidra-export	n/a	Unwind@0047371a
+00473722	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473722
+0047372a	10	compiler EH	eh-handler	push imm32 @402b2e	n/a	FUN_0047372a
+00473734	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473734
+0047373c	8	compiler EH	unwind	ghidra-export	n/a	Unwind@0047373c
+00473744	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473744
+0047374c	10	compiler EH	eh-handler	push imm32 @402d82	n/a	FUN_0047374c
+00473756	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473756
+00473761	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473761
+0047376c	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047376c
+00473777	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473777
+00473782	22	compiler EH	unwind	ghidra-export	n/a	Unwind@00473782
+00473798	22	compiler EH	unwind	ghidra-export	n/a	Unwind@00473798
+004737ae	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004737ae
+004737b9	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004737b9
+004737c4	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004737c4
+004737cf	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004737cf
+004737da	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004737da
+004737e5	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004737e5
+004737f0	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004737f0
+004737fb	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004737fb
+00473806	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473806
+00473811	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473811
+0047381c	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047381c
+00473827	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473827
+00473832	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473832
+0047383d	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047383d
+00473848	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473848
+00473853	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473853
+0047385e	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047385e
+00473869	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473869
+00473874	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473874
+0047387f	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047387f
+0047388a	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047388a
+00473895	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473895
+004738a0	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004738a0
+004738ab	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004738ab
+004738b6	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004738b6
+004738c1	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004738c1
+004738cc	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004738cc
+004738d7	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004738d7
+004738e2	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004738e2
+004738ea	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004738ea
+004738f5	10	compiler EH	eh-handler	push imm32 @402f28	n/a	FUN_004738f5
+004738ff	10	compiler EH	eh-handler	push imm32 @4048fc	n/a	FUN_004738ff
+00473909	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473909
+00473914	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473914
+0047391f	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047391f
+0047392a	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047392a
+00473935	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473935
+00473940	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473940
+0047394b	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047394b
+00473956	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473956
+00473961	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473961
+0047396c	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047396c
+00473977	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473977
+00473982	10	compiler EH	eh-handler	push imm32 @404932	n/a	FUN_00473982
+0047398c	8	compiler EH	unwind	ghidra-export	n/a	Unwind@0047398c
+00473994	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473994
+0047399c	8	compiler EH	unwind	ghidra-export	n/a	Unwind@0047399c
+004739a4	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004739a4
+004739ac	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004739ac
+004739b4	10	compiler EH	eh-handler	push imm32 @405612	n/a	FUN_004739b4
+004739be	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004739be
+004739c6	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004739c6
+004739ce	10	compiler EH	eh-handler	push imm32 @405e12	n/a	FUN_004739ce
+004739d8	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004739d8
+004739e0	10	compiler EH	eh-handler	push imm32 @408182	n/a	FUN_004739e0
+004739ea	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004739ea
+004739f5	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004739f5
+004739fd	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004739fd
+00473a08	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473a08
+00473a13	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473a13
+00473a1e	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473a1e
+00473a29	10	compiler EH	eh-handler	push imm32 @408702	n/a	FUN_00473a29
+00473a33	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473a33
+00473a3e	10	compiler EH	eh-handler	push imm32 @408d22	n/a	FUN_00473a3e
+00473a48	22	compiler EH	unwind	ghidra-export	n/a	Unwind@00473a48
+00473a5e	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473a5e
+00473a69	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473a69
+00473a74	22	compiler EH	unwind	ghidra-export	n/a	Unwind@00473a74
+00473a8a	10	compiler EH	eh-handler	push imm32 @408e32	n/a	FUN_00473a8a
+00473aa0	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473aa0
+00473aa8	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473aa8
+00473ab3	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473ab3
+00473abe	10	compiler EH	eh-handler	push imm32 @4093d2	n/a	FUN_00473abe
+00473ad0	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473ad0
+00473ad8	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473ad8
+00473ae3	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473ae3
+00473aee	10	compiler EH	eh-handler	push imm32 @409422	n/a	FUN_00473aee
+00473b00	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473b00
+00473b0b	10	compiler EH	eh-handler	push imm32 @40ba52	n/a	FUN_00473b0b
+00473b15	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473b15
+00473b20	10	compiler EH	eh-handler	push imm32 @40bb78	n/a	FUN_00473b20
+00473b2a	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473b2a
+00473b35	10	compiler EH	eh-handler	push imm32 @40bc98	n/a	FUN_00473b35
+00473b3f	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473b3f
+00473b4a	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473b4a
+00473b55	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473b55
+00473b60	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473b60
+00473b6b	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473b6b
+00473b76	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473b76
+00473b81	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473b81
+00473b8c	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473b8c
+00473b97	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473b97
+00473ba2	10	compiler EH	eh-handler	push imm32 @40bdc2	n/a	FUN_00473ba2
+00473bac	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473bac
+00473bb7	10	compiler EH	eh-handler	push imm32 @40c678	n/a	FUN_00473bb7
+00473bc1	23	compiler EH	unwind	ghidra-export	n/a	Unwind@00473bc1
+00473bd8	19	compiler EH	unwind	ghidra-export	n/a	Unwind@00473bd8
+00473beb	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473beb
+00473bf3	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473bf3
+00473bfb	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473bfb
+00473c03	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473c03
+00473c0b	10	compiler EH	eh-handler	push imm32 @40c952	n/a	FUN_00473c0b
+00473c15	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473c15
+00473c1d	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473c1d
+00473c25	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473c25
+00473c2d	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473c2d
+00473c35	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473c35
+00473c3d	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473c3d
+00473c45	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473c45
+00473c4d	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473c4d
+00473c55	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473c55
+00473c5d	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473c5d
+00473c65	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473c65
+00473c6d	10	compiler EH	eh-handler	push imm32 @40cf02	n/a	FUN_00473c6d
+00473c77	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473c77
+00473c7f	23	compiler EH	unwind	ghidra-export	n/a	Unwind@00473c7f
+00473c96	19	compiler EH	unwind	ghidra-export	n/a	Unwind@00473c96
+00473ca9	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473ca9
+00473cb1	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473cb1
+00473cb9	10	compiler EH	eh-handler	push imm32 @40d182	n/a	FUN_00473cb9
+00473cc3	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473cc3
+00473cce	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473cce
+00473cd9	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473cd9
+00473ce4	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473ce4
+00473cef	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473cef
+00473cfa	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473cfa
+00473d05	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473d05
+00473d10	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473d10
+00473d18	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473d18
+00473d23	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473d23
+00473d2e	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473d2e
+00473d39	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473d39
+00473d44	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473d44
+00473d4f	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473d4f
+00473d5a	10	compiler EH	eh-handler	push imm32 @40d6f2	n/a	FUN_00473d5a
+00473d64	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473d64
+00473d6c	24	compiler EH	unwind	ghidra-export	n/a	Unwind@00473d6c
+00473d84	24	compiler EH	unwind	ghidra-export	n/a	Unwind@00473d84
+00473d9c	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473d9c
+00473daa	10	compiler EH	eh-handler	push imm32 @40da32	n/a	FUN_00473daa
+00473db4	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473db4
+00473dbc	24	compiler EH	unwind	ghidra-export	n/a	Unwind@00473dbc
+00473dd4	24	compiler EH	unwind	ghidra-export	n/a	Unwind@00473dd4
+00473dec	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473dec
+00473dfa	24	compiler EH	unwind	ghidra-export	n/a	Unwind@00473dfa
+00473e12	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473e12
+00473e20	10	compiler EH	eh-handler	push imm32 @40db22	n/a	FUN_00473e20
+00473e2a	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473e2a
+00473e32	24	compiler EH	unwind	ghidra-export	n/a	Unwind@00473e32
+00473e4a	24	compiler EH	unwind	ghidra-export	n/a	Unwind@00473e4a
+00473e62	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473e62
+00473e70	24	compiler EH	unwind	ghidra-export	n/a	Unwind@00473e70
+00473e88	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00473e88
+00473e96	10	compiler EH	eh-handler	push imm32 @40dbf2	n/a	FUN_00473e96
+00473ea0	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473ea0
+00473ea8	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473ea8
+00473eb0	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473eb0
+00473ebb	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473ebb
+00473ec6	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473ec6
+00473ed1	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473ed1
+00473ed9	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473ed9
+00473ee1	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473ee1
+00473ee9	10	compiler EH	eh-handler	push imm32 @40dd82	n/a	FUN_00473ee9
+00473ef3	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473ef3
+00473efe	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473efe
+00473f09	10	compiler EH	eh-handler	push imm32 @40e322	n/a	FUN_00473f09
+00473f13	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473f13
+00473f1e	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473f1e
+00473f29	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473f29
+00473f34	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473f34
+00473f3f	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473f3f
+00473f4a	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473f4a
+00473f55	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473f55
+00473f60	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473f60
+00473f6b	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473f6b
+00473f76	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473f76
+00473f81	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473f81
+00473f8c	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473f8c
+00473f97	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00473f97
+00473f9f	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473f9f
+00473faa	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473faa
+00473fb5	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473fb5
+00473fc0	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473fc0
+00473fcb	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473fcb
+00473fd6	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473fd6
+00473fe1	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473fe1
+00473fec	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473fec
+00473ff7	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00473ff7
+00474002	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474002
+0047400d	10	compiler EH	eh-handler	push imm32 @40e732	n/a	FUN_0047400d
+00474017	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474017
+00474022	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474022
+0047402d	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047402d
+00474038	10	compiler EH	eh-handler	push imm32 @40f972	n/a	FUN_00474038
+00474042	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474042
+0047404d	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047404d
+00474058	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474058
+00474063	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474063
+0047406e	10	compiler EH	eh-handler	push imm32 @40fce2	n/a	FUN_0047406e
+00474078	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474078
+00474080	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474080
+00474088	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474088
+00474090	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474090
+00474098	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474098
+004740a0	10	compiler EH	eh-handler	push imm32 @4101b8	n/a	FUN_004740a0
+004740aa	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004740aa
+004740b2	19	compiler EH	unwind	ghidra-export	n/a	Unwind@004740b2
+004740c5	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004740c5
+004740cd	10	compiler EH	eh-handler	push imm32 @410832	n/a	FUN_004740cd
+004740d7	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004740d7
+004740df	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004740df
+004740e7	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004740e7
+004740ef	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004740ef
+004740fa	10	compiler EH	eh-handler	push imm32 @410e32	n/a	FUN_004740fa
+00474104	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474104
+0047410c	10	compiler EH	eh-handler	push imm32 @411902	n/a	FUN_0047410c
+00474116	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474116
+00474121	10	compiler EH	eh-handler	push imm32 @411cf2	n/a	FUN_00474121
+0047412b	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047412b
+00474136	10	compiler EH	eh-handler	push imm32 @411f52	n/a	FUN_00474136
+00474140	19	compiler EH	unwind	ghidra-export	n/a	Unwind@00474140
+00474153	10	compiler EH	eh-handler	push imm32 @4122f2	n/a	FUN_00474153
+0047415d	8	compiler EH	unwind	ghidra-export	n/a	Unwind@0047415d
+00474165	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474165
+0047416d	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047416d
+00474178	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474178
+00474183	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474183
+0047418e	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047418e
+00474199	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474199
+004741a4	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004741a4
+004741af	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004741af
+004741ba	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004741ba
+004741c2	10	compiler EH	eh-handler	push imm32 @4130c8	n/a	FUN_004741c2
+004741cc	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004741cc
+004741d4	10	compiler EH	eh-handler	push imm32 @415a82	n/a	FUN_004741d4
+004741de	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004741de
+004741e9	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004741e9
+004741f4	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004741f4
+004741ff	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004741ff
+0047420a	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047420a
+00474215	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474215
+00474220	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474220
+0047422b	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047422b
+00474236	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474236
+00474241	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474241
+0047424c	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047424c
+00474257	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474257
+00474262	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474262
+0047426d	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047426d
+00474278	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474278
+00474283	10	compiler EH	eh-handler	push imm32 @415dfc	n/a	FUN_00474283
+0047428d	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047428d
+00474298	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474298
+004742a3	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004742a3
+004742ae	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004742ae
+004742b9	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004742b9
+004742c4	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004742c4
+004742cf	10	compiler EH	unwind	ghidra-export	n/a	Unwind@004742cf
+004742d9	10	compiler EH	unwind	ghidra-export	n/a	Unwind@004742d9
+004742e3	10	compiler EH	unwind	ghidra-export	n/a	Unwind@004742e3
+004742ed	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004742ed
+004742f8	10	compiler EH	eh-handler	push imm32 @416762	n/a	FUN_004742f8
+00474302	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474302
+0047430d	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047430d
+00474318	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474318
+00474323	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474323
+0047432e	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047432e
+00474339	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474339
+00474341	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474341
+00474349	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474349
+00474354	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474354
+0047435f	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047435f
+0047436a	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047436a
+00474375	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474375
+00474380	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474380
+0047438b	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047438b
+00474396	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474396
+004743a1	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004743a1
+004743ac	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004743ac
+004743b7	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004743b7
+004743c2	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004743c2
+004743cd	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004743cd
+004743d8	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004743d8
+004743e3	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004743e3
+004743ee	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004743ee
+004743f9	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004743f9
+00474404	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474404
+0047440f	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047440f
+0047441a	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047441a
+00474425	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474425
+00474430	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474430
+0047443b	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047443b
+00474446	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474446
+00474451	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474451
+0047445c	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047445c
+00474467	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474467
+00474472	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474472
+0047447d	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047447d
+00474488	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474488
+00474493	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474493
+0047449e	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047449e
+004744a9	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004744a9
+004744b4	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004744b4
+004744bf	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004744bf
+004744ca	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004744ca
+004744d5	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004744d5
+004744dd	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004744dd
+004744e8	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004744e8
+004744f3	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004744f3
+004744fe	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004744fe
+00474506	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474506
+00474511	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474511
+0047451c	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047451c
+00474527	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474527
+00474532	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474532
+0047453d	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047453d
+00474548	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474548
+00474553	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474553
+0047455e	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047455e
+00474569	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474569
+00474574	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474574
+0047457f	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047457f
+0047458a	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047458a
+00474595	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474595
+004745a0	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004745a0
+004745ab	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004745ab
+004745b6	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004745b6
+004745c1	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004745c1
+004745cc	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004745cc
+004745d7	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004745d7
+004745e2	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004745e2
+004745ed	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004745ed
+004745f8	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004745f8
+00474603	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474603
+0047460e	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047460e
+00474619	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474619
+00474624	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474624
+0047462f	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047462f
+0047463a	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047463a
+00474645	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474645
+00474650	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474650
+0047465b	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047465b
+00474666	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474666
+00474671	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474671
+0047467c	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047467c
+00474687	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474687
+00474692	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474692
+0047469d	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047469d
+004746a8	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004746a8
+004746b3	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004746b3
+004746be	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004746be
+004746c9	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004746c9
+004746d4	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004746d4
+004746df	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004746df
+004746ea	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004746ea
+004746f5	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004746f5
+00474700	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474700
+0047470b	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047470b
+00474716	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474716
+00474721	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474721
+0047472c	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047472c
+00474737	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474737
+00474742	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474742
+0047474d	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047474d
+00474758	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474758
+00474763	10	compiler EH	eh-handler	push imm32 @417acb	n/a	FUN_00474763
+00474770	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474770
+0047477b	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047477b
+00474786	10	compiler EH	eh-handler	push imm32 @421132	n/a	FUN_00474786
+00474790	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474790
+0047479b	8	compiler EH	unwind	ghidra-export	n/a	Unwind@0047479b
+004747a3	10	compiler EH	eh-handler	push imm32 @421262	n/a	FUN_004747a3
+004747ad	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004747ad
+004747b8	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004747b8
+004747c0	10	compiler EH	eh-handler	push imm32 @421512	n/a	FUN_004747c0
+004747ca	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004747ca
+004747d2	10	compiler EH	eh-handler	push imm32 @421812	n/a	FUN_004747d2
+004747dc	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004747dc
+004747e4	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004747e4
+004747ef	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004747ef
+004747fa	10	compiler EH	eh-handler	push imm32 @421c12	n/a	FUN_004747fa
+00474804	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474804
+0047480c	10	compiler EH	eh-handler	push imm32 @421d72	n/a	FUN_0047480c
+00474816	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474816
+0047481e	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047481e
+00474829	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474829
+00474834	10	compiler EH	eh-handler	push imm32 @421e22	n/a	FUN_00474834
+0047483e	8	compiler EH	unwind	ghidra-export	n/a	Unwind@0047483e
+00474846	10	compiler EH	eh-handler	push imm32 @421f92	n/a	FUN_00474846
+00474850	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474850
+00474858	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474858
+00474863	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474863
+0047486e	10	compiler EH	eh-handler	push imm32 @422062	n/a	FUN_0047486e
+00474878	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474878
+00474880	10	compiler EH	eh-handler	push imm32 @422212	n/a	FUN_00474880
+0047488a	8	compiler EH	unwind	ghidra-export	n/a	Unwind@0047488a
+00474892	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474892
+0047489d	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047489d
+004748a8	10	compiler EH	eh-handler	push imm32 @4222c2	n/a	FUN_004748a8
+004748b2	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004748b2
+004748ba	10	compiler EH	eh-handler	push imm32 @422472	n/a	FUN_004748ba
+004748c4	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004748c4
+004748cc	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004748cc
+004748d7	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004748d7
+004748e2	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004748e2
+004748ed	8	compiler EH	unwind	ghidra-export	n/a	Unwind@004748ed
+004748f5	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004748f5
+00474900	10	compiler EH	eh-handler	push imm32 @422522	n/a	FUN_00474900
+0047490a	8	compiler EH	unwind	ghidra-export	n/a	Unwind@0047490a
+00474912	10	compiler EH	eh-handler	push imm32 @422932	n/a	FUN_00474912
+0047491c	8	compiler EH	unwind	ghidra-export	n/a	Unwind@0047491c
+00474924	10	compiler EH	eh-handler	push imm32 @422a22	n/a	FUN_00474924
+0047492e	8	compiler EH	unwind	ghidra-export	n/a	Unwind@0047492e
+00474936	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474936
+00474941	10	compiler EH	eh-handler	push imm32 @422af2	n/a	FUN_00474941
+0047494b	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047494b
+00474956	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474956
+00474961	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474961
+0047496c	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047496c
+00474977	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474977
+00474982	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474982
+0047498d	11	compiler EH	unwind	ghidra-export	n/a	Unwind@0047498d
+00474998	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00474998
+004749a6	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004749a6
+004749b4	14	compiler EH	unwind	ghidra-export	n/a	Unwind@004749b4
+004749c2	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004749c2
+004749cd	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004749cd
+004749d8	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004749d8
+004749e3	10	compiler EH	eh-handler	push imm32 @422e78	n/a	FUN_004749e3
+004749f0	11	compiler EH	unwind	ghidra-export	n/a	Unwind@004749f0
+004749fb	10	compiler EH	eh-handler	push imm32 @424c42	n/a	FUN_004749fb
+00474a10	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474a10
+00474a18	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474a18
+00474a23	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474a23
+00474a2e	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474a2e
+00474a39	10	compiler EH	eh-handler	push imm32 @424e72	n/a	FUN_00474a39
+00474a43	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474a43
+00474a4b	10	compiler EH	eh-handler	push imm32 @425072	n/a	FUN_00474a4b
+00474a55	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474a55
+00474a5d	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474a5d
+00474a65	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474a65
+00474a6d	10	compiler EH	eh-handler	push imm32 @425138	n/a	FUN_00474a6d
+00474a77	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474a77
+00474a7f	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474a7f
+00474a87	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474a87
+00474a8f	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474a8f
+00474a97	10	compiler EH	eh-handler	push imm32 @4252a8	n/a	FUN_00474a97
+00474aa1	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474aa1
+00474aa9	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474aa9
+00474ab4	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474ab4
+00474abf	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474abf
+00474aca	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474aca
+00474ad5	10	compiler EH	eh-handler	push imm32 @425432	n/a	FUN_00474ad5
+00474adf	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474adf
+00474ae7	10	compiler EH	eh-handler	push imm32 @425742	n/a	FUN_00474ae7
+00474af1	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474af1
+00474af9	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474af9
+00474b01	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474b01
+00474b09	10	compiler EH	eh-handler	push imm32 @42585e	n/a	FUN_00474b09
+00474b13	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474b13
+00474b1b	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474b1b
+00474b23	10	compiler EH	eh-handler	push imm32 @425a02	n/a	FUN_00474b23
+00474b2d	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474b2d
+00474b35	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474b35
+00474b40	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474b40
+00474b4b	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474b4b
+00474b56	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474b56
+00474b61	10	compiler EH	eh-handler	push imm32 @425c32	n/a	FUN_00474b61
+00474b6b	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474b6b
+00474b73	10	compiler EH	eh-handler	push imm32 @425f62	n/a	FUN_00474b73
+00474b7d	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474b7d
+00474b85	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474b85
+00474b8d	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474b8d
+00474b95	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474b95
+00474b9d	10	compiler EH	eh-handler	push imm32 @426078	n/a	FUN_00474b9d
+00474ba7	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474ba7
+00474baf	10	compiler EH	eh-handler	push imm32 @426292	n/a	FUN_00474baf
+00474bb9	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474bb9
+00474bc1	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474bc1
+00474bcc	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474bcc
+00474bd7	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474bd7
+00474be2	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474be2
+00474bed	10	compiler EH	eh-handler	push imm32 @426482	n/a	FUN_00474bed
+00474bf7	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474bf7
+00474bff	10	compiler EH	eh-handler	push imm32 @426752	n/a	FUN_00474bff
+00474c09	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474c09
+00474c11	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474c11
+00474c19	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474c19
+00474c21	10	compiler EH	eh-handler	push imm32 @426858	n/a	FUN_00474c21
+00474c2b	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474c2b
+00474c33	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474c33
+00474c3e	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474c3e
+00474c49	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474c49
+00474c54	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474c54
+00474c5f	10	compiler EH	eh-handler	push imm32 @426af2	n/a	FUN_00474c5f
+00474c69	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474c69
+00474c71	10	compiler EH	eh-handler	push imm32 @426e22	n/a	FUN_00474c71
+00474c7b	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474c7b
+00474c83	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474c83
+00474c8b	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474c8b
+00474c93	10	compiler EH	eh-handler	push imm32 @426f32	n/a	FUN_00474c93
+00474c9d	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474c9d
+00474ca5	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474ca5
+00474cad	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474cad
+00474cb5	10	compiler EH	eh-handler	push imm32 @4270d2	n/a	FUN_00474cb5
+00474cbf	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474cbf
+00474cc7	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474cc7
+00474cd2	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474cd2
+00474cdd	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474cdd
+00474ce8	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474ce8
+00474cf3	10	compiler EH	eh-handler	push imm32 @427362	n/a	FUN_00474cf3
+00474cfd	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474cfd
+00474d05	10	compiler EH	eh-handler	push imm32 @427682	n/a	FUN_00474d05
+00474d0f	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474d0f
+00474d17	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474d17
+00474d1f	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474d1f
+00474d27	10	compiler EH	eh-handler	push imm32 @427828	n/a	FUN_00474d27
+00474d40	25	compiler EH	unwind	ghidra-export	n/a	Unwind@00474d40
+00474d59	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00474d59
+00474d67	10	compiler EH	eh-handler	push imm32 @428672	n/a	FUN_00474d67
+00474d71	25	compiler EH	unwind	ghidra-export	n/a	Unwind@00474d71
+00474d8a	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00474d8a
+00474d98	10	compiler EH	eh-handler	push imm32 @428702	n/a	FUN_00474d98
+00474da2	25	compiler EH	unwind	ghidra-export	n/a	Unwind@00474da2
+00474dbb	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00474dbb
+00474dc9	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474dc9
+00474dd4	10	compiler EH	eh-handler	push imm32 @428892	n/a	FUN_00474dd4
+00474dde	25	compiler EH	unwind	ghidra-export	n/a	Unwind@00474dde
+00474df7	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00474df7
+00474e05	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474e05
+00474e10	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474e10
+00474e1b	10	compiler EH	eh-handler	push imm32 @428972	n/a	FUN_00474e1b
+00474e25	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474e25
+00474e30	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474e30
+00474e3b	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474e3b
+00474e46	10	compiler EH	eh-handler	push imm32 @428ab8	n/a	FUN_00474e46
+00474e50	25	compiler EH	unwind	ghidra-export	n/a	Unwind@00474e50
+00474e69	14	compiler EH	unwind	ghidra-export	n/a	Unwind@00474e69
+00474e77	10	compiler EH	eh-handler	push imm32 @428d42	n/a	FUN_00474e77
+00474e81	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474e81
+00474e89	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474e89
+00474e91	10	compiler EH	eh-handler	push imm32 @428de8	n/a	FUN_00474e91
+00474e9c	26	compiler EH	unwind	ghidra-export	n/a	Unwind@00474e9c
+00474eb6	10	compiler EH	eh-handler	mov imm32 (method ptr) @465463	n/a	FUN_00474eb6
+00474ec0	26	compiler EH	unwind	ghidra-export	n/a	Unwind@00474ec0
+00474eda	10	compiler EH	eh-handler	mov imm32 (method ptr) @465502	n/a	FUN_00474eda
+00474ee4	10	compiler EH	unwind	ghidra-export	n/a	Unwind@00474ee4
+00474eee	10	compiler EH	eh-handler	mov imm32 (method ptr) @4656e9	n/a	FUN_00474eee
+00474ef8	26	compiler EH	unwind	ghidra-export	n/a	Unwind@00474ef8
+00474f12	10	compiler EH	unwind	ghidra-export	n/a	Unwind@00474f12
+00474f1c	10	compiler EH	eh-handler	mov imm32 (method ptr) @46590f	n/a	FUN_00474f1c
+00474f28	26	compiler EH	unwind	ghidra-export	n/a	Unwind@00474f28
+00474f42	10	compiler EH	unwind	ghidra-export	n/a	Unwind@00474f42
+00474f4c	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474f4c
+00474f57	10	compiler EH	eh-handler	mov imm32 (method ptr) @4659d0	n/a	FUN_00474f57
+00474f64	8	compiler EH	unwind	ghidra-export	n/a	Unwind@00474f64
+00474f6c	10	compiler EH	eh-handler	mov imm32 (method ptr) @465be6	n/a	FUN_00474f6c
+00474f78	26	compiler EH	unwind	ghidra-export	n/a	Unwind@00474f78
+00474f92	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474f92
+00474f9d	10	compiler EH	eh-handler	mov imm32 (method ptr) @465f36	n/a	FUN_00474f9d
+00474fa8	11	compiler EH	unwind	ghidra-export	n/a	Unwind@00474fa8
+00474fb3	10	compiler EH	eh-handler	mov imm32 (method ptr) @465fab	n/a	FUN_00474fb3
+00474fc0	26	compiler EH	unwind	ghidra-export	n/a	Unwind@00474fc0
+00474fda	10	compiler EH	eh-handler	mov imm32 (method ptr) @4661dd	n/a	FUN_00474fda

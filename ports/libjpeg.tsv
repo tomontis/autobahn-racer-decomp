@@ -1,0 +1,251 @@
+addr	name	verified_by	notes
+0044a7a0	jpeg_abort	both	jcomapi; test_jpeg_e2e_* (patched into every e2e decode), active in the passing menu/timetrial checkpoints
+0044a7d0	jpeg_destroy	both	jcomapi; test_jpeg_e2e_* (patched into every e2e decode) (error_exit 0x441140 calls it on every decode failure)
+0044a800	jpeg_alloc_quant_table	both	jcomapi; test_jpeg_e2e_* (patched into every e2e decode)
+0044a820	jpeg_alloc_huff_table	both	jcomapi; test_jpeg_e2e_* (patched into every e2e decode)
+0044a840	jdiv_round_up	both	jutils; test_jpeg_e2e_* (patched into every e2e decode)
+0044a850	jround_up	both	jutils; test_jpeg_e2e_* (patched into every e2e decode)
+0044a870	jcopy_sample_rows	both	jutils; rep movsd+movsb forward copy reproduced; test_jpeg_e2e_* (patched into every e2e decode)
+0044a8c0	jcopy_block_row	both	jutils; test_jpeg_e2e_* (patched into every e2e decode)
+0044a8f0	jzero_far	both	jutils; test_jpeg_e2e_* (patched into every e2e decode)
+00455040	jpeg_idct_islow	selftest	jidctint; test_jpeg_idct (150k random blocks/quant tables, bit-exact) + e2e
+00455670	jpeg_idct_ifast	selftest	jidctfst; test_jpeg_idct + e2e
+00455b20	jpeg_idct_4x4	selftest	jidctred; test_jpeg_idct + e2e (scale 1/2)
+00455ef0	jpeg_idct_2x2	selftest	jidctred; test_jpeg_idct + e2e (scale 1/4)
+00456100	jpeg_idct_1x1	selftest	jidctred; test_jpeg_idct + e2e (scale 1/8, game preview mode)
+0044d8f0	idct_start_pass	selftest	jddctmgr; test_jpeg_idct_mgr + e2e; method ptrs stored as original addresses (JL_METHOD)
+0044d870	jinit_inverse_dct	selftest	jddctmgr; test_jpeg_idct_mgr + e2e; rep stosd zeroing as a loop
+0044bfc0	jpeg_make_d_derived_tbl	selftest	jdhuff; test_jpeg_derived_tbl (invalid/overflowing code sets write past the table, reproduced) + e2e
+0044c1b0	jpeg_fill_bit_buffer	selftest	jdhuff; e2e incl. damaged streams (markers, truncation)
+0044c2b0	jpeg_huff_decode	selftest	jdhuff; e2e; masked x86 shift counts kept
+0044c9a0	process_restart	selftest	jdhuff; e2e with restart intervals
+0044c3f0	start_pass_huff_decoder	selftest	jdhuff; e2e
+0044c540	decode_mcu	selftest	jdhuff; e2e; HUFF_EXTEND via original tables (s>15 on corrupt tables reads past them, kept)
+0044c3b0	jinit_huff_decoder	selftest	jdhuff; e2e
+0044dba0	post_process_1pass	selftest	jdpostct; unreachable (quantization not compiled in); e2e
+0044db10	start_pass_dpost	selftest	jdpostct; e2e
+0044daa0	jinit_d_post_controller	selftest	jdpostct; e2e
+0044de40	start_pass_upsample	selftest	jdsample; e2e
+0044de60	sep_upsample	selftest	jdsample; e2e
+0044df60	fullsize_upsample	selftest	jdsample; test_jpeg_upsample_kernels + e2e
+0044df70	noop_upsample	selftest	jdsample; test_jpeg_upsample_kernels + e2e
+0044df80	int_upsample	selftest	jdsample; test_jpeg_upsample_kernels + e2e (4x1/1x4 sampling)
+0044e0a0	h2v1_upsample	selftest	jdsample; test_jpeg_upsample_kernels + e2e
+0044e100	h2v2_upsample	selftest	jdsample; test_jpeg_upsample_kernels + e2e
+0044e190	h2v1_fancy_upsample	selftest	jdsample; test_jpeg_upsample_kernels + e2e
+0044e260	h2v2_fancy_upsample	selftest	jdsample; test_jpeg_upsample_kernels + e2e
+0044dc20	jinit_upsampler	selftest	jdsample; e2e
+0044e580	build_ycc_rgb_table	selftest	jdcolor; e2e
+0044e650	ycc_rgb_convert	selftest	jdcolor; test_jpeg_color_kernels + e2e; output order B,G,R (RGB_RED=2 in this build)
+0044e790	null_convert	selftest	jdcolor; test_jpeg_color_kernels + e2e
+0044e820	grayscale_convert	selftest	jdcolor; test_jpeg_color_kernels + e2e
+0044e850	ycck_cmyk_convert	selftest	jdcolor; test_jpeg_color_kernels + e2e
+0044e9c0	start_pass_dcolor	selftest	jdcolor; no-op; e2e
+0044e3c0	jinit_color_deconverter	selftest	jdcolor; e2e (no gray->RGB in 6a: JERR_CONVERSION_NOTIMPL)
+0044ea60	build_merged_ycc_rgb_table	selftest	jdmerge; e2e (no-fancy variants)
+0044eb30	start_pass_merged_upsample	selftest	jdmerge; e2e
+0044eb50	merged_2v_upsample	selftest	jdmerge; e2e
+0044ec20	merged_1v_upsample	selftest	jdmerge; e2e
+0044ec60	h2v1_merged_upsample	selftest	jdmerge; test_jpeg_color_kernels + e2e
+0044edf0	h2v2_merged_upsample	selftest	jdmerge; test_jpeg_color_kernels + e2e
+0044e9d0	jinit_merged_upsampler	selftest	jdmerge; e2e
+0044a9f0	alloc_funny_pointers	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044ab10	make_funny_pointers	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044ae40	set_wraparound_pointers	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044af60	set_bottom_pointers	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044ac70	process_data_simple_main	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044acf0	process_data_context_main	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044aaa0	start_pass_main	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044a910	jinit_d_main_controller	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044b130	start_iMCU_row	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044b110	start_input_pass	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044b830	smoothing_ok	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044b190	start_output_pass	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044b1e0	decompress_onepass	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044b450	dummy_consume_data	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044b460	consume_data	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044b670	decompress_data	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044b950	decompress_smooth_data	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks; progressive smoothing; test_jpeg_e2e_coded_* (mutation caught)
+0044b000	jinit_d_coef_controller	both	jdmainct/jdcoefct; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00447cc0	initial_setup	both	jdinput; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00447970	per_scan_setup	both	jdinput; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00447b20	latch_quant_tables	both	jdinput; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00447920	start_input_pass	both	jdinput; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00447bd0	finish_input_pass	both	jdinput; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00447bf0	consume_markers	both	jdinput; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00447ec0	reset_input_controller	both	jdinput; e2e selftests (all decoder ports patched) + 23/23 frame checks
+004478d0	jinit_input_controller	both	jdinput; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00448aa0	get_soi	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00448b50	get_sof	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00448e70	get_sos	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00449190	get_dac	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00449330	get_dht	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks; accepted deviation: huffval tail beyond count zeroed (original: uninitialised stack; never used). Owner confirmed 2026-10-22: the freed table later lies under car 29's body (race_10s b29 from 722, unread fields); the original's tail depends on the stack frames of 20+ image/JPEG/3DGE ports
+00449690	get_dqt	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00449920	get_dri	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+004481c0	get_app0	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00448470	get_app14	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00448660	skip_variable	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00448010	next_marker	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00449a10	first_marker	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00448710	read_markers	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00449ab0	read_restart_marker	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00447f10	jpeg_resync_to_restart	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00449b40	reset_marker_reader	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00448130	jinit_marker_reader	both	jdmarker; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00454fb0	jpeg_get_small	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00454fc0	jpeg_free_small	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00454fd0	jpeg_get_large	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00454fe0	jpeg_free_large	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00454ff0	jpeg_mem_available	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00455000	jpeg_open_backing_store	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00455020	jpeg_mem_init	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00455030	jpeg_mem_term	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00449df0	out_of_memory	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00449cc0	alloc_small	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00449e10	alloc_large	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00449ec0	alloc_sarray	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00449f70	alloc_barray	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044a020	request_virt_sarray	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044a090	request_virt_barray	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044a100	realize_virt_arrays	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044a3e0	do_sarray_io	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks; unreachable (jmemnobs has no backing store)
+0044a5c0	do_barray_io	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks; unreachable (no backing store)
+0044a2a0	access_virt_sarray	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044a480	access_virt_barray	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044a660	free_pool	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044a760	self_destruct	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00449b80	jinit_memory_mgr	both	jmemmgr/jmemnobs; e2e selftests (all decoder ports patched) + 23/23 frame checks; JPEGMEM env via CRT getenv/sscanf (ORIG)
+004409d0	use_merged_upsample	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00440790	jpeg_calc_output_dimensions	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00440d20	prepare_range_limit_table	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00440b20	master_selection	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00440da0	prepare_for_output_pass	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00440ef0	finish_output_pass	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00440a60	jpeg_new_colormap	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00440ae0	jinit_master_decompress	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0043fe10	jpeg_CreateDecompress	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0043fee0	jpeg_destroy_decompress	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0043fef0	jpeg_abort_decompress	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0043ff00	jpeg_set_marker_processor	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+004400b0	default_decompress_parms	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0043ffe0	jpeg_consume_input	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0043ff60	jpeg_read_header	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00440260	jpeg_input_complete	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+004402a0	jpeg_has_multiple_scans	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+004402e0	jpeg_finish_decompress	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+004404a0	output_pass_setup	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+004403b0	jpeg_start_decompress	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00440510	jpeg_read_scanlines	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+004405b0	jpeg_read_raw_data	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00440670	jpeg_start_output	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+004406e0	jpeg_finish_output	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00440fb0	init_source	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00440fc0	fill_input_buffer	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00441090	skip_input_data	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+004410d0	term_source	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00440f20	jpeg_alibi_mem_src	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+004410e0	jpeg_alibi_jmpbuf	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00441140	error_exit	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks; longjmp via CRT 0x467878
+00441160	output_message	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+00441170	emit_message	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+004411b0	format_message	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+004411c0	reset_error_mgr	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+004410f0	jpeg_std_error_re	both	jdapimin/jdapistd/jdmaster/ALIBI glue; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044d010	process_restart	both	jdphuff; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044cdc0	decode_mcu_DC_first	both	jdphuff; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044d0a0	decode_mcu_AC_first	both	jdphuff; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044d310	decode_mcu_DC_refine	both	jdphuff; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044d430	decode_mcu_AC_refine	both	jdphuff; e2e selftests (all decoder ports patched) + 23/23 frame checks; test_jpeg_e2e_coded_* (mutation caught)
+0044caa0	start_pass_phuff_decoder	both	jdphuff; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0044ca20	jinit_phuff_decoder_re	both	jdphuff; e2e selftests (all decoder ports patched) + 23/23 frame checks
+0045a490	jpeg_fdct_islow	both	jfdctint; test_jpeg_fdct (40k random blocks incl. wrapping inputs) + test_jpeg_e2e_compress_* (mutation caught)
+0045a8a0	jpeg_fdct_ifast	both	jfdctfst; test_jpeg_fdct + e2e compress
+00441710	jpeg_add_quant_table	both	jcparam; e2e compress (qualities -50..249, baseline/non-baseline)
+004417d0	jpeg_set_linear_quality	both	jcparam; e2e compress
+00441810	jpeg_quality_scaling	both	jcparam; test_jpeg_quality_scaling + e2e compress
+00441840	jpeg_set_quality	both	jcparam; e2e compress
+004419e0	add_huff_table	both	jcparam; e2e compress; copies 256 value bytes past the shorter .rdata arrays (kept)
+00441970	std_huff_tables	both	jcparam; e2e compress
+00441ac0	jpeg_set_colorspace	both	jcparam; e2e compress (all colour spaces + invalid)
+00441a40	jpeg_default_colorspace	both	jcparam; e2e compress (incl. invalid in_color_space)
+00441870	jpeg_set_defaults	both	jcparam; e2e compress; input_gamma not touched in this build
+004412c0	jpeg_suppress_tables	both	jcapimin; e2e compress (abbreviated streams)
+004411e0	jpeg_CreateCompress	selftest	jcapimin/jcapistd/jdatadst; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+004412a0	jpeg_destroy_compress	selftest	jcapimin/jcapistd/jdatadst; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+004412b0	jpeg_abort_compress	selftest	jcapimin/jcapistd/jdatadst; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00441310	jpeg_finish_compress	selftest	jcapimin/jcapistd/jdatadst; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00441420	jpeg_write_marker	selftest	jcapimin/jcapistd/jdatadst; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00441480	jpeg_write_tables	selftest	jcapimin/jcapistd/jdatadst; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+004414f0	jpeg_start_compress	selftest	jcapimin/jcapistd/jdatadst; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00441570	jpeg_write_scanlines	selftest	jcapimin/jcapistd/jdatadst; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00441640	jpeg_write_raw_data	selftest	jcapimin/jcapistd/jdatadst; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00441df0	init_destination	selftest	jcapimin/jcapistd/jdatadst; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress); test_jpeg_e2e_compress_stdio
+00441e20	empty_output_buffer	selftest	jcapimin/jcapistd/jdatadst; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress); test_jpeg_e2e_compress_stdio
+00441e70	term_destination	selftest	jcapimin/jcapistd/jdatadst; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress); test_jpeg_e2e_compress_stdio; ferror = inlined _flag & 0x20
+00441db0	jpeg_stdio_dest	selftest	jcapimin/jcapistd/jdatadst; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress); test_jpeg_e2e_compress_stdio (game JpegWriteFile, files compared)
+0044f0e0	emit_byte	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f120	emit_marker	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f150	emit_2bytes	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f430	emit_dqt	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress); returns precision flag (computed even when not sent)
+0044f690	emit_dht	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f760	emit_dac	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f770	emit_dri	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f510	emit_sof	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f7a0	emit_sos	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f1c0	emit_jfif_app0	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f280	emit_adobe_app14	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f080	write_any_marker	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f180	write_file_header	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f330	write_frame_header	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f5e0	write_scan_header	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f890	write_file_trailer	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f8b0	write_tables_only	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f010	jinit_marker_writer	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+0044f930	jinit_compress_master	selftest	jcmarker/jcinit; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+004581e0	initial_setup	selftest	jcmaster; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00458530	select_scan_parameters	selftest	jcmaster; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+004585c0	per_scan_setup	selftest	jcmaster; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress); restart_in_rows*MCUs_per_row signed wrap kept
+004583c0	prepare_for_pass	selftest	jcmaster; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00458790	pass_startup	selftest	jcmaster; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+004587c0	finish_pass_master	selftest	jcmaster; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00458110	jinit_c_master_control	selftest	jcmaster; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00456220	process_data_simple_main	selftest	jcmainct/jccoefct; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+004561d0	start_pass_main	selftest	jcmainct/jccoefct; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00456140	jinit_c_main_controller	selftest	jcmainct/jccoefct; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+004563a0	start_iMCU_row	selftest	jcmainct/jccoefct; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+004563f0	compress_data	selftest	jcmainct/jccoefct; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress); MCU_buffer[blkn-1] read for dummy rows kept (unreachable)
+00456340	start_pass_coef	selftest	jcmainct/jccoefct; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+004562d0	jinit_c_coef_controller	selftest	jcmainct/jccoefct; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00456660	jpeg_make_c_derived_tbl	selftest	jchuff/jcdctmgr; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress); no table checks: >256 codes overrun the stack arrays (kept)
+00456ca0	dump_buffer	selftest	jchuff/jcdctmgr; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00456bc0	emit_bits	selftest	jchuff/jcdctmgr; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress); shift counts mod 32 as on x86
+00456d60	flush_bits	selftest	jchuff/jcdctmgr; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00456a60	encode_one_block	selftest	jchuff/jcdctmgr; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00456cd0	emit_restart	selftest	jchuff/jcdctmgr; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00456920	encode_mcu_huff	selftest	jchuff/jcdctmgr; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00456d90	finish_pass_huff	selftest	jchuff/jcdctmgr; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+004567d0	start_pass_huff	selftest	jchuff/jcdctmgr; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00456790	jinit_huff_encoder	selftest	jchuff/jcdctmgr; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00456eb0	start_pass_fdctmgr	selftest	jchuff/jcdctmgr; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00456ff0	forward_DCT	selftest	jchuff/jcdctmgr; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00456e10	jinit_forward_dct	selftest	jchuff/jcdctmgr; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00457400	expand_bottom_edge	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00457240	start_pass_prep	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00457280	pre_process_data	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00457190	jinit_c_prep_controller	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00457550	start_pass_downsample	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00457740	expand_right_edge	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00457560	sep_downsample	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+004575f0	int_downsample	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+004577a0	fullsize_downsample	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+004577f0	h2v1_downsample	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+004578a0	h2v2_downsample	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00457440	jinit_downsampler	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00457bc0	rgb_ycc_start	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00457ca0	rgb_ycc_convert	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress); BGR pixel order (RGB_RED=2)
+00457dd0	rgb_gray_convert	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress); BGR pixel order (RGB_RED=2)
+00457e80	cmyk_ycck_convert	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00457ff0	grayscale_convert	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00458060	null_convert	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00458100	null_method	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)
+00457980	jinit_color_converter	selftest	jcprepct/jcsample/jccolor; e2e compress selftests (orig vs all ports: bytes/state/heap/messages, suspension, abort/restart, progress)

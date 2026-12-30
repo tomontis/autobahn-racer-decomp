@@ -1,0 +1,294 @@
+addr	name	verified_by	notes
+0045b110	VecDtorIter	selftest	MSVC vector destructor iterator, stdcall; active in menu + race t7 captures (0.000%)
+0045b150	VecCtorIter	both	MSVC vector constructor iterator, stdcall; runs in CRT static init; menu 100/300/600 + race t7 720-1500 0.000% with port active
+0045b180	String_ctor	both	runs at startup (driver probe); menu 100/300/600 + race t7 720-1500 0.000% with port active
+0045b190	String_dtor	both	menu 100/300/600 + race t7 720-1500 0.000% with port active
+0045b1a0	String_assign	both	frees old buffer first; menu 100/300/600 + race t7 720-1500 0.000% with port active
+0045b1f0	String_cstr	selftest	null -> "NULL" (0x4862A8); active in menu + race t7 captures (0.000%)
+0045b200	String_copy	selftest	copy-ctor body (no free); active in menu + race t7 captures (0.000%)
+0045b480	Node_AttachTo	selftest	push-front child list; active in menu + race t7 captures (0.000%)
+0045b4f0	Node_Detach	selftest	quirk kept: new first child keeps stale prev; active in menu + race t7 captures (0.000%)
+0045b570	Node_SetSceneTree	selftest	thiscall, unused this, ret 8; active in menu + race t7 captures (0.000%)
+0045b5a0	Node_SetTarget	selftest	active in menu + race t7 captures (0.000%)
+0045b5b0	Node_LookAt	selftest	x87-exact; quirk kept: zero right vector resets forward row; active in menu + race t7 captures (0.000%)
+0045b7c0	Node_LookAtNode	selftest	static up (0,-1,0) shared with original guard/data; active in menu + race t7 captures (0.000%)
+0045b830	Matrix_Mul3	selftest	x87-exact, aliasing-safe; active in menu + race t7 captures (0.000%)
+0045be90	Material_ctor	both	CRT static init (0x45F3E0, 0x463070); menu 100/300/600 + race t7 720-1500 0.000% with port active
+0045bef0	Material_dtor	selftest	active in menu + race t7 captures (0.000%)
+0045bf00	Material_UpdateBlend	both	blend truth table tested exhaustively; menu 100/300/600 + race t7 720-1500 0.000% with port active
+0045bf70	Material_SetShade	selftest	active in menu + race t7 captures (0.000%)
+0045bf80	Material_SetAlphaMode	selftest	active in menu + race t7 captures (0.000%)
+0045bf90	Material_SetBlend	selftest	active in menu + race t7 captures (0.000%)
+0045bfb0	Material_Copy	selftest	active in menu + race t7 captures (0.000%)
+0045c1f0	Texture_Upload	selftest	fake texture manager; Image::Convert left original; active in menu + race t7 captures (0.000%)
+0045c2a0	FloorPow2Max256	selftest	cdecl; active in menu + race t7 captures (0.000%)
+0045c6a0	PtrList_ctor	selftest	active in menu + race t7 captures (0.000%)
+0045c6b0	TexCache_Find	selftest	active in menu + race t7 captures (0.000%)
+0045c8e0	TexCache_Add	selftest	active in menu + race t7 captures (0.000%)
+0045c950	TexCache_UploadAll	selftest	active in menu + race t7 captures (0.000%)
+0045c980	Device_GetViewport	selftest	ALIBI Device base method in ar.bin; active in menu + race t7 captures (0.000%)
+0045c9b0	Device_ClearAll	selftest	Clear(0xF); active in menu + race t7 captures (0.000%)
+0045c9c0	Device_IsStateSet	selftest	active in menu + race t7 captures (0.000%)
+0045cfc0	MeshFace_ctor	selftest	active in menu + race t7 captures (0.000%)
+0045cff0	MeshFace_dtor	selftest	active in menu + race t7 captures (0.000%)
+0045d000	MeshFace_Resize	selftest	active in menu + race t7 captures (0.000%)
+0045d200	Mesh_ctor	selftest	active in menu + race t7 captures (0.000%)
+0045d590	MeshVertex_ctor	selftest	active in menu + race t7 captures (0.000%)
+0045d7f0	Mesh_Scale	selftest	x87-exact; active in menu + race t7 captures (0.000%)
+0045d850	Mesh_CalcBounds	selftest	x87-exact (radius compared unrounded, stored rounded); active in menu + race t7 captures (0.000%)
+0045e0e0	Matrix_FromEuler	selftest	x87 fsin/fcos inline, exact incl. |x|>=2^63; active in menu + race t7 captures (0.000%)
+0045e220	Matrix_FromAxisAngle	selftest	x87-exact; active in menu + race t7 captures (0.000%)
+0045e350	Matrix_SetEuler	selftest	active in menu + race t7 captures (0.000%)
+0045e560	Matrix_Det3	selftest	returns long double in ST0; active in menu + race t7 captures (0.000%)
+0045e5a0	Matrix_Invert3	selftest	1/det unrounded; active in menu + race t7 captures (0.000%)
+0045e6a0	Matrix_SetInverse3	selftest	1/det rounded to float; aliasing order kept; active in menu + race t7 captures (0.000%)
+0045e7d0	Matrix_InverseOf	selftest	cdecl; active in menu + race t7 captures (0.000%)
+0045e8d0	Matrix_Transpose3	selftest	m[4]->m[1] via fld/fstp (SNaN quieting kept); active in menu + race t7 captures (0.000%)
+0045e940	Matrix_TransposeOf	selftest	cdecl; active in menu + race t7 captures (0.000%)
+0045ea40	Fog_Defaults	selftest	active in menu + race t7 captures (0.000%)
+0045ef30	Matrix_Copy	selftest	active in menu + race t7 captures (0.000%)
+0045f5f0	Camera_SetPerspective	selftest	calls unported 0x45F730; active in menu + race t7 captures (0.000%)
+0045f610	Camera_SetNear	selftest	clamp [0,far]; fld/fstp store kept (SNaN quieting); active in menu + race t7 captures (0.000%)
+0045f650	Camera_SetFar	selftest	active in menu + race t7 captures (0.000%)
+0045f680	Camera_SetLeft	selftest	active in menu + race t7 captures (0.000%)
+0045f6a0	Camera_SetRight	selftest	active in menu + race t7 captures (0.000%)
+0045f6c0	Camera_SetTop	selftest	active in menu + race t7 captures (0.000%)
+0045f6e0	Camera_SetBottom	selftest	active in menu + race t7 captures (0.000%)
+0045f700	Camera_SetZoom	selftest	active in menu + race t7 captures (0.000%)
+0045fb00	Camera_Render	selftest	Camera::Render(device, camera): the view volume as debug lines and quads; the game never draws a camera. 4,000 cases on the recording device; the vertex fields the original leaves uninitialised are 0 here and not compared
+00460180	Driver_ctor	both	.vd loader; DLL path runs at every start (menu 0.000%); menu 100/300/600 + race t7 720-1500 0.000% with port active
+00460270	Driver_delete	both	menu 100/300/600 + race t7 720-1500 0.000% with port active
+00460290	Driver_dtor	both	menu 100/300/600 + race t7 720-1500 0.000% with port active
+004602c0	Driver_IsValid	both	menu 100/300/600 + race t7 720-1500 0.000% with port active
+004602d0	Driver_GetDevice	both	menu 100/300/600 + race t7 720-1500 0.000% with port active
+00460300	Driver_GetDefaultDevice	both	GetIDevices(0xB); menu 100/300/600 + race t7 720-1500 0.000% with port active
+00460450	Light_SetUnused138	selftest	active in menu + race t7 captures (0.000%)
+00460460	Light_SetRange	selftest	active in menu + race t7 captures (0.000%)
+00460490	Light_SetIntensity	selftest	active in menu + race t7 captures (0.000%)
+004604b0	Lod_Select	selftest	NaN/zero semantics of x87 flags kept; active in menu + race t7 captures (0.000%)
+00460a30	Frustum_ctor	selftest	active in menu + race t7 captures (0.000%)
+00460aa0	Frustum_dtor	selftest	second plane array leaks (original); active in menu + race t7 captures (0.000%)
+00460ac0	Frustum_SetUnused10	selftest	active in menu + race t7 captures (0.000%)
+00460af0	Frustum_SetUnused14	selftest	active in menu + race t7 captures (0.000%)
+00461450	Segment_Length	selftest	sqrt((dz2+dx2)+dy2) order, ST0 return; active in menu + race t7 captures (0.000%)
+00461480	SceneLoader_ctor	selftest	active in menu + race t7 captures (0.000%)
+004615d0	SceneLoader_CameraCount	selftest	reads list +0x14 (cameras), not materials; active in menu + race t7 captures (0.000%)
+004615e0	SceneLoader_GetCamera	selftest	i-th camera, bounded by cameras.count; active in menu + race t7 captures (0.000%)
+00461620	SceneLoader_ObjectCount	selftest	active in menu + race t7 captures (0.000%)
+00461630	SceneLoader_GetObject	selftest	no bounds check (original); active in menu + race t7 captures (0.000%)
+00461660	SceneLoader_FindObject	selftest	active in menu + race t7 captures (0.000%)
+004616d0	PtrLink_delete	selftest	active in menu + race t7 captures (0.000%)
+004616f0	PtrList_FindLink	selftest	active in menu + race t7 captures (0.000%)
+00461d60	Sprites_SetDepthBias	selftest	active in menu + race t7 captures (0.000%)
+00461eb0	Node3DS_ctor	selftest	active in menu + race t7 captures (0.000%)
+004648e0	Ease_Curve	selftest	3DS key ease, ST0 return; active in menu + race t7 captures (0.000%)
+004651e0	PtrList_Remove	selftest	template code just before the CRT; quirks kept; active in menu + race t7 captures (0.000%)
+00463dc0	Chunk_Walk	both	dispatches through the original table 0x486430 (46 entries); for the standalone link it needs its own table; selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00461f90	Chunk_ReadName	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00461f80	Chunk_MapName	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+004629f0	Chunk_SwapVec	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00461fb0	Chunk_ColorF	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462000	Chunk_OuterRange	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462020	Chunk_InnerRange	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462040	Chunk_Multiplier	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462060	Chunk_Fog	both	2200; coverage unknown; selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+004620d0	Chunk_UseFog	both	2201; coverage unknown; selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+004620e0	Chunk_Version	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462100	Chunk_Container	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+004632b0	Chunk_Keyframer	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463320	Chunk_ObjectTrack	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463330	Chunk_LightTrack	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463340	Chunk_CameraTrack	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463db0	Chunk_Ignore	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462110	Chunk_Material	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462200	Chunk_MatName	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462220	Chunk_MatDiffuse	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+004622b0	Chunk_TexMap	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462360	Chunk_TexMap2	both	A33A second map; coverage by game files unknown; selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462420	Chunk_OpacityMap	both	A210 chunk; only hit if a game .3ds uses opacity maps (unknown); selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462520	Chunk_TwoSided	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462530	Chunk_Shading	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462580	Chunk_Transparency	both	A050; coverage by game files unknown; selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462620	Chunk_Additive	both	A083; coverage unknown; selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462630	Chunk_Object	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+004626e0	Chunk_Camera	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462820	Chunk_CameraRanges	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462850	Chunk_Light	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462f40	Chunk_SwapMatrix	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462d80	Chunk_MeshMatrix	both	4160; vertices moved into local frame; selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462fc0	Chunk_Vertices	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+004630a0	Chunk_Faces	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463130	Chunk_Mapping	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+004631a0	Chunk_FaceMaterial	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00462a20	Chunk_TriMesh	both	leak kept: empty mesh does not free parse buffers; selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+004632c0	Chunk_Frames	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463300	Chunk_NodeId	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463350	Chunk_TargetTrack	both	B004; keyframer only; selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463450	Chunk_Dummy	both	B011; keyframer files (anims/strtanim.3ds) only; selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463530	Chunk_NodeHeader	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463770	Chunk_KeyFlags	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463660	Chunk_PosTrack	both	B020; keyframer only; selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463a80	Chunk_SwapQuat	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+004639f0	Quat_Mul	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463820	Chunk_RotTrack	both	B021; keyframer only; selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463ac0	Chunk_FovTrack	both	B023; keyframer only; selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463be0	Chunk_RollTrack	both	B024; keyframer only; key count read as u16 + 2-byte skip (original); selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463d10	Chunk_Pivot	both	B013; keyframer only; selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+004642f0	Loader3DS_FindTarget	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+004642c0	Loader3DS_FindById	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00464250	Loader3DS_FindByName	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00463ed0	Loader3DS_Load	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+004640f0	Loader3DS_ctor	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00464150	Loader3DS_dtor	both	records not freed (original); selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+00464130	Loader3DS_delete	both	selftest test_3dge_Load3DS_* (16 real ar.dat models, original vs ported loader, structural compare) + race checkpoints
+0045b330	Node_ctor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045b460	Node_dtor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045b440	Node_delete	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045b960	Node_Prepare	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045b970	Node_Render	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045f3c0	Scene_RenderSelf	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045ca50	Object_ctor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045cad0	Object_ctor2	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045cb40	Object_dtor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045cab0	Object_delete	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045cb90	Object_Instance	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045cbd0	Object_Prepare	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045d240	Mesh_ctor2	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045d310	Mesh_dtor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045c1d0	Texture_dtor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045c0d0	Texture_delete	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045ea70	Scene_ctor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045eaf0	Scene_dtor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045ead0	Scene_delete	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045f450	Camera_ctor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045f5c0	Camera_dtor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045f5a0	Camera_delete	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460310	Light_ctor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460380	DirLight_ctor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+004603d0	PointLight_ctor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460420	LightSub_delete	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045be20	SpriteQuad_ctor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045be60	SpriteQuad_dtor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00461710	SpriteElem_ctor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460fd0	PickResult_ctor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00464eb0	Rect4_ctor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00464ed0	Rect4_copy	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00465250	Constants_ctor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045b2d0	InvSqrtTable_Init	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045b2c0	InvSqrtTable_Init0	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045b2b0	InvSqrtTable_InitThunk	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045b820	Nop_45B820	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045cfa0	Nop_45CFA0	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045dbd0	Nop_45DBD0	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045ddf0	Nop_45DDF0	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045e0a0	Nop_45E0A0	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045f420	Nop_45F420	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045f440	Nop_45F440	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460840	Nop_460840	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460b30	Nop_460B30	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460b50	Nop_460B50	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460b70	Nop_460B70	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460b90	Nop_460B90	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00461770	Nop_461770	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00461b40	Nop_461B40	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00461f10	Nop_461F10	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00461f30	Nop_461F30	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00461f50	Nop_461F50	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00461f70	Nop_461F70	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00463280	Nop_463280	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+004632a0	Nop_4632A0	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045e0b0	Reg_45E0B0	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045e090	Init_45E090	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045f430	Reg_45F430	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045f410	Init_45F410	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460b40	Reg_460B40	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460b20	Init_460B20	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460b80	Reg_460B80	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460b60	Init_460B60	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00461f20	Reg_461F20	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00461f00	Init_461F00	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00461f60	Reg_461F60	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00461f40	Init_461F40	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00463290	Reg_463290	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00463270	Init_463270	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045e0c0	Fini_45E0C0	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045f3e0	CamMaterial_Init	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045f400	CamMaterial_Fini	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045f3f0	CamMaterial_Reg	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045f3d0	CamMaterial_Static	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00463070	LoaderMaterial_Init	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00463090	LoaderMaterial_Fini	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00463080	LoaderMaterial_Reg	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00463060	LoaderMaterial_Static	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045bb90	StaticMat_Fini_45BB90	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045be10	StaticMat_Fini_45BE10	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045cfb0	StaticMat_Fini_45CFB0	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045dbc0	StaticMat_Fini_45DBC0	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045dde0	StaticMat_Fini_45DDE0	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460640	StaticMat_Fini_460640	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460850	StaticMat_Fini_460850	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045bb60	StaticVerts_Fini_45BB60	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045bde0	StaticVerts_Fini_45BDE0	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+00460610	StaticVerts_Fini_460610	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045c9e0	VertexPool_Ctor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045ca20	VertexPool_Dtor	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045ca10	VertexPool_Reg	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045c9d0	VertexPool_Static	selftest	test_3dge_NodeCtors/ObjectNode/SceneCameraLight/SmallTypes/StaticInit (pattern-filled memory, pattern operator new); static init/atexit stubs run at CRT start in every checkpoint; check_all -r 23/23
+0045d360	Mesh_CopyFrom	selftest	test_3dge_MeshOps (60 random meshes incl. inf/NaN/huge coords, planted-bug checked); weld used by track/scenery/car preprocessing; check_all -r 23/23
+0045d5b0	Mesh_CalcNormals	selftest	test_3dge_MeshOps (60 random meshes incl. inf/NaN/huge coords, planted-bug checked); weld used by track/scenery/car preprocessing; check_all -r 23/23
+0045d960	Mesh_ListMaterials	selftest	test_3dge_MeshOps (60 random meshes incl. inf/NaN/huge coords, planted-bug checked); weld used by track/scenery/car preprocessing; check_all -r 23/23
+0045de00	Mesh_Weld	selftest	test_3dge_MeshOps (60 random meshes incl. inf/NaN/huge coords, planted-bug checked); weld used by track/scenery/car preprocessing; check_all -r 23/23
+004728a0	Track_ctor	selftest	test_3dge_Quat (20k cases x 10 fns, special values) / test_3dge_Track (list structure + recorded interpolator calls); x87-exact; check_all -r 23/23
+004728c0	Track_Insert	selftest	test_3dge_Quat (20k cases x 10 fns, special values) / test_3dge_Track (list structure + recorded interpolator calls); x87-exact; check_all -r 23/23
+00472980	Track_Eval	selftest	test_3dge_Quat (20k cases x 10 fns, special values) / test_3dge_Track (list structure + recorded interpolator calls); x87-exact; check_all -r 23/23
+00472ad0	Quat_Invert	selftest	test_3dge_Quat (20k cases x 10 fns, special values) / test_3dge_Track (list structure + recorded interpolator calls); x87-exact; check_all -r 23/23
+00472b40	Quat_Exp	selftest	test_3dge_Quat (20k cases x 10 fns, special values) / test_3dge_Track (list structure + recorded interpolator calls); x87-exact; check_all -r 23/23
+00472ba0	Quat_Log	selftest	test_3dge_Quat (20k cases x 10 fns, special values) / test_3dge_Track (list structure + recorded interpolator calls); x87-exact; check_all -r 23/23
+00472c00	Quat_Length	selftest	test_3dge_Quat (20k cases x 10 fns, special values) / test_3dge_Track (list structure + recorded interpolator calls); x87-exact; check_all -r 23/23
+00472c50	Quat_Cos	selftest	test_3dge_Quat (20k cases x 10 fns, special values) / test_3dge_Track (list structure + recorded interpolator calls); x87-exact; check_all -r 23/23
+00472ca0	Quat_LogDiff	selftest	test_3dge_Quat (20k cases x 10 fns, special values) / test_3dge_Track (list structure + recorded interpolator calls); x87-exact; check_all -r 23/23
+00472de0	Quat_Slerp	selftest	test_3dge_Quat (20k cases x 10 fns, special values) / test_3dge_Track (list structure + recorded interpolator calls); x87-exact; check_all -r 23/23
+00472ee0	Quat_Squad	selftest	test_3dge_Quat (20k cases x 10 fns, special values) / test_3dge_Track (list structure + recorded interpolator calls); x87-exact; check_all -r 23/23
+00472f50	Quat_FromAxisAngle	selftest	test_3dge_Quat (20k cases x 10 fns, special values) / test_3dge_Track (list structure + recorded interpolator calls); x87-exact; check_all -r 23/23
+00472f80	Quat_ToMatrix	selftest	test_3dge_Quat (20k cases x 10 fns, special values) / test_3dge_Track (list structure + recorded interpolator calls); x87-exact; check_all -r 23/23
+004644c0	PosKey_Interp	selftest	test_3dge_KeyInterp (30k TCB cases, planted-bug checked) / test_3dge_SetFrame (rig with original key vtables); check_all -r 23/23
+00464ef0	FloatKey_Interp	selftest	test_3dge_KeyInterp (30k TCB cases, planted-bug checked) / test_3dge_SetFrame (rig with original key vtables); check_all -r 23/23
+00464a30	RotKey_Controls	selftest	test_3dge_KeyInterp (30k TCB cases, planted-bug checked) / test_3dge_SetFrame (rig with original key vtables); check_all -r 23/23
+004649b0	RotKey_Interp	selftest	test_3dge_KeyInterp (30k TCB cases, planted-bug checked) / test_3dge_SetFrame (rig with original key vtables); check_all -r 23/23
+00464350	Loader3DS_SetFrame	selftest	test_3dge_KeyInterp (30k TCB cases, planted-bug checked) / test_3dge_SetFrame (rig with original key vtables); check_all -r 23/23
+0045c2d0	Texture_BuildMips	selftest	test_3dge_Mips (8 sizes x paletted/32-bit); check_all -r 23/23
+00461b50	Sprites_ctor	selftest	test_3dge_Sprites (recording device t3dev.c); copy-ctor bug kept (all elements copy element 0); check_all -r 23/23
+00461c00	Sprites_ctor_copy	selftest	test_3dge_Sprites (recording device t3dev.c); copy-ctor bug kept (all elements copy element 0); check_all -r 23/23
+00461d10	Sprites_dtor	selftest	test_3dge_Sprites (recording device t3dev.c); copy-ctor bug kept (all elements copy element 0); check_all -r 23/23
+00461be0	Sprites_delete	selftest	test_3dge_Sprites (recording device t3dev.c); copy-ctor bug kept (all elements copy element 0); check_all -r 23/23
+00461780	SpriteElem_Draw	selftest	test_3dge_Sprites (recording device t3dev.c); copy-ctor bug kept (all elements copy element 0); check_all -r 23/23
+00461d90	Sprites_Render	selftest	test_3dge_Sprites (recording device t3dev.c); copy-ctor bug kept (all elements copy element 0); check_all -r 23/23
+0045eb20	Node_UpdateWorld	selftest	test_3dge_CameraUpdate (20k) / SceneUpdateCull (300 random scenes) / SceneRender (recording device); d3d_race trace identical; check_all -r 23/23
+0045efa0	Node_UpdateTargets	selftest	test_3dge_CameraUpdate (20k) / SceneUpdateCull (300 random scenes) / SceneRender (recording device); d3d_race trace identical; check_all -r 23/23
+0045eb00	Scene_Update	selftest	test_3dge_CameraUpdate (20k) / SceneUpdateCull (300 random scenes) / SceneRender (recording device); d3d_race trace identical; check_all -r 23/23
+0045efd0	Scene_CullTree	selftest	test_3dge_CameraUpdate (20k) / SceneUpdateCull (300 random scenes) / SceneRender (recording device); d3d_race trace identical; check_all -r 23/23
+0045f1b0	Scene_Cull	selftest	test_3dge_CameraUpdate (20k) / SceneUpdateCull (300 random scenes) / SceneRender (recording device); d3d_race trace identical; check_all -r 23/23
+0045f2b0	Scene_Render	selftest	test_3dge_CameraUpdate (20k) / SceneUpdateCull (300 random scenes) / SceneRender (recording device); d3d_race trace identical; check_all -r 23/23
+0045f730	Camera_Update	selftest	test_3dge_CameraUpdate (20k) / SceneUpdateCull (300 random scenes) / SceneRender (recording device); d3d_race trace identical; check_all -r 23/23
+00460860	Bounds_Visible	selftest	test_3dge_ObjectRender (400 renders, 322 visible, recording device) / test_3dge_BoundsVisible (50k); d3d_race trace identical; check_all -r 23/23
+0045cc20	Object_Render	selftest	test_3dge_ObjectRender (400 renders, 322 visible, recording device) / test_3dge_BoundsVisible (50k); d3d_race trace identical; check_all -r 23/23
+0045e3b0	Matrix_Orthonormalize	selftest	test_3dge_Orthonormalize (50k matrices) / test_3dge_FaceWrapUV (40k, v-set bug kept); 3DS loader path; check_all -r 23/23
+0045d040	Face_WrapUV	selftest	test_3dge_Orthonormalize (50k matrices) / test_3dge_FaceWrapUV (40k, v-set bug kept); 3DS loader path; check_all -r 23/23
+0045b980	Node_DrawAxes	selftest	test_3dge_DebugDraw (3000 draws, recording device + static state compare); only drawn with debug flags; check_all -r 23/23
+0045bba0	Node_DrawPivotAxes	selftest	test_3dge_DebugDraw (3000 draws, recording device + static state compare); only drawn with debug flags; check_all -r 23/23
+004604f0	Bounds_DrawBox	selftest	test_3dge_DebugDraw (3000 draws, recording device + static state compare); only drawn with debug flags; check_all -r 23/23
+00460650	Bounds_DrawSphere	selftest	test_3dge_DebugDraw (3000 draws, recording device + static state compare); only drawn with debug flags; check_all -r 23/23
+0045da30	Mesh_DrawVertexNormals	selftest	test_3dge_DebugDraw (3000 draws, recording device + static state compare); only drawn with debug flags; check_all -r 23/23
+0045dbe0	Mesh_DrawFaceNormals	selftest	test_3dge_DebugDraw (3000 draws, recording device + static state compare); only drawn with debug flags; check_all -r 23/23
+00460ba0	Pick_ScreenDir	selftest	test_3dge_PickRay (30k rays) / test_3dge_ScenePick (3000 picks, 569 hits); used by the lens flare (race); check_all -r 23/23
+00460bf0	Ray_FromScreen	selftest	test_3dge_PickRay (30k rays) / test_3dge_ScenePick (3000 picks, 569 hits); used by the lens flare (race); check_all -r 23/23
+00460ce0	Ray_HitSphere	selftest	test_3dge_PickRay (30k rays) / test_3dge_ScenePick (3000 picks, 569 hits); used by the lens flare (race); check_all -r 23/23
+00460e20	Ray_HitFace	selftest	test_3dge_PickRay (30k rays) / test_3dge_ScenePick (3000 picks, 569 hits); used by the lens flare (race); check_all -r 23/23
+00460fe0	Scene_Pick	selftest	test_3dge_PickRay (30k rays) / test_3dge_ScenePick (3000 picks, 569 hits); used by the lens flare (race); check_all -r 23/23
+0045b250	Fatal3DGE	selftest	test_3dge_Fatal (exit() redirected to longjmp during the test); error path only
+0045c230	Texture_Fit	selftest	test_3dge_Textures (real ar.dat bitmaps, all convert/flag combos, cache miss+hit); check_all -r 23/23
+0045c030	Texture_ctor_file	selftest	test_3dge_Textures (real ar.dat bitmaps, all convert/flag combos, cache miss+hit); check_all -r 23/23
+0045c0f0	Texture_ctor_image	selftest	test_3dge_Textures (real ar.dat bitmaps, all convert/flag combos, cache miss+hit); check_all -r 23/23
+0045c720	TexCache_Load	selftest	test_3dge_Textures (real ar.dat bitmaps, all convert/flag combos, cache miss+hit); check_all -r 23/23
+0045c850	TexCache_LoadFlags	selftest	test_3dge_Textures (real ar.dat bitmaps, all convert/flag combos, cache miss+hit); check_all -r 23/23
+004614c0	SceneLoader_delete	selftest	test_3dge_Textures (real ar.dat bitmaps, all convert/flag combos, cache miss+hit); check_all -r 23/23

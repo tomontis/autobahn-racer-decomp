@@ -1,0 +1,501 @@
+# Decorated names in the d3d.vd matching objects -> the driver's address, for tools/matching/cmpfn.py's relocation
+# check (ar.bin's are in symbols.tsv: the driver links its own copies of the runtime, so the same names have
+# other addresses here). Columns: name, address (hex), what it is.
+??2@YAPAXI@Z	1000E71C	operator new (the driver's CRT)
+??0Image@@QAE@HHH@Z	1000D890	Image::Image(int w, int h, int format)
+?GetDeviceList@@YAPAUDeviceList@@I@Z	100021E0	GetDeviceList (startup; GetIDevices' body)
+?g_attached_count@@3HA	100274E0	g_attached_count (DllMain's process-attach count)
+?g_logo@@3PAUImage@@A	100274DC	g_logo (the logo made last)
+?g_logo_width@@3HA	100190A0	g_logo_width
+?g_logo_height@@3HA	100190A4	g_logo_height
+?g_logo_format@@3HA	100190B0	g_logo_format
+?g_logo_pixels@@3PAEA	100190B4	g_logo_pixels
+?g_logo_colours@@3PAEA	100274D8	g_logo_colours
+_GetIDevices	100010E0	GetIDevices (export)
+_GetIVersion	100010F0	GetIVersion (export)
+_GetIDriverName	10001100	GetIDriverName (export)
+_GetILogo	10001110	GetILogo (export)
+_atexit	1000E91F	atexit (the driver's CRT)
+??0PlaneSet@@QAE@H@Z	10015400	PlaneSet::PlaneSet(int n)
+??1PlaneSet@@QAE@XZ	10015470	PlaneSet::~PlaneSet()
+vdbody.cpp:_$E4	100011F0	vdbody.cpp: dynamic initialiser of g_frustum_plane_set
+vdbody.cpp:_$E1	10001200	vdbody.cpp: g_frustum_plane_set' constructor call
+vdbody.cpp:_$E3	10001210	vdbody.cpp: atexit registration of g_frustum_plane_set' destructor
+vdbody.cpp:_$E2	10001220	vdbody.cpp: g_frustum_plane_set' destructor call
+vdbody.cpp:_$E9	10001230	vdbody.cpp: dynamic initialiser of g_edge_planes
+vdbody.cpp:_$E6	10001240	vdbody.cpp: g_edge_planes' constructor call
+vdbody.cpp:_$E8	10001250	vdbody.cpp: atexit registration of g_edge_planes' destructor
+vdbody.cpp:_$E7	10001260	vdbody.cpp: g_edge_planes' destructor call
+vdbody.cpp:_$E14	10001270	vdbody.cpp: dynamic initialiser of the third global object (type unknown)
+vdbody.cpp:_$E11	10001280	vdbody.cpp: third global object's constructor call (empty)
+vdbody.cpp:_$E13	10001290	vdbody.cpp: atexit registration of the third object's destructor
+vdbody.cpp:_$E12	100012A0	vdbody.cpp: third global object's destructor call (empty)
+vdbody.cpp:_$E19	100012B0	vdbody.cpp: dynamic initialiser of the fourth global object (type unknown)
+vdbody.cpp:_$E16	100012C0	vdbody.cpp: fourth global object's constructor call (empty)
+vdbody.cpp:_$E18	100012D0	vdbody.cpp: atexit registration of the fourth object's destructor
+vdbody.cpp:_$E17	100012E0	vdbody.cpp: fourth global object's destructor call (empty)
+??0ClipUV@@QAE@XZ	1000B390	ClipPolygon's head texture coordinate constructor (empty, out of line; folded; our name)
+??0Vec2@@QAE@XZ	1000B390	Vec2::Vec2() (empty, out of line)
+??1ClipHead@@QAE@XZ	10002000	ClipPolygon's head vertex destructor (empty, out of line; folded with the other empty functions; our name)
+??1Vec2@@QAE@XZ	10002000	Vec2::~Vec2() (empty, out of line)
+??_H@YGXPAXIHP6EX0@Z@Z	10001040	`vector constructor iterator'
+??_I@YGXPAXIHP6EX0@Z@Z	10001000	`vector destructor iterator'
+??3@YAXPAX@Z	1000E6C2	operator delete (the driver's CRT)
+vdbody.cpp:_$E24	100012F0	vdbody.cpp: dynamic initialiser of g_vtx_pool_obj
+vdbody.cpp:_$E21	10001300	vdbody.cpp: g_vtx_pool_obj's constructor (inline)
+vdbody.cpp:_$E23	10001410	vdbody.cpp: atexit registration of g_vtx_pool_obj's destructor
+vdbody.cpp:_$E22	10001420	vdbody.cpp: g_vtx_pool_obj's destructor (inline)
+vdbody.cpp:_$E29	100014B0	vdbody.cpp: dynamic initialiser of g_trans_store
+vdbody.cpp:_$E26	100014C0	vdbody.cpp: g_trans_store's constructor (inline)
+vdbody.cpp:_$E28	10001580	vdbody.cpp: atexit registration of g_trans_store's destructor
+vdbody.cpp:_$E27	10001590	vdbody.cpp: g_trans_store's destructor (inline)
+?SetFrustumPlanes@@YAXPAUPlaneSet@@MM@Z	100015B0	SetFrustumPlanes (cdecl)
+?Copy@Vec3@@QAEXABU1@@Z	100016D0	Vec3::Copy (name unknown)
+?Normalize@Vec3@@QAEXXZ	100016F0	Vec3::Normalize
+?Set@Vec3@@QAEAAU1@MMM@Z	100017E0	Vec3::Set(float, float, float)
+?Dot@Vec3@@QBEMABU1@@Z	10001800	Vec3::Dot
+?SetViewportPlanes@@YAXPAUPlaneSet@@PBH@Z	10001820	SetViewportPlanes (cdecl)
+?Scale@Vec3@@QAEXM@Z	10001970	Vec3::Scale (name unknown)
+?LenSq@@YAMABUVec3@@@Z	100019B0	LenSq (cdecl)
+vdbody.cpp:_$E34	100019F0	vdbody.cpp: the empty global's initialiser
+vdbody.cpp:_$E31	10001A00	vdbody.cpp: its constructor call
+vdbody.cpp:_$E33	10001A10	vdbody.cpp: its atexit registration
+vdbody.cpp:_$E32	10001A20	vdbody.cpp: its destructor call
+?ClipPolygon@@YAHPAPAUVertex@@I@Z	10001A30	ClipPolygon (cdecl)
+?Grow@VertexPool@@QAEXXZ	10001D10	VertexPool::Grow
+?ClipLine@@YAHPAUVertex@@I@Z	10001DF0	ClipLine (cdecl)
+?dist@?1??ClipLinePlane@@YAHPAUVertex@@PBUPlane@@@Z@4PAMA	10042C20	ClipLine's static distances (ClipLinePlane's, a common)
+?in@?1??ClipLinePlane@@YAHPAUVertex@@PBUPlane@@@Z@4PAHA	10042C28	ClipLine's static inside flags (ClipLinePlane's, a common)
+??_B?L@??ClipLinePlane@@YAHPAUVertex@@PBUPlane@@@Z@5L@	10042C30	ClipLine's static point's guard (ClipLinePlane's, a common)
+?nv@?L@??ClipLinePlane@@YAHPAUVertex@@PBUPlane@@@Z@4U2@A	10042C40	ClipLine's static new point (ClipLinePlane's, a common)
+??_7Mode@@6B@	1001730C	Mode's vtable
+??_7Node@@6B@	10017310	Node's vtable
+vdbody.cpp:_$E41	10002010	g_listed_drvs: initialiser
+vdbody.cpp:_$E38	10002020	g_listed_drvs: constructor call
+vdbody.cpp:_$E40	10002040	g_listed_drvs: atexit registration
+vdbody.cpp:_$E39	10002050	g_listed_drvs: destructor call
+vdbody.cpp:_$E46	10002090	g_enum_device_list: initialiser
+vdbody.cpp:_$E43	100020A0	g_enum_device_list: constructor call
+vdbody.cpp:_$E45	100020C0	g_enum_device_list: atexit registration
+vdbody.cpp:_$E44	100020D0	g_enum_device_list: destructor call
+vdbody.cpp:_$E51	10002110	g_idev_matches: initialiser
+vdbody.cpp:_$E48	10002120	g_idev_matches: constructor call
+vdbody.cpp:_$E50	10002140	g_idev_matches: atexit registration
+vdbody.cpp:_$E49	10002150	g_idev_matches: destructor call
+vdbody.cpp:_$E56	10002190	g_wnd_mode_info: initialiser
+vdbody.cpp:_$E53	100021A0	g_wnd_mode_info: constructor call
+vdbody.cpp:_$E55	100021C0	g_wnd_mode_info: atexit registration
+vdbody.cpp:_$E54	100021D0	g_wnd_mode_info: destructor call
+_DllMain@12	10001070	DllMain
+?Enumerate@@YAHXZ	10003BA0	Enumerate (enum)
+?DeleteDevices@@YAXXZ	10002360	DeleteDevices
+?GetDeviceList@@YAPAU?$List@UDevice@@@@I@Z	100021E0	GetDeviceList (GetIDevices' body)
+??0Device@@QAE@XZ	10005530	Device::Device()
+?CopyToSurface@@YAHPAUIDirectDrawSurface@@HHHPBEH@Z	10002440	CopyToSurface
+?TexPixelFormat@@YAHHPAU_DDSURFACEDESC@@@Z	10002560	TexPixelFormat
+?CreateDummyWindow@@YAPAUHWND__@@XZ	10002730	CreateDummyWindow
+?DummyWndProc@@YGJPAUHWND__@@IIJ@Z	100027B0	DummyWndProc
+?CreateChildWindow@@YAPAUHWND__@@PAU1@@Z	10002870	CreateChildWindow
+?ChildWndProc@@YGJPAUHWND__@@IIJ@Z	10002910	ChildWndProc
+?CountBits@@YAHI@Z	100029E0	CountBits
+?TexFormatCallback@@YGJPAU_DDSURFACEDESC@@PAX@Z	10002A20	TexFormatCallback
+?DDCheck@@YAHJ@Z	10004C00	DDCheck (keeps the error, nonzero for a failure)
+?AppWindow@@YAPAUHWND__@@XZ	1000DD90	AppWindow (window)
+?SetAppWindowMode@@YAXH@Z	1000DCB0	SetAppWindowMode (window)
+?g_cur_rec@@3PAUDevRec@@A	1002BF40	the open device's record
+__imp__SelectObject@8	10017000	import slot
+__imp__CreateSolidBrush@4	10017004	import slot
+__imp__DeleteObject@4	10017008	import slot
+__imp__CreateWindowExA@48	100170E4	import slot
+__imp__RegisterClassA@4	100170E8	import slot
+__imp__FillRect@12	10017128	import slot
+__imp__GetClientRect@8	1001712C	import slot
+__imp__ShowWindow@8	10017130	import slot
+__imp__DefWindowProcA@16	10017134	import slot
+__imp__SendMessageA@16	10017138	import slot
+_IID_IDirect3DTexture2	10017248	IID_IDirect3DTexture2 (the driver's own copy of the GUID)
+?SameDepth@@YAHHH@Z	10003760	SameDepth
+?TexRec_Reload@@YAHPAUTexRec@@@Z	10003AE0	TexRec_Reload
+?g_ddraw_dll@@3PAUHINSTANCE__@@A	1002BEDC	DDRAW.DLL's module
+?g_empty@@3PADA	1002BF68	an empty string in .bss
+__imp__GetProcAddress@8	10017098	import slot
+__imp__lstrcpyA@8	1001702C	import slot
+__imp__lstrcatA@8	10017094	import slot
+?DDEnumCallback@@YGHPAU_GUID@@PAD1PAX@Z	10002BF0	DDEnumCallback
+??_7DrvRec@@6B@	10017314	DrvRec's vtable
+??_GDrvRec@@UAEPAXI@Z	10002E00	DrvRec's scalar deleting destructor
+??0DeviceBase@@QAE@XZ	100157A0	DeviceBase::DeviceBase()
+??_7DeviceBase@@6B@	10017410	DeviceBase's vtable
+??_7Device@@6B@	10017338	Device's vtable
+??_7TexMgr@@6B@	1001731C	TexMgr's vtable
+?g_texmgr@@3PAUTexMgr@@A	1002BF48	the open device's texture manager
+??0String@@QAE@XZ	10015570	String::String()
+??1String@@QAE@XZ	10015580	String::~String()
+??1Device@@UAE@XZ	10006340	Device::~Device
+??_GDevice@@UAEPAXI@Z	10006320	Device's scalar deleting destructor
+??_GNode@@UAEPAXI@Z	10005E70	Node's scalar deleting destructor (this object's copy kept)
+?OpenWindow@Device@@UAEXPAUHWND__@@@Z	10006820	??_7Device@@6B@ slot +0x04
+?Open@Device@@UAEHHH@Z	10006780	??_7Device@@6B@ slot +0x08
+?Close@Device@@UAEHXZ	10006AA0	??_7Device@@6B@ slot +0x0C
+?Lock@Device@@UAEPAXH@Z	10006AE0	??_7Device@@6B@ slot +0x10
+?Unlock@Device@@UAEHXZ	10006BC0	??_7Device@@6B@ slot +0x14
+?SetClearColor@Device@@UAEHPBM@Z	10006C10	??_7Device@@6B@ slot +0x18
+?SetClearDepth@Device@@UAEHM@Z	10008810	??_7Device@@6B@ slot +0x1C
+?Stub20@Device@@UAEHH@Z	100055B0	??_7Device@@6B@ slot +0x20
+?Stub24@Device@@UAEHH@Z	100055B0	??_7Device@@6B@ slot +0x24
+?Clear@Device@@UAEHI@Z	100070C0	??_7Device@@6B@ slot +0x28
+?Stub2C@Device@@UAEHHHH@Z	100055C0	??_7Device@@6B@ slot +0x2C
+?Stub30@Device@@UAEHH@Z	100055B0	??_7Device@@6B@ slot +0x30
+?Stub34@Device@@UAEHHHH@Z	100055C0	??_7Device@@6B@ slot +0x34
+?Stub38@Device@@UAEHHH@Z	100055D0	??_7Device@@6B@ slot +0x38
+?SetAlphaFunc@Device@@UAEHHM@Z	1000A520	??_7Device@@6B@ slot +0x3C
+?SetDepthFunc@Device@@UAEHH@Z	1000A690	??_7Device@@6B@ slot +0x40
+?ResetStates@Device@@UAEXXZ	10007200	??_7Device@@6B@ slot +0x44
+?Frame@Device@@UAEHH@Z	10007340	??_7Device@@6B@ slot +0x48
+?SetState@Device@@UAEIIH@Z	100063F0	??_7Device@@6B@ slot +0x4C
+?SetMaterial@Device@@UAEXPBUMaterial@@@Z	10009FC0	??_7Device@@6B@ slot +0x54
+?SetViewport@Device@@UAEHPBH@Z	100077A0	??_7Device@@6B@ slot +0x58
+?DrawMesh@Device@@UAEXPBX@Z	10008F30	??_7Device@@6B@ slot +0x5C
+?SetObjectMatrix@Device@@UAEXPBUMatrix@@@Z	10009F30	??_7Device@@6B@ slot +0x60
+?SetCameraMatrix@Device@@UAEXPBUMatrix@@@Z	10007950	??_7Device@@6B@ slot +0x64
+?SetPerspective@Device@@UAEXMMMM@Z	10007FA0	??_7Device@@6B@ slot +0x68
+?SetOrtho@Device@@UAEXMMMMMM@Z	10008210	??_7Device@@6B@ slot +0x6C
+?Project@Device@@UAEXPAMPBM@Z	10007870	??_7Device@@6B@ slot +0x70
+?ClearLights@Device@@UAEXXZ	10008550	??_7Device@@6B@ slot +0x74
+?AddLight@Device@@UAEXPAX@Z	10008560	??_7Device@@6B@ slot +0x78
+?DrawPoints@Device@@UAEXPBUGVertex@@H@Z	1000A760	??_7Device@@6B@ slot +0x7C
+?DrawLines@Device@@UAEXPBUGVertex@@H@Z	1000AC70	??_7Device@@6B@ slot +0x80
+?DrawLineStrip@Device@@UAEXPBUGVertex@@H@Z	1000AFB0	??_7Device@@6B@ slot +0x84
+?DrawTriangles@Device@@UAEXPBUGVertex@@H@Z	1000B3E0	??_7Device@@6B@ slot +0x88
+?DrawTriStrip@Device@@UAEXPBUGVertex@@H@Z	1000B9B0	??_7Device@@6B@ slot +0x8C
+?DrawTriFan@Device@@UAEXPBUGVertex@@H@Z	1000C430	??_7Device@@6B@ slot +0x90
+?DrawPolygon@Device@@UAEXPBUGVertex@@H@Z	1000C9A0	??_7Device@@6B@ slot +0x94
+?Begin@DeviceBase@@UAEXH@Z	100157F0	??_7Device@@6B@ slot +0x98
+?Vertex@DeviceBase@@UAEXPBUGVertex@@@Z	10015810	??_7Device@@6B@ slot +0x9C
+?MaxVertices@DeviceBase@@UAEHXZ	100157E0	??_7Device@@6B@ slot +0xA0
+?FillRect@Device@@UAEXHHHH@Z	10008D60	??_7Device@@6B@ slot +0xA4
+?DrawSprite@Device@@UAEXPBX@Z	1000CFA0	??_7Device@@6B@ slot +0xA8
+?StubAC@Device@@UAEHH@Z	10008810	??_7Device@@6B@ slot +0xAC
+?StubB0@Device@@UAEHH@Z	10008810	??_7Device@@6B@ slot +0xB0
+?StubB4@Device@@UAEHH@Z	10008810	??_7Device@@6B@ slot +0xB4
+__purecall	1000EB30	??_7DeviceBase@@6B@ slot +0x04
+?SetMaterial@DeviceBase@@UAEXPBUMaterial@@@Z	100063A0	??_7DeviceBase@@6B@ slot +0x54
+?FreeMemory@TexMgr@@UAEIXZ	100055E0	??_7TexMgr@@6B@ slot +0x04
+?ReleaseAll@TexMgr@@UAEHXZ	10006150	??_7TexMgr@@6B@ slot +0x08
+?PreferredFormat@TexMgr@@UAEHPBUTexture@@@Z	10005630	??_7TexMgr@@6B@ slot +0x0C
+?Create@TexMgr@@UAEHPAUTexture@@@Z	100059B0	??_7TexMgr@@6B@ slot +0x10
+?Release@TexMgr@@UAEHPAUTexture@@@Z	100060C0	??_7TexMgr@@6B@ slot +0x14
+?Upload@TexMgr@@UAEHPBUTexture@@@Z	10005E90	??_7TexMgr@@6B@ slot +0x18
+??_7TexMgrBase@@6B@	100173F4	vtable
+??_EDevice@@UAEPAXI@Z	10006320	Device's vector deleting destructor (VC6 emits it as an alias of the scalar one; the vtable's slot 0)
+??_EDeviceBase@@UAEPAXI@Z	100063B0	DeviceBase's (alias of the scalar one)
+??_GDeviceBase@@UAEPAXI@Z	100063B0	DeviceBase's scalar deleting destructor
+??_ETexMgr@@UAEPAXI@Z	100061F0	TexMgr's (alias of the scalar one)
+??_GTexMgr@@UAEPAXI@Z	100061F0	TexMgr's scalar deleting destructor
+??_ETexMgrBase@@UAEPAXI@Z	100062E0	TexMgrBase's (alias of the scalar one)
+??_GTexMgrBase@@UAEPAXI@Z	100062E0	TexMgrBase's scalar deleting destructor
+??_ENode@@UAEPAXI@Z	10005E70	Node's (alias of the scalar one)
+??_EMode@@UAEPAXI@Z	10005E70	Mode's (folded with Node's)
+??_GMode@@UAEPAXI@Z	10005E70	Mode's scalar deleting destructor (folded with Node's)
+??_EDrvRec@@UAEPAXI@Z	10002E00	DrvRec's (alias of the scalar one)
+?OpenDriver@@YAHPAUDrvRec@@@Z	10004150	OpenDriver
+?CloseDriver@@YAHXZ	10004270	CloseDriver
+?g_dd@@3PAUIDirectDraw@@A	1002BEE8	the open driver's DirectDraw object
+?g_coop_hwnd@@3PAUHWND__@@A	1002BEE0	the cooperative-level window
+?g_open_count@@3HA	1002BF20	OpenDriver's count
+?g_d3d@@3PAUIDirect3D@@A	1002BEFC	the open driver's Direct3D object
+?g_d3d2@@3PAUIDirect3D2@@A	1002BF00	the open driver's Direct3D2 object
+_IID_IDirect3D	10017148	IID_IDirect3D (the driver's own copy)
+_IID_IDirect3D2	10017158	IID_IDirect3D2 (the driver's own copy)
+__imp__DestroyWindow@4	10017120	import slot
+__imp__FreeLibrary@4	10017018	import slot
+__imp__LoadLibraryA@4	1001701C	import slot
+?DeleteBindings@TexMgrBase@@QAEXXZ	100156B0	TexMgrBase::DeleteBindings
+?ReleaseSurfaces@@YAHXZ	10004AF0	ReleaseSurfaces
+?g_zbuf@@3PAUIDirectDrawSurface@@A	1002BEF4	the z-buffer
+?g_clipper@@3PAUIDirectDrawClipper@@A	1002BEF8	the windowed device's clipper
+?g_dev1@@3PAUIDirect3DDevice@@A	1002BF04	the Direct3D device
+?g_dev2@@3PAUIDirect3DDevice2@@A	1002BF08	the Direct3D2 device
+?g_viewport@@3PAUIDirect3DViewport2@@A	1002BF0C	the viewport
+?g_errtext@@3PADA	100220C8	the driver's error text
+__imp__wsprintfA	1001710C	import slot
+__imp__ReleaseCapture@0	10017104	import slot
+__imp__SetCapture@4	10017108	import slot
+__imp__SetForegroundWindow@4	10017110	import slot
+__imp__GetSystemMetrics@4	10017114	import slot
+__imp__SetCursor@4	10017118	import slot
+__imp__SetWindowPos@28	10017124	import slot
+?SetProject@Device@@QAEXH@Z	100019E0	Device::SetProject
+?g_batch_count@@3HA	1002BF38	the batch's triangle count
+?g_wireframe@@3HA	1002BF18	wireframe (state 0x20)
+?g_window_shown@@3HA	1002BF4C	SetState made the device window topmost
+?OpenSurfaces@Device@@QAEHHH@Z	100068B0	Device::OpenSurfaces
+?ResetImage@Device@@QAEHHH@Z	100069B0	Device::ResetImage
+?g_cur_drv@@3PAUDrvRec@@A	1002BF44	the open device's driver
+??0Image@@QAE@XZ	1000D7D0	Image::Image
+?CreateDevice@@YAHPAUDevRec@@HHH@Z	10004370	CreateDevice
+?g_pitch@@3JA	1002BF10	the primary surface's pitch
+?g_surface@@3PAPAUIDirectDrawSurface@@A	1002BEEC	the primary surface and the back buffer (an array: Lock indexes it)
+?g_writeonly@@3HA	1002BF14	the primary is write-only
+?g_clear_color@@3PAMA	100221E8	the background colour last set
+?g_cur_mode@@3PAUMode@@A	1002BF3C	the open mode
+?g_draw_off@@3HA	1002BF1C	Clear and the drawing do nothing while set
+??0Fog@@QAE@XZ	10015A40	Fog::Fog
+?g_fog_density@@3MA	10022208	the fog density
+?g_fog_end@@3MA	10022204	the fog end
+?g_fog_mode@@3HA	100221F4	the fog mode set
+?g_fog_on@@3HA	1002BF50	fog on
+?g_fog_scale@@3MA	1002220C	1 / (fog end - start)
+?g_fog_seen@@3PAMA	100221F8	the colour SetFog compares with (never written)
+?g_fog_start@@3MA	1002BF54	the fog start
+?SetFog@Device@@UAEHPBUFog@@@Z	10006DB0	Device::SetFog (the Fog type; ??_7Device@@6B@ slot +0x50)
+vdbody.cpp:_$E61	10006D70	vdbody.cpp: the fog settings' initialiser [g_haze_params]
+vdbody.cpp:_$E58	10006D80	vdbody.cpp: their constructor call [g_haze_params]
+vdbody.cpp:_$E60	10006D90	vdbody.cpp: their atexit registration
+vdbody.cpp:_$E59	10006DA0	vdbody.cpp: their destructor call (empty)
+vdbody.cpp:_$E66	100071C0	vdbody.cpp: the empty global's initialiser
+vdbody.cpp:_$E63	100071D0	vdbody.cpp: its constructor call (empty)
+vdbody.cpp:_$E65	100071E0	vdbody.cpp: its atexit registration
+vdbody.cpp:_$E64	100071F0	vdbody.cpp: its destructor call (empty)
+?g_zwrite@@3HA	100221E4	ZWRITEENABLE as last set
+?UpdateMatrices@@YAXXZ	100079A0	UpdateMatrices
+?Copy@Matrix@@QAEXABU1@@Z	10007BA0	Matrix::Copy (inline; this object's copy)
+??4Matrix@@QAEAAU0@ABU0@@Z	10007BE0	Matrix::operator= (inline; this object's copy)
+?SetInverse3@Matrix@@QAEXABU1@@Z	10015C00	Matrix::SetInverse3
+?MulRotation@Matrix@@QAEXABU1@@Z	100086E0	Matrix::MulRotation
+?Draw@AlphaList@@QAEXPAUDevice@@@Z	1000D560	AlphaList::Draw
+__imp__ClientToScreen@8	10017100	import slot
+__imp__MoveWindow@24	1001711C	import slot
+??_7Image@@6B@	1001750C	Image vtable
+??_7Object@@6B@	10017518	Object vtable
+?g_image_errors@@3PAPBDA	10024250	the image error texts
+?ErrorText@Image@@UAEPBDXZ	1000D7A0	??_7Image@@6B@ slot +0x04
+??_GImage@@UAEPAXI@Z	1000D800	??_7Image@@6B@ slot +0x00
+??_EImage@@UAEPAXI@Z	1000D800	Image vector deleting destructor (alias)
+?BytesPerPixel@Image@@QAEHH@Z	1000D820	Image::BytesPerPixel
+??1Image@@UAE@XZ	1000D940	Image::~Image
+??_GObject@@UAEPAXI@Z	1000D970	??_7Object@@6B@ slot +0x00
+??_EObject@@UAEPAXI@Z	1000D970	Object vector deleting destructor (alias)
+?Resize@Image@@UAEXHH@Z	1000D990	??_7Image@@6B@ slot +0x08
+?ErrorText@Object@@UAEPBDXZ	1000DE00	??_7Object@@6B@ slot +0x04 (a jmp to 0x1000DDF0)
+__imp__GetCurrentProcessId@0	10017010	import slot
+__imp__FindWindowA@8	100170EC	import slot
+__imp__SetFocus@4	100170F0	import slot
+__imp__InvalidateRect@12	100170F4	import slot
+__imp__BeginPaint@8	100170F8	import slot
+__imp__EndPaint@8	100170FC	import slot
+_itoa	100160D6	itoa, the old name (OLDNAMES aliases it to _itoa; vdwindow.cpp calls it so)
+?g_class_name@@3PADA	1002C2A8	the application window class name
+?g_app_hwnd@@3PAUHWND__@@A	1002C2AC	the application window
+?g_app_mode@@3HA	1002C2B0	the application window's mode
+?g_unused_list@@3U?$List@UNode@@@@A	1002C290	a list nothing uses
+?AppClassName@@YAPBDXZ	1000D9A0	AppClassName
+?AppWndProc@@YGJPAUHWND__@@IIJ@Z	1000DB20	AppWndProc
+?RegisterAppClass@@YAXXZ	1000DD40	RegisterAppClass
+vdwindow.cpp:_$E12	1000DA80	vdwindow.cpp: the unused list's initialiser [g_unused_list]
+vdwindow.cpp:_$E9	1000DA90	vdwindow.cpp: its constructor call [g_unused_list]
+vdwindow.cpp:_$E11	1000DAB0	vdwindow.cpp: its atexit registration [g_unused_list]
+vdwindow.cpp:_$E10	1000DAC0	vdwindow.cpp: its destructor call [g_unused_list]
+?SetUnused10@PlaneSet@@QAEXH@Z	10015490	PlaneSet::SetUnused10
+?SetUnused14@PlaneSet@@QAEXH@Z	100154C0	PlaneSet::SetUnused14
+vdstring.cpp:_$E12	100154F0	vdstring.cpp: the first empty global's initialiser
+vdstring.cpp:_$E9	10015500	vdstring.cpp: its constructor call (empty)
+vdstring.cpp:_$E11	10015510	vdstring.cpp: its atexit registration
+vdstring.cpp:_$E10	10015520	vdstring.cpp: its destructor call (empty)
+vdstring.cpp:_$E17	10015530	vdstring.cpp: the second empty global's initialiser
+vdstring.cpp:_$E14	10015540	vdstring.cpp: its constructor call (empty)
+vdstring.cpp:_$E16	10015550	vdstring.cpp: its atexit registration
+vdstring.cpp:_$E15	10015560	vdstring.cpp: its destructor call (empty)
+??4String@@QAEXPBD@Z	10015590	String = text
+??4String@@QAEXABU0@@Z	100155E0	String = String (void; vdbody.cpp declares it returning String&)
+vdstring.cpp:_$E20	10015630	vdstring.cpp: the rsqrt table's initialiser [g_make_rsqrt]
+vdstring.cpp:_$E19	10015640	vdstring.cpp: the rsqrt table's constructor call [g_make_rsqrt]
+??0RsqrtTable@@QAE@XZ	10015650	RsqrtTable::RsqrtTable (fills the table)
+?g_rsqrt_table@@3PAIA	1002C65C	the inverse square root table
+?g_make_rsqrt@@3URsqrtTable@@A	1003465C	the table's static object
+vdbase.cpp:_$E4	10015720	vdbase.cpp: the immediate-mode buffer's initialiser [g_imm_buffer]
+vdbase.cpp:_$E1	10015730	vdbase.cpp: its constructor (each vertex's uv pairs) [g_imm_buffer]
+vdbase.cpp:_$E3	10015760	vdbase.cpp: its atexit registration [g_imm_buffer]
+vdbase.cpp:_$E2	10015770	vdbase.cpp: its destructor [g_imm_buffer]
+?g_imm_count@@3HA	10034660	the immediate-mode vertex count
+?g_imm_buffer@@3PAUGVertex@@A	10034668	the immediate-mode buffer
+?g_imm_mode@@3HA	10042668	the immediate-mode primitive
+?g_imm_next@@3PAUGVertex@@A	1004266C	the immediate-mode next vertex
+??0Binding@@QAE@PAUTexture@@PAUDevice@@PAUTexRec@@@Z	100159C0	Binding::Binding
+??_7Binding@@6B@	10017C8C	Binding vtable
+??_GBinding@@UAEPAXI@Z	10015A10	??_7Binding@@6B@ slot +0x00
+??_EBinding@@UAEPAXI@Z	10015A10	Binding vector deleting destructor (alias)
+??1Binding@@UAE@XZ	10015A30	Binding::~Binding (written, empty)
+?Det3@Matrix@@QBEMXZ	10015AC0	Matrix::Det3
+?Invert3@Matrix@@QAEXXZ	10015B00	Matrix::Invert3
+?InverseOf@@YAPAUMatrix@@PAU1@PBU1@@Z	10015D30	InverseOf (vdbody.cpp: Inverse3)
+?Set@Vec3@@QAEXABU1@@Z	100016D0	Vec3::Set (the game's name; vdbody.cpp: Copy)
+_?$S1@?1??InitStatic@@YAXXZ@4EA	10042A80	the guard of the static local in InitStatic (inlined in Guard10015A70's destructor)
+vdmatinv.cpp:_$E5	10015A70	vdmatinv.cpp: the guard object's initialiser
+vdmatinv.cpp:_$E2	10015A80	vdmatinv.cpp: its constructor call (empty)
+vdmatinv.cpp:_$E4	10015A90	vdmatinv.cpp: its atexit registration
+vdmatinv.cpp:_$E3	10015AA0	vdmatinv.cpp: its destructor call (the static local's guard)
+??0Material@@QAE@XZ	10015FF0	Material::Material
+??1Material@@QAE@XZ	10016050	Material::~Material
+?UpdateBlend@Material@@QAEXXZ	10016060	Material::UpdateBlend
+??HVec3@@QBE?AU0@ABU0@@Z	1000B8A0	Vec3::operator+
+?Apply@Light@@QBEXABUVec3@@0AAU2@@Z	10015E30	Light::Apply
+__ftol	1000EB3C	_ftol (the driver's CRT)
+?g_blending@@3HA	1002BF24	blending on (SetBlend)
+?g_cur_tex@@3PAUTexture@@A	1002BF30	TEXTUREHANDLE's texture as last set
+?g_src_blend@@3HA	100221C8	SRCBLEND as last set
+?g_dst_blend@@3HA	100221CC	DESTBLEND as last set
+?g_tex_mode@@3HA	10027620	the texture mode (3: both textures)
+vdbody.cpp:_$E71	10008820	vdbody.cpp: the empty global's initialiser
+vdbody.cpp:_$E68	10008830	vdbody.cpp: its constructor call (empty)
+vdbody.cpp:_$E70	10008840	vdbody.cpp: its atexit registration
+vdbody.cpp:_$E69	10008850	vdbody.cpp: its destructor call (empty)
+vdbody.cpp:_$E75	10008F00	vdbody.cpp: the destructor of FillRect's corners (atexit) [pts]
+?AddTriangle@@YAHPBUVertex@@00@Z	10008860	AddTriangle
+?BlendFactor@@YAHH@Z	10008AB0	BlendFactor
+?SetBlend@@YAXHH@Z	10008B30	SetBlend
+?Add@AlphaList@@QAEXPAUVertex@@HPBUMaterial@@@Z	10009880	AlphaList::Add
+?ProjectVertex@@YAXPAUVertex@@@Z	10009980	ProjectVertex
+?DrawLine@@YAXPBUVertex@@0@Z	10009A10	DrawLine
+?DrawFan@@YAXPAUVertex@@@Z	10009D10	DrawFan
+_?line@?1??DrawLine@@YAXPBUVertex@@0@Z@4PAU_D3DTLVERTEX@@A	1002A918	DrawLine's static line
+?g_alpha_func@@3HA	10022214	the alpha test's compare code as last set
+?g_alpha_ref@@3MA	10022210	the alpha test's reference as last set
+?g_clamp_u@@3HA	1002BF5C	TEXTUREADDRESSU clamp as last set
+?g_clamp_v@@3HA	1002BF60	TEXTUREADDRESSV clamp as last set
+?g_cur_filter@@3HA	1002BF28	the texture filter flag as last set
+?g_depth_func@@3HA	10022218	the depth test's compare code as last set
+?g_shade_none@@3HA	1002BF2C	the material's shade 0
+?g_shademode@@3HA	100221D0	SHADEMODE as last set
+vdbody.cpp:_$E79	10009F80	vdbody.cpp: the default material's initialiser [g_zero_mat]
+vdbody.cpp:_$E76	10009F90	vdbody.cpp: its constructor call [g_zero_mat]
+vdbody.cpp:_$E78	10009FA0	vdbody.cpp: its atexit registration [g_zero_mat]
+vdbody.cpp:_$E77	10009FB0	vdbody.cpp: its destructor call [g_zero_mat]
+??0Vertex@@QAE@XZ	1000B390	Vertex::Vertex (empty; folded with Vec2's)
+?Rewind@VertexPool@@QAEXXZ	1000D540	VertexPool::Rewind
+?Sort@AlphaList@@QAEXXZ	1000D650	AlphaList::Sort
+?g_fan@@3PAPAUVertex@@A	1002BF6C	g_fan: AlphaList::Draw's chain as an array
+vdbody.cpp:_$E96	1000CF20	vdbody.cpp: the first empty global's initialiser
+vdbody.cpp:_$E93	1000CF30	vdbody.cpp: its constructor call (empty)
+vdbody.cpp:_$E95	1000CF40	vdbody.cpp: its atexit registration
+vdbody.cpp:_$E94	1000CF50	vdbody.cpp: its destructor call (empty)
+vdbody.cpp:_$E101	1000CF60	vdbody.cpp: the second empty global's initialiser
+vdbody.cpp:_$E98	1000CF70	vdbody.cpp: its constructor call (empty)
+vdbody.cpp:_$E100	1000CF80	vdbody.cpp: its atexit registration
+vdbody.cpp:_$E99	1000CF90	vdbody.cpp: its destructor call (empty)
+?TransformVertex@@YAXPAUVertex@@ABUVec3@@@Z	1000AA80	TransformVertex (cdecl; after DrawPoints)
+??0SegVertex@@QAE@XZ	1000B390	SegVertex::SegVertex (empty; folded with the other empty constructors)
+?Clamp1@Vec3@@QAEXXZ	1000B910	Vec3::Clamp1 (out of line after DrawTriangles)
+?UVOrTint@@YAXPBUGVertex@@@Z	1000B930	UVOrTint (cdecl)
+_?$S83@?3??DrawLines@Device@@UAEXPBUGVertex@@H@Z@4EA	100274E8	DrawLines' static guard
+vdbody.cpp:_$E82	1000AC60	vdbody.cpp: DrawPoints' point destructor (empty)
+vdbody.cpp:_$E84	1000AF80	vdbody.cpp: DrawLines' ends destructor [line_pair]
+vdbody.cpp:_$E87	1000B3A0	vdbody.cpp: DrawLineStrip's segment destructor
+vdbody.cpp:_$E86	1000B3D0	vdbody.cpp: DrawLineStrip's last point destructor (empty)
+??4Vec3@@QAEXABU0@@Z	100016D0	Vec3::operator= (out of line; folded with Vec3::Set)
+??4Vec2@@QAEXABU0@@Z	1000C0E0	Vec2::operator= (out of line after DrawTriStrip)
+?MulBy@Vec3@@QAEXABU1@@Z	1000C100	Vec3::MulBy (out of line after DrawTriStrip)
+?CopyData@Vertex@@QAEXABU1@@Z	1000C1C0	Vertex::CopyData (out of line after DrawTriStrip)
+?FacesCamera@@YAHABUVec3@@0@Z	1000C210	FacesCamera (cdecl; out of line after DrawTriStrip)
+?LightVertex@Device@@QAEXPBUGVertex@@@Z	1000C280	Device::LightVertex (out of line after DrawTriStrip)
+vdbody.cpp:_$E89	1000C400	vdbody.cpp: DrawTriStrip's vertices destructor [cache]
+vdbody.cpp:_$E92	1000C980	vdbody.cpp: DrawTriFan's last vertex destructor (empty in the original)
+vdbody.cpp:_$E91	1000C990	vdbody.cpp: DrawTriFan's first vertex destructor (empty)
+??_7TexRec@@6B@	100173F0	TexRec's vtable
+_IID_IDirect3DDevice	100171F8	IID_IDirect3DDevice (the driver's own copy)
+??_7DevRec@@6B@	10017318	DevRec's vtable
+_IID_IDirect3DMMXDevice	100171B8	IID_IDirect3DMMXDevice (the driver's own copy)
+?AddMode@DevRec@@QAEXPAUMode@@@Z	100037A0	DevRec::AddMode
+?EnumDevicesCallback@@YGJPAU_GUID@@PAD1PAU_D3DDeviceDesc@@2PAX@Z	10002EC0	EnumDevicesCallback
+?EnumModesCallback@@YGJPAU_DDSURFACEDESC@@PAX@Z	10003340	EnumModesCallback
+?NoErrorText@@YAPBDXZ	1000DDF0	NoErrorText (the image base's error text, vdimgerr.cpp: ALIBI's Object::NoErrors)
+?SetRotation@Matrix@@QAEXABU1@@Z	10007F60	Matrix::SetRotation
+??1MathMatrix@@QAE@XZ	10002000	MathMatrix::~MathMatrix (empty, out of line, folded)
+??0MathMatrixC@@QAE@XZ	1000B390	MathMatrixC::MathMatrixC (empty, out of line, folded)
+?Inverse3@@YA?AUMathMatrix@@ABUMatrix@@@Z	10015D30	Inverse3
+??DMatrix@@QBE?AUMathMatrix@@ABU0@@Z	10007C50	Matrix::operator* (returning MathMatrix)
+?CameraInObject@@YA?AUMathMatrix@@ABUMatrix@@0@Z	10007D30	CameraInObject (returning MathMatrix)
+?Diagonal@@YA?AUMathMatrix@@MMM@Z	100081C0	Diagonal (returning MathMatrix)
+?Ortho@@YA?AURowMatrix@@MMMMMM@Z	100083D0	Ortho (returning RowMatrix)
+??GVec3@@QBE?AUVec3V@@ABU0@@Z	10007B70	Vec3::operator- (vdbody.cpp: returns a Vec3V)
+??HVec3@@QBE?AUVec3V@@ABU0@@Z	1000B8A0	Vec3::operator+ (vdbody.cpp: returns a Vec3V)
+??DVec3@@QBE?AUVec3V@@M@Z	10009820	Vec3::operator*(float) (vdbody.cpp: returns a Vec3V)
+??DVec3@@QBE?AUVec3V@@ABU0@@Z	10009850	Vec3::operator*(const Vec3 &) (vdbody.cpp: returns a Vec3V)
+?Cross@@YA?AUVec3V@@ABUVec3@@0@Z	1000B8D0	Cross (vdbody.cpp: returns a Vec3V)
+?FaceNormal3@@YA?AUVec3V@@ABUVec3@@00@Z	1000C140	FaceNormal3 (vdbody.cpp: returns a Vec3V; out of line)
+?g_unused_2BEE4@@3HA	1002BEE4	a zero-initialised variable nothing refers to (a gap of the body's zero-initialised run)
+?g_unused_2BF34@@3HA	1002BF34	a zero-initialised variable nothing refers to
+?g_unused_2BF58@@3HA	1002BF58	a zero-initialised variable nothing refers to
+?g_unused_2BF64@@3HA	1002BF64	a zero-initialised variable nothing refers to
+?g_enum_device_list@@3U?$List@UDevice@@@@A	100274F0	every enumerated device
+?g_homogeneous_on@@3HA	100274FC	g_homogeneous_on (SetProject's flag)
+?g_zero_mat@@3UMaterial@@A	10027500	the default material (SetMaterial(0))
+_?tex_uv@?1??DrawSprite@Device@@UAEXPBX@Z@4PAY01MA	10027540	DrawSprite's static texture coordinates
+_?sp@?1??DrawSprite@Device@@UAEXPBX@Z@4PAY02MA	10027550	DrawSprite's static corners
+?g_unreferenced_10027568@@3UUnknown10001270@@A	1002756C	a variable nothing refers to (placeholder; 0x10027568 is where the gap it fills begins)
+?g_viewer_to_object@@3UMatrix@@A	10027570	the camera in the object's space
+_?prev_vert@?O@??DrawTriFan@Device@@UAEXPBUGVertex@@H@Z@4UFanVertex@@A	100275B0	DrawTriFan's static last vertex (a FanVertex)
+_?first@?4??DrawLineStrip@Device@@UAEXPBUGVertex@@H@Z@4UVertex@@A	100275E8	DrawLineStrip's static last point
+?g_dummy_27624@@3UUnknown10001270@@A	10027624	a variable nothing refers to (placeholder named by its .bss address)
+_?line_pair@?3??DrawLines@Device@@UAEXPBUGVertex@@H@Z@4PAUVertex@@A	10027628	DrawLines' static ends
+_?pts@?4??FillRect@Device@@UAEXHHHH@Z@4PAUVertex@@A	10027698	FillRect's static corners
+?g_haze_params@@3UFog@@A	10027778	SetFog's last settings
+?g_unknown_10027794@@3UUnknown100071C0@@A	10027794	a variable nothing refers to (placeholder named by its .bss address)
+?g_view_centre_xy@@3PAMA	10027798	the viewport's centre
+?g_trans_store@@3UAlphaList@@A	100277A0	g_trans_store (the polygons held back to the end of the frame)
+?g_cull_either_mask@@3IA	100277B8	the outcodes of any vertex of the polygon
+?g_dummy_277BC@@3UUnknown10008820@@A	100277BC	a variable nothing refers to (placeholder named by its .bss address)
+?g_projection_xform@@3UMatrix@@A	100277C0	the projection
+?g_unused_floats@@3PAMA	10027800	written by ResetStates only
+?g_unref_2780C@@3UUnknown1000CF20@@A	1002780C	a variable nothing refers to (placeholder named by its .bss address)
+?g_world_mat@@3UMatrix@@A	10027810	the object matrix
+?g_effective_shading@@3HA	10027850	the material's shade with state bit 1 (SetState)
+?g_object_to_screen@@3UMatrix@@A	10027858	object -> clip space
+?g_backdrop_material@@3PAUIDirect3DMaterial@@A	10027898	the background material
+?g_magnify@@3MA	1002789C	Project's depth scale
+?g_frustum_plane_set@@3UPlaneSet@@A	100278A0	g_frustum_plane_set (the view frustum's six planes)
+?g_edge_planes@@3UPlaneSet@@A	100278B0	g_edge_planes (the screen edges' six planes)
+?g_window_upper@@3UPoint2@@A	100278C0	the viewport's bottom right (vdbody.cpp's plain type)
+?g_tris@@3PAU_D3DTLVERTEX@@A	100278C8	the batched screen-space triangles
+?g_texture2_mode@@3HA	1002A8C8	the material's tex2_mode
+?g_unreferenced_2A8CC@@3UUnknown1000CF20@@A	1002A8CC	a variable nothing refers to (placeholder named by its .bss address)
+?g_window_min@@3UPoint2@@A	1002A8D0	the viewport's top left (vdbody.cpp's plain type)
+_?pivot@?O@??DrawTriFan@Device@@UAEXPBUGVertex@@H@Z@4UVertex@@A	1002A8D8	DrawTriFan's static first vertex
+?g_clip_both@@3IA	1002A910	the outcodes of every vertex of the polygon
+?g_clip_max_z@@3MA	1002A914	the far clip distance
+?g_reserved2A958@@3PAU_D3DTLVERTEX@@A	1002A958	a variable nothing refers to (placeholder named by its .bss address)
+_g_current_chain	1002B958	the polygon being drawn (vdbody.cpp, static)
+?g_alpha_type@@3HA	1002B95C	the material's alpha mode
+_g_work_v	1002B960	the vertex the drawing code is filling (vdbody.cpp, static)
+?g_material_tex@@3PAUTexture@@A	1002B964	the material's first texture
+?g_material_second_tex@@3PAUTexture@@A	1002B968	the material's second texture
+?g_listed_drvs@@3U?$List@UDrvRec@@@@A	1002B970	the enumerated DirectDraw drivers
+_?$S90@?O@??DrawTriFan@Device@@UAEXPBUGVertex@@H@Z@4EA	1002B97C	DrawTriFan's static guard
+?g_depth_coef_f@@3MA	1002B980	z and w scale without the driver projecting
+?g_defer_alpha@@3HA	1002B984	blended polygons held back to the end of the frame
+_?$S85@?4??DrawLineStrip@Device@@UAEXPBUGVertex@@H@Z@4EA	1002B988	DrawLineStrip's static guard
+?g_this_face_colour@@3UVec3@@A	1002B990	a flat-shaded face's lit colour
+?g_drop_back_faces_on@@3HA	1002B99C	state bit 4 (SetState) and the material not two-sided
+_?tri_in@?1??AddTriangle@@YAHPBUVertex@@00@Z@4PAPBU2@A	1002B9A0	AddTriangle's static vertex pointers
+_?segment@?4??DrawLineStrip@Device@@UAEXPBUGVertex@@H@Z@4PAUStaticEndVertex@@A	1002B9B0	DrawLineStrip's static segment
+_?pt_out@?4??DrawPoints@Device@@UAEXPBUGVertex@@H@Z@4UVertex@@A	1002BA20	DrawPoints' static point
+_g_vtx_pool_obj	1002BA58	g_vtx_pool_obj (the transformed-vertex pool) (vdbody.cpp, static)
+?g_idev_matches@@3U?$List@UDevice@@@@A	1002BA80	GetIDevices' result
+?g_object_view_tm@@3UMatrix@@A	1002BA90	object -> view
+_?cache@?9??DrawTriStrip@Device@@UAEXPBUGVertex@@H@Z@4PAUSegVertex@@A	1002BAD0	DrawTriStrip's static last two vertices
+?g_clip_near_z_plane@@3MA	1002BB40	the near clip distance
+?g_wnd_mode_info@@3UMode@@A	1002BB48	the mode of a windowed device
+?g_caps_device_info@@3UDDCAPS6@@A	1002BB68	the open driver's HAL capabilities
+_?$S81@?4??DrawPoints@Device@@UAEXPBUGVertex@@H@Z@4EA	1002BCE4	DrawPoints' static guard
+?g_face_normal_vec@@3UVec3@@A	1002BCE8	the face normal of the triangle being drawn
+?g_draw_caps_software_info@@3UDDCAPS6@@A	1002BCF8	the open driver's HEL capabilities
+?g_perspective_proj@@3HA	1002BE74	1 after SetPerspective, 0 after SetOrtho
+_?$S88@?9??DrawTriStrip@Device@@UAEXPBUGVertex@@H@Z@4EA	1002BE78	DrawTriStrip's static guard
+?g_unused2BE7C@@3UUnknown100019F0@@A	1002BE7C	a variable nothing refers to (placeholder named by its .bss address)
+_?to@?1??AddTriangle@@YAHPBUVertex@@00@Z@4PAPAU_D3DTLVERTEX@@A	1002BE80	AddTriangle's static batch pointers
+?g_camera_world_frame@@3UMatrix@@A	1002BE90	the camera matrix
+?g_viewport_half@@3PAMA	1002BED0	the viewport's half size
+_?$S74@?4??FillRect@Device@@UAEXHHHH@Z@4EA	1002BED8	FillRect's static guard
+?g_dither@@3HA	1002C29C	g_dither (the dithering flag the app window keeps)
+?g_class_a@@3PADA	1002C2A0	g_class_a (the helper windows' class name)
+?g_class_b@@3PADA	1002C2A4	g_class_b (the second window class name)

@@ -1,0 +1,44 @@
+addr	name	verified_by	notes
+00424e50	Particles_ctor	both	thiscall ret 4; sprite node ctor 0x461B50 + base vtable 0x47614C; test_particles_* + race checkpoints 0.000%
+00427be0	Particles_dtor	both	base dtor (vtable, then sprite node dtor 0x461D10)
+00427bc0	Particles_Delete	selftest	base scalar deleting dtor (vtable 0x47614C slot 0, never called: abstract)
+00427c10	Vec3_Scaled	both	cdecl out = s*v via 0x401CC0, float as raw bits; test_particles_scaled
+00427360	DamageSmoke_ctor	both	thiscall ret 0Ch, device arg unused; 5 cases (n=40,1,7,0) rand state + full state + tex upload calls identical; game main 0x41A022
+00427680	DamageSmoke_dtor	selftest	frees in original order; via deleting dtor in test (race teardown not in checkpoints)
+00427cc0	DamageSmoke_Delete	selftest	vtable slot 0
+00427790	DamageSmoke_Setup	both	ret 8, returns Texture_Upload result; quirks kept: material loop hard-coded to 40, pixel loop over Texture+0x14 words
+00427820	DamageSmoke_Init	both	vtable slot 3, scale raw bits; CRT rand (5 per sprite)
+004279d0	DamageSmoke_Update	both	vtable slot 4; 300 frames moving node + emit toggles + re-Init identical; runs every race frame (emit only when car damage >= 300, not reached in checkpoints)
+00424e70	Sparks_ctor	selftest	unused class (vtable 0x476160); test_particles_sparks: ctor/Init/200 Updates vs original, 5 counts
+00425070	Sparks_dtor	selftest	unused class
+00427bf0	Sparks_Delete	selftest	unused class
+00425130	Sparks_Init	selftest	unused class
+004252a0	Sparks_Update	selftest	unused class
+00425430	Flame_ctor	selftest	unused class (vtable 0x47617C); test_particles_flame
+00425740	Flame_dtor	selftest	unused class
+00427c40	Flame_Delete	selftest	unused class
+00425850	Flame_Init	selftest	unused class
+00425a00	Flame_Update	selftest	unused class; original bug kept: colour decays from material 0
+00425c30	Explosion_ctor	selftest	unused class (vtable 0x476198); test_particles_explosion
+00425f60	Explosion_dtor	selftest	unused class
+00427c60	Explosion_Delete	selftest	unused class
+00426070	Explosion_Init	selftest	unused class
+00426290	Explosion_Update	selftest	unused class; original bug kept: colour decays from material 0
+00426480	Dust_ctor	selftest	unused class (vtable 0x4761B0), one shared Material; test_particles_dust
+00426750	Dust_dtor	selftest	unused class
+00427c80	Dust_Delete	selftest	unused class
+00426850	Dust_Init	selftest	unused class
+004269e0	Dust_Update	selftest	unused class; respawn test on pre-increment age (unlike the others)
+00426af0	FireSmoke_ctor	selftest	unused class (vtable 0x4761D8); test_particles_firesmoke
+00426e20	FireSmoke_dtor	selftest	unused class
+00427ca0	FireSmoke_Delete	selftest	unused class
+00426f30	FireSmoke_Init	selftest	unused class
+004270d0	FireSmoke_Update	selftest	unused class; _ftol reproduced inline (fistp qword, truncation)
+00420850	SectionTemplate_ctor	both	src/objects; vector-ctor element of the static array 0x5B48C0 (8 x 0x2C, static init 0x40C470)
+00420870	SectionTemplate_dtor	both	src/objects; pair of 0x420850 (atexit)
+00420a40	TrackSection_Delete	selftest	src/objects; scalar deleting dtor -> 0x40DBF0; race teardown only, verified by reading; selftest test_objects_deleting_dtors
+00420af0	Scenery_Delete	selftest	src/objects; scalar deleting dtor -> 0x411170; race teardown only, verified by reading; selftest test_objects_deleting_dtors
+00420b50	Light_Delete	selftest	src/objects; on lights built by 0x460310, flags 0 and 1
+00420b70	Light_dtor	selftest	src/objects; vtable 0x475C0C then Node dtor 0x45B460
+00427fa0	Config_Atof	both	src/objects; cdecl atof wrapper, double in ST0
+00427fb0	GameConfig_ctor	both	src/objects; ar.dat/conf.txt + missing + 6 synthetic files identical; LF quirk kept; deviation: lines > 255 chars no longer smash the stack

@@ -1,0 +1,3 @@
+addr	name	verified_by	notes
+launcher:00401170	LauncherMain	screenshot	rebuilt autobahn.exe; WinExec replaced by suspended start + inject
+launcher:004010a0	LauncherWndProc	screenshot	WM_USER=exit, WM_USER+1=restart game

@@ -1,0 +1,270 @@
+# Written by tools/matching/uncalled.py: functions of the project that their program never uses
+# referred to by: nothing, or only code and data that is never used itself (unused)
+program	addr	file	name	referred to by
+ar.bin	004010b0	vec3.cpp	LensFlare::LensFlare(sun, scene) (unreferenced)	nothing
+ar.bin	00401110	vec3.cpp	LensFlare::LensFlare(material, scene) (unreferenced)	nothing
+ar.bin	004013f0	vec3.cpp	LensFlare::LoadShared (unreferenced)	nothing
+ar.bin	00401d20	vec3.cpp	GroundProbe (g_ground_probe getter)	nothing
+ar.bin	00402230	car.cpp	CarLimiter::Apply	nothing
+ar.bin	004022c0	car.cpp	CarGear::Scale	nothing
+ar.bin	004022d0	car.cpp	CarGear::BlendByHeight (unreferenced; class by position)	nothing
+ar.bin	00402660	car.cpp	ProjectOut (Vec3_ProjectOut)	nothing
+ar.bin	00402990	car.cpp	CarPart6FE4::Value (names unknown)	nothing
+ar.bin	004048f0	car.cpp	empty method with an EH frame (class unknown; unreferenced)	nothing
+ar.bin	00404920	car.cpp	empty method (class unknown; unreferenced)	nothing
+ar.bin	00405e10	car.cpp	Car::DebugDraw (Car_DebugDraw, unreferenced)	nothing
+ar.bin	00406760	car.cpp	Car::DebugDraw: atexit destructor of its static vertices [p]	unused
+ar.bin	00406a60	car.cpp	CarCoach::~CarCoach	nothing
+ar.bin	00406d50	car.cpp	CarSaloon1::~CarSaloon1	nothing
+ar.bin	00407040	car.cpp	CarSaloon2::~CarSaloon2	nothing
+ar.bin	00407320	car.cpp	CarHatch1::~CarHatch1	nothing
+ar.bin	00407610	car.cpp	CarPorsche::~CarPorsche	nothing
+ar.bin	004078f0	car.cpp	CarCoupe::~CarCoupe	nothing
+ar.bin	00407be0	car.cpp	CarHatch2::~CarHatch2	nothing
+ar.bin	00407ed0	car.cpp	CarVan1::~CarVan1	nothing
+ar.bin	00408170	car.cpp	CarVan2::~CarVan2	nothing
+ar.bin	00409a60	intro.cpp	SRand (game random seed)	nothing
+ar.bin	0040b320	intro.cpp	Double8To16 (Screen_Double8To16)	nothing
+ar.bin	0040ba50	game.cpp	Game_Run (unreferenced start-up)	nothing
+ar.bin	0040bb30	game.cpp	Race_SRand	nothing
+ar.bin	0040c600	game.cpp	GameTimer::CyclesPerUs (unreferenced)	nothing
+ar.bin	0040c7b0	game.cpp	TrackLimiter::DebugDraw (unreferenced)	nothing
+ar.bin	0040c930	game.cpp	TrackLimiter::DebugDraw: atexit destructor of its static vertices [border_pts]	unused
+ar.bin	0040db20	game.cpp	TrackSection::TrackSection(int, int, int, int) (no callers)	nothing
+ar.bin	0040dd10	game.cpp	TrackSection::FindNode	unused
+ar.bin	0040dd70	game.cpp	TrackSection::ClearFailed (its four arguments unused)	unused
+ar.bin	0040e680	game.cpp	TrackSection::Unload (Section_Unload; no callers)	nothing
+ar.bin	0040e710	game.cpp	TrackSection::IsReady	nothing
+ar.bin	0040ff20	game.cpp	CopyPackedRows (Image_CopyPackedRows; unreferenced)	nothing
+ar.bin	00410830	game.cpp	Debug_Nearest (unreferenced)	nothing
+ar.bin	00410ba0	game.cpp	Debug_Nearest: atexit destructor of its static vertices [marker_vtx]	unused
+ar.bin	00411180	game.cpp	Scenery::IsOk	nothing
+ar.bin	004111a0	game.cpp	Scenery::UploadTextures	nothing
+ar.bin	00411900	game.cpp	Debug_DrawLaneLines (unreferenced)	nothing
+ar.bin	00411ad0	game.cpp	Debug_DrawLaneLines: atexit destructor of its static vertices [v]	unused
+ar.bin	00411cd0	game.cpp	TrafficCar::SetDist	nothing
+ar.bin	00411f50	game.cpp	TrafficCar::~TrafficCar	nothing
+ar.bin	00415a50	game.cpp	0x415A50 (returns its argument; name unknown)	nothing
+ar.bin	00420d20	fetimer.cpp	FeTimer::CyclesPerUs (unreferenced)	nothing
+ar.bin	00420f90	mainmenu.cpp	Fe_BlendRGBA_over_RGB (unreferenced)	nothing
+ar.bin	00421510	mainmenu.cpp	FeScreen::ShowCdScreen (FeScreen_ShowCdScreen)	nothing
+ar.bin	00422cc0	mainmenu.cpp	Fe_GetLevel	nothing
+ar.bin	00422d20	mainmenu.cpp	Fe_GetFromName	nothing
+ar.bin	00422d30	mainmenu.cpp	Fe_GetToName	nothing
+ar.bin	00422d50	mainmenu.cpp	Fe_GetZero	nothing
+ar.bin	004248c0	feblend.cpp	Fe_AlphaBlendRow (through g_blend_row, by Fe_AlphaBlendRect, which nothing calls)	unused
+ar.bin	00424970	feblend.cpp	Fe_SelectBlender (unreferenced)	nothing
+ar.bin	004249c0	feblend.cpp	Fe_AlphaBlendRowMMX (through g_blend_row, by Fe_AlphaBlendRect, which nothing calls)	unused
+ar.bin	00424a30	feblend.cpp	Fe_SetBlendOpacity (unreferenced)	nothing
+ar.bin	00424a90	feblend.cpp	Fe_AlphaBlendRect (unreferenced)	nothing
+ar.bin	00424e70	particles.cpp	Sparks::Sparks	nothing
+ar.bin	00425070	particles.cpp	Sparks::~Sparks	unused
+ar.bin	00425130	particles.cpp	Sparks::Init	unused
+ar.bin	004252a0	particles.cpp	Sparks::Update	unused
+ar.bin	00425430	particles.cpp	Flame::Flame	nothing
+ar.bin	00425740	particles.cpp	Flame::~Flame	unused
+ar.bin	00425850	particles.cpp	Flame::Init	unused
+ar.bin	00425a00	particles.cpp	Flame::Update	unused
+ar.bin	00425c30	particles.cpp	Explosion::Explosion	nothing
+ar.bin	00425f60	particles.cpp	Explosion::~Explosion	unused
+ar.bin	00426070	particles.cpp	Explosion::Init	unused
+ar.bin	00426290	particles.cpp	Explosion::Update	unused
+ar.bin	00426480	particles.cpp	Dust::Dust	nothing
+ar.bin	00426750	particles.cpp	Dust::~Dust	unused
+ar.bin	00426850	particles.cpp	Dust::Init	unused
+ar.bin	004269e0	particles.cpp	Dust::Update	unused
+ar.bin	00426af0	particles.cpp	FireSmoke::FireSmoke	nothing
+ar.bin	00426e20	particles.cpp	FireSmoke::~FireSmoke	unused
+ar.bin	00426f30	particles.cpp	FireSmoke::Init	unused
+ar.bin	004270d0	particles.cpp	FireSmoke::Update	unused
+ar.bin	00427bf0	particles.cpp	Sparks: scalar deleting destructor	unused
+ar.bin	00427c40	particles.cpp	Flame: scalar deleting destructor	unused
+ar.bin	00427c60	particles.cpp	Explosion: scalar deleting destructor	unused
+ar.bin	00427c80	particles.cpp	Dust: scalar deleting destructor	unused
+ar.bin	00427ca0	particles.cpp	FireSmoke: scalar deleting destructor	unused
+ar.bin	00427f40	savedata.cpp	SaveData::Driver	nothing
+ar.bin	00427f50	savedata.cpp	SaveData::Track	nothing
+ar.bin	00427f60	savedata.cpp	SaveData::Car	nothing
+ar.bin	00427f70	savedata.cpp	SaveData::CarVariant	nothing
+ar.bin	00427f80	savedata.cpp	SaveData::Input	nothing
+ar.bin	00427f90	savedata.cpp	SaveData::Options	nothing
+ar.bin	004281e0	config.cpp	GameConfig::~GameConfig (Alibi_Nop_4281E0)	nothing
+ar.bin	004281f0	config.cpp	GameConfig::SetWeather	nothing
+ar.bin	00428670	font3d.cpp	Font3D::Font3D(strip) (Font3D_ctor_image)	nothing
+ar.bin	00428700	font3d.cpp	Font3D::Font3D(color, alpha) (Font3D_ctor_images)	nothing
+ar.bin	004287c0	font3d.cpp	Font3D_MergeAlpha	unused
+ar.bin	00428970	font3d.cpp	Font3D::Font3D(colorfile, alphafile) (Font3D_ctor_files)	nothing
+ar.bin	004290f0	font3d.cpp	Font3D::IsReady	nothing
+ar.bin	00429130	cdscan.cpp	Cd_FindDrive (unreferenced)	nothing
+ar.bin	00429210	cdscan.cpp	Cd_HasFiles	unused
+ar.bin	004294f0	alibiimage.cpp	Image::Image(file, flags) (unreferenced)	nothing
+ar.bin	00429530	alibiimage.cpp	Image::Image(file, opts) (unreferenced; the same code)	nothing
+ar.bin	00429940	alibiimage.cpp	Image::Save(file)	nothing
+ar.bin	00429950	alibiimage.cpp	Image::Save(file, flags)	unused
+ar.bin	0042b630	alibiimage.cpp	Image::AdjustHslPixels (Image_AdjustHslPixels)	unused
+ar.bin	0042ba30	alibiimage.cpp	Image::AdjustHsl (Image_AdjustHsl)	nothing
+ar.bin	0042bbd0	alibiimage.cpp	Image::Stub1 (unreferenced, returns 0)	nothing
+ar.bin	0042bbe0	alibiimage.cpp	Image::Stub2 (unreferenced, returns 0)	nothing
+ar.bin	0042bc80	alibiobject.cpp	Alibi_Rand (unreferenced)	nothing
+ar.bin	0042bf80	alibiobject.cpp	Alibi_InitConsole (dead code)	unused
+ar.bin	0042bfb0	alibiobject.cpp	Alibi_SetInstance	unused
+ar.bin	0042c420	alibiobject.cpp	AppInfo::Shutdown	nothing
+ar.bin	0042c450	alibiobject.cpp	AppInfo::TotalPhys	nothing
+ar.bin	0042c470	alibiobject.cpp	AppInfo::AvailPhys	nothing
+ar.bin	0042c490	alibiobject.cpp	AppInfo::TotalVirtual	nothing
+ar.bin	0042c4b0	alibiobject.cpp	AppInfo::AvailVirtual	nothing
+ar.bin	0042c4d0	alibiobject.cpp	AppInfo::SetConsoleTitle	nothing
+ar.bin	0042c4f0	alibiobject.cpp	AppInfo::Exit	nothing
+ar.bin	0042c600	alibiapp.cpp	App_ClassNameB	unused
+ar.bin	0042cc40	alibiapp.cpp	App_RegisterClassB	unused
+ar.bin	0042cce0	alibiapp.cpp	App_UnregisterClassB	unused
+ar.bin	0042cde0	alibiapp.cpp	AppWin_CreateSmall	nothing
+ar.bin	0042cef0	alibiapp.cpp	App_Splash	unused
+ar.bin	0042d020	alibiapp.cpp	WindowList_Destroy	unused
+ar.bin	0042d740	alibisound.cpp	Sound::Sound()	nothing
+ar.bin	0042db50	alibisound.cpp	Sound::Load	nothing
+ar.bin	0042dfc0	alibisound.cpp	Sound::Pause	nothing
+ar.bin	0042e130	alibisound.cpp	Sound::Resume	nothing
+ar.bin	0042e310	alibisound.cpp	Sound::SetPan	nothing
+ar.bin	0042e400	alibisound.cpp	Sound::GetLoop	nothing
+ar.bin	0042e420	alibisound.cpp	Sound::GetVolume	nothing
+ar.bin	0042e440	alibisound.cpp	Sound::GetPan	nothing
+ar.bin	0042e4e0	alibisound.cpp	Sound::GetFrequency	nothing
+ar.bin	0042e790	alibisound.cpp	SoundRec::CreateBuffer	unused
+ar.bin	0042e840	alibisound.cpp	SoundRec::FillBuffer	unused
+ar.bin	0042e930	alibisound.cpp	lstream's complete-object destructor (out-of-line copy)	unused
+ar.bin	0042eb70	alibimouse.cpp	Mouse::SetButtonCallback	nothing
+ar.bin	0042eb80	alibimouse.cpp	Mouse::GetButtonCallback	nothing
+ar.bin	0042efd0	alibijoy.cpp	Acquire@JoyState	nothing
+ar.bin	0042efe0	alibijoy.cpp	Unacquire@JoyState	nothing
+ar.bin	0042f060	alibijoy.cpp	CreateEffect@JoyState	unused
+ar.bin	0042f210	alibijoy.cpp	JoyEffect::JoyEffect	unused
+ar.bin	0042f220	alibijoy.cpp	JoyEffect::~JoyEffect	unused
+ar.bin	0042f250	alibijoy.cpp	Start@JoyEffect	unused
+ar.bin	0042f270	alibijoy.cpp	Stop@JoyEffect	unused
+ar.bin	0042f290	alibijoy.cpp	IsPlaying@JoyEffect	unused
+ar.bin	0042f450	alibijoy.cpp	CreateEffect@JoyDevice	unused
+ar.bin	0042f4e0	alibijoy.cpp	Joystick::Joystick(int)	nothing
+ar.bin	0042f610	alibijoy.cpp	GetZ@Joystick	nothing
+ar.bin	0042f640	alibijoy.cpp	GetRX@Joystick	nothing
+ar.bin	0042f670	alibijoy.cpp	GetRY@Joystick	nothing
+ar.bin	0042f6a0	alibijoy.cpp	GetRZ@Joystick	nothing
+ar.bin	0042f6d0	alibijoy.cpp	GetButtons@Joystick	nothing
+ar.bin	0042f700	alibijoy.cpp	ButtonDown@Joystick	nothing
+ar.bin	0042f740	alibijoy.cpp	Stub1@Joystick	nothing
+ar.bin	0042f750	alibijoy.cpp	Stub2@Joystick	nothing
+ar.bin	0042f760	alibijoy.cpp	Stub3@Joystick	nothing
+ar.bin	0042f770	alibijoy.cpp	Stub4@Joystick	nothing
+ar.bin	0042f780	alibijoy.cpp	ButtonCount@Joystick	nothing
+ar.bin	0042f7a0	alibijoy.cpp	HasForceFeedback@Joystick	nothing
+ar.bin	0042f7c0	alibijoy.cpp	NewEffect@Joystick	nothing
+ar.bin	0042f7f0	alibijoy.cpp	JoyEffect's deleting destructor	unused
+ar.bin	0042f810	alibijoy.cpp	Effect's deleting destructor	unused
+ar.bin	0042f9b0	alibikey.cpp	Keyboard::SetCharCallback	nothing
+ar.bin	0042f9c0	alibikey.cpp	Keyboard::GetCharCallback	nothing
+ar.bin	0042fb60	alibiddraw.cpp	DDraw::DDraw	nothing
+ar.bin	00430da0	alibiddraw.cpp	DDraw::LockScreen	nothing
+ar.bin	00430f20	alibiddraw.cpp	DDraw::Unlock	unused
+ar.bin	00431fc0	alibilstream.cpp	XorKey::Encrypt	nothing
+ar.bin	00432280	alibilstream.cpp	CipherKey::Encrypt	nothing
+ar.bin	00432ad0	alibilstream.cpp	lstream::lstream	nothing
+ar.bin	00432c20	alibilstream.cpp	lstream::Open	nothing
+ar.bin	00432e10	alibilstream.cpp	lstream::Read	nothing
+ar.bin	004336d0	alibilstream.cpp	lstream::ListFiles	nothing
+ar.bin	00436860	codecs.cpp	XbmCodec::Load (Xbm_Load)	unused
+ar.bin	00436e00	codecs.cpp	XbmCodec::Save (unsupported)	unused
+ar.bin	00436e10	codecs.cpp	XbmCodec::XbmCodec (not registered)	nothing
+ar.bin	00436e30	codecs.cpp	XpmCodec::Load (empty)	unused
+ar.bin	00436e50	codecs.cpp	XpmCodec::Save (unsupported)	unused
+ar.bin	00436e60	codecs.cpp	XpmCodec::XpmCodec (not registered)	nothing
+ar.bin	00436e80	codecs.cpp	XwdCodec::Load (empty)	unused
+ar.bin	00436ea0	codecs.cpp	XwdCodec::Save (unsupported)	unused
+ar.bin	00436eb0	codecs.cpp	XwdCodec::XwdCodec (not registered)	nothing
+ar.bin	00438800	neuquant.cpp	NeuQuant SRand	nothing
+ar.bin	004394e0	zipglue.c	Zip_Compress (zlib wrapper)	nothing
+ar.bin	00439fd0	compress.c	compress2 (zlib compress, ALIBI mode argument)	unused
+ar.bin	0043a2f0	pngread.c	png_read_init (libpng)	nothing
+ar.bin	0043a770	pngread.c	png_start_read_image (libpng)	nothing
+ar.bin	0043ac20	pngread.c	png_read_image (libpng)	nothing
+ar.bin	0043b280	pngtrans.c	png_set_packswap (libpng)	nothing
+ar.bin	0043b2a0	pngtrans.c	png_set_shift (libpng)	nothing
+ar.bin	0043b360	pngtrans.c	png_set_invert_mono (libpng)	nothing
+ar.bin	0043b800	pngrtran.c	png_set_strip_alpha (libpng)	nothing
+ar.bin	0043b810	pngrtran.c	png_set_dither (libpng)	nothing
+ar.bin	0043c020	pngrtran.c	png_set_gray_to_rgb (libpng)	nothing
+ar.bin	0043d5a0	pngrtran.c	png_build_grayscale_palette (libpng)	nothing
+ar.bin	0043f600	pngget.c	png_get_rowbytes (libpng)	nothing
+ar.bin	0043f610	pngget.c	png_get_channels (libpng)	nothing
+ar.bin	0043f620	pngget.c	png_get_signature (libpng)	nothing
+ar.bin	0043f630	pngget.c	png_get_bKGD (libpng)	nothing
+ar.bin	0043f660	pngget.c	png_get_cHRM (libpng)	nothing
+ar.bin	0043f730	pngget.c	png_get_hIST (libpng)	nothing
+ar.bin	0043f7e0	pngget.c	png_get_oFFs (libpng)	nothing
+ar.bin	0043f830	pngget.c	png_get_pCAL (libpng)	nothing
+ar.bin	0043f8e0	pngget.c	png_get_pHYs (libpng)	nothing
+ar.bin	0043f930	pngget.c	png_get_PLTE (libpng)	nothing
+ar.bin	0043f960	pngget.c	png_get_sBIT (libpng)	nothing
+ar.bin	0043f990	pngget.c	png_get_text (libpng)	nothing
+ar.bin	0043f9d0	pngget.c	png_get_tIME (libpng)	nothing
+ar.bin	0043fa00	pngget.c	png_get_tRNS (libpng)	nothing
+ar.bin	0043fb00	png.c	png_set_sig_bytes (libpng)	nothing
+ar.bin	0043fce0	png.c	png_destroy_info_struct (libpng)	nothing
+ar.bin	0043fdf0	png.c	png_get_io_ptr (libpng)	nothing
+ar.bin	0043fe00	png.c	png_init_io (libpng)	nothing
+ar.bin	0043fef0	jdapimin.c	jpeg_abort_decompress (libjpeg)	nothing
+ar.bin	0043ff00	jdapimin.c	jpeg_set_marker_processor (libjpeg)	nothing
+ar.bin	00440260	jdapimin.c	jpeg_input_complete (libjpeg)	nothing
+ar.bin	004402a0	jdapimin.c	jpeg_has_multiple_scans (libjpeg)	nothing
+ar.bin	004405b0	jdapistd.c	jpeg_read_raw_data (libjpeg)	nothing
+ar.bin	00440670	jdapistd.c	jpeg_start_output (libjpeg)	nothing
+ar.bin	004406e0	jdapistd.c	jpeg_finish_output (libjpeg)	nothing
+ar.bin	00440a60	jdmaster.c	jpeg_new_colormap (libjpeg)	nothing
+ar.bin	004412b0	jcapimin.c	jpeg_abort_compress (libjpeg)	nothing
+ar.bin	00441420	jcapimin.c	jpeg_write_marker (libjpeg)	nothing
+ar.bin	00441480	jcapimin.c	jpeg_write_tables (libjpeg)	nothing
+ar.bin	00441640	jcapistd.c	jpeg_write_raw_data (libjpeg)	nothing
+ar.bin	00441ee0	deflate.c	deflateInit_ (zlib)	unused
+ar.bin	00441f05	deflate.c	deflateInit2_ (zlib)	unused
+ar.bin	004421da	deflate.c	deflateSetDictionary (zlib)	nothing
+ar.bin	0044237a	deflate.c	deflateReset (zlib)	unused
+ar.bin	0044244b	deflate.c	deflateParams (zlib)	nothing
+ar.bin	00442564	deflate.c	deflate (zlib)	unused
+ar.bin	004428e6	deflate.c	putShortMSB (static) (zlib)	unused
+ar.bin	00442936	deflate.c	flush_pending (static) (zlib)	unused
+ar.bin	004429fb	deflate.c	deflateEnd (zlib)	unused
+ar.bin	00442aed	deflate.c	deflateCopy (zlib)	nothing
+ar.bin	00442b24	deflate.c	lm_init (static) (zlib)	unused
+ar.bin	00442c12	deflate.c	deflate_stored (static) (zlib)	unused
+ar.bin	00442db9	deflate.c	fill_window (static) (zlib)	unused
+ar.bin	00442ff4	deflate.c	read_buf (static) (zlib)	unused
+ar.bin	0044308c	deflate.c	deflate_fast (static) (zlib)	unused
+ar.bin	00443462	deflate.c	longest_match (static) (zlib)	unused
+ar.bin	00443791	deflate.c	deflate_slow (static) (zlib)	unused
+ar.bin	004445a7	inflate.c	inflateSetDictionary (zlib)	nothing
+ar.bin	00444665	inflate.c	inflateSync (zlib)	nothing
+ar.bin	00444940	pngerror.c	png_get_error_ptr (libpng)	nothing
+ar.bin	004449d0	pngrutil.c	png_set_crc_action (libpng)	nothing
+ar.bin	004476e0	crc32.c	get_crc_table (zlib)	nothing
+ar.bin	0044fa10	zutil.c	zlibVersion (zlib)	nothing
+ar.bin	0044fce0	trees.c	_tr_init (zlib)	unused
+ar.bin	0044fd86	trees.c	tr_static_init (static) (zlib)	unused
+ar.bin	00450031	trees.c	init_block (static) (zlib)	unused
+ar.bin	004500fa	trees.c	gen_codes (static) (zlib)	unused
+ar.bin	004501bf	trees.c	_tr_stored_block (zlib)	unused
+ar.bin	0045032f	trees.c	_tr_align (zlib)	unused
+ar.bin	00450848	trees.c	_tr_flush_block (zlib)	unused
+ar.bin	00450c63	trees.c	build_tree (static) (zlib)	unused
+ar.bin	00451003	trees.c	pqdownheap (static) (zlib)	unused
+ar.bin	004511a2	trees.c	gen_bitlen (static) (zlib)	unused
+ar.bin	004514d5	trees.c	build_bl_tree (static) (zlib)	unused
+ar.bin	0045158c	trees.c	scan_tree (static) (zlib)	unused
+ar.bin	00451729	trees.c	send_all_trees (static) (zlib)	unused
+ar.bin	00451c4c	trees.c	send_tree (static) (zlib)	unused
+ar.bin	00452724	trees.c	_tr_tally (zlib)	unused
+ar.bin	00452908	trees.c	compress_block (static) (zlib)	unused
+ar.bin	00453150	trees.c	set_data_type (static) (zlib)	unused
+ar.bin	00453202	trees.c	bi_reverse (static) (zlib)	unused
+ar.bin	00453243	trees.c	bi_flush (static) (zlib)	unused
+ar.bin	0045332c	trees.c	bi_windup (static) (zlib)	unused
+ar.bin	004533e8	trees.c	copy_block (static) (zlib)	unused
+ar.bin	00454a9e	infblock.c	inflate_set_dictionary (zlib)	unused

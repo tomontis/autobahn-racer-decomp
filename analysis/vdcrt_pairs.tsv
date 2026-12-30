@@ -1,0 +1,248 @@
+vd_addr	ar_addr	ar_port	status
+1000de10	465438	crt_ostream_vdtor	shared
+1000de3b	465463	crt_ostream_ctor	shared
+1000dea0	4654c8	crt_ostream_dtor	shared
+1000deaf	4654d7	crt_ostream_wa_vdtor	shared
+1000deda	465502	crt_ostream_wa_ctor	shared
+1000df38	465560	crt_ostream_wa_dtor	shared
+1000df4b	46531c	crt_streambuf_sputc	shared
+1000df6d	4656df	crt_cout_xc	shared
+1000df77	4656e9	crt_cout_init	shared
+1000dfbc	46572e	crt_cout_atexit	shared
+1000dfc8	46573a	crt_cout_fini	shared
+1000dfde	465750	crt_iostream_init_xc	shared
+1000dfe8	46575a	crt_iostream_init_cout	shared
+1000e00b	46577d	crt_iostream_init_atexit	shared
+1000e017	465789	crt_iostream_init_fini	shared
+1000e021	465793	crt_iostream_init_ctor	shared
+1000e046	465869	crt_ios_ctor	shared
+1000e078	46589b	crt_ios_sdtor	shared
+1000e094	4658b7	crt_ios_dtor	shared
+1000e0bd	4658e0	crt_ios_init	shared
+1000e0ec	465bab	crt_filebuf_sdtor	shared
+1000e108	465bc7	crt_filebuf_ctor_fd	shared
+1000e127	465be6	crt_filebuf_dtor	shared
+1000e16c	465c2b	crt_filebuf_close	shared
+1000e19d	465c5c	crt_filebuf_overflow	shared
+1000e20e	465ccd	crt_filebuf_underflow	shared
+1000e29e	465d5d	crt_streambuf_in_avail	shared
+1000e2ae	465d6d	crt_filebuf_seekoff	shared
+1000e2f2	465db1	crt_filebuf_sync	shared
+1000e3ca	465e89	crt_filebuf_setbuf	shared
+1000e409	46634a	crt_streambuf_ctor	shared
+1000e436	466377	crt_streambuf_sdtor	shared
+1000e452	466393	crt_streambuf_dtor	shared
+1000e476	4663b7	crt_streambuf_setbuf	shared
+1000e4aa	4663eb	crt_streambuf_xsputn	shared
+1000e500	466441	crt_streambuf_xsgetn	shared
+1000e597	4664d8	crt_streambuf_sync	shared
+1000e5ae	4664ef	crt_streambuf_allocate	shared
+1000e5cc	46650d	crt_streambuf_doallocate	shared
+1000e5f9	46653a	crt_streambuf_setb	shared
+1000e629	46656a	crt_streambuf_seekoff	shared
+1000e62f	466570	crt_streambuf_seekpos	shared
+1000e641	466582	crt_streambuf_pbackfail	shared
+1000e69d	4662e4	crt_streambuf_sputbackc	shared
+1000e6c2	466a02	crt_operator_delete	shared
+1000e6cd	4665de	crt_fpmath	shared
+1000e6e4	4665f5	crt_cfltcvt_init	shared
+1000e71c	466a0d	crt_operator_new	shared
+1000e72a			d3d.vd only (src/crt, #if CRT_VD)
+1000e7e2			d3d.vd only (src/crt, #if CRT_VD)
+1000e87f			d3d.vd only (src/crt, #if CRT_VD)
+1000e8b2	466a63	crt_onexit	shared
+1000e91f	466ad0	crt_atexit	shared
+1000e931	466ae2	crt_onexitinit	shared
+1000e960	466914		not decompiled (SEH/C++ EH, FP exceptions)
+1000e980	466934		not decompiled (SEH/C++ EH, FP exceptions)
+1000e9a2	466956		not decompiled (SEH/C++ EH, FP exceptions)
+1000ea0a	4669be		not decompiled (SEH/C++ EH, FP exceptions)
+1000ea2d	4669e1		not decompiled (SEH/C++ EH, FP exceptions)
+1000ea36	4669ea		not decompiled (SEH/C++ EH, FP exceptions)
+1000ea58	467164		not decompiled (SEH/C++ EH, FP exceptions)
+1000eb15	467221		not decompiled (SEH/C++ EH, FP exceptions)
+1000eb30	466f4f	crt_purecall	shared
+1000eb3c	466a3c	crt_ftol	shared
+1000eb63	46723c	crt_cinit	shared
+1000eb90	46727a	crt_exit_quick	shared
+1000eba1			d3d.vd only (src/crt, #if CRT_VD)
+1000ebb0	46728b	crt_doexit	shared
+1000ec49	467324	crt_initterm	shared
+1000ec63	4679fb	crt_fflush	shared
+1000ec9e	467a36	crt_flush	shared
+1000ecfa	467a92	crt_flushall	shared
+1000ed03	467a9b	crt_flsall	shared
+1000ed70	4682cb	crt_initstdio	shared
+1000ee15	468370	crt_endstdio	shared
+1000ee29	468384	crt_type_info_dtor	shared
+1000ee3e	468399	crt_type_info_sdtor	shared
+1000ee5a	46662d		not decompiled (SEH/C++ EH, FP exceptions)
+1000ee8e	466661		not decompiled (SEH/C++ EH, FP exceptions)
+1000ee95	466668		not decompiled (SEH/C++ EH, FP exceptions)
+1000ee9c	46666f		not decompiled (SEH/C++ EH, FP exceptions)
+1000eeeb	4666be		not decompiled (SEH/C++ EH, FP exceptions)
+1000ef21	4666f4		not decompiled (SEH/C++ EH, FP exceptions)
+1000ef75	466748		not decompiled (SEH/C++ EH, FP exceptions)
+1000ef9a	46676d		not decompiled (SEH/C++ EH, FP exceptions)
+1000f04e	466821		not decompiled (SEH/C++ EH, FP exceptions)
+1000f0c3	466896		not decompiled (SEH/C++ EH, FP exceptions)
+1000f140	4683b8		not decompiled (SEH/C++ EH, FP exceptions)
+1000f160	4683e0	crt_strlen	shared
+1000f1db	46845b	crt_close	shared
+1000f28e	46850e	crt_write	shared
+1000f43b	4686bb	crt_read	shared
+1000f631	4688b1	crt_lseek	shared
+1000f6cb	46894b	crt_ioinit	shared
+1000f876			d3d.vd only (src/crt, #if CRT_VD)
+1000f8a0	468b00	crt_memmove	shared
+1000fbe0	467b10	crt_memcpy	shared
+1000ff15	467f5a	crt_free	shared
+1000ff7e	46918c	crt_setdefaultprecision	shared
+1000ff90	46919e	crt_ms_p5_test_fdiv	shared
+1000ffce	4691dc	crt_ms_p5_mp_test_fdiv	shared
+1000fff7	469205	crt_forcdecpt	shared
+10010051	46925f	crt_cropzeros	shared
+1001009f	4692ad	crt_positive	shared
+100100b7	4692c5	crt_fassign	shared
+100100f5	469303	crt_cftoe	shared
+100101f9	469407	crt_cftof	shared
+100102d7	4694e5	crt_cftog	shared
+10010372	469580	crt_cftoe_g	shared
+10010399	4695a7	crt_cftof_g	shared
+100103bc	4695ca	crt_cfltcvt	shared
+1001040d	46961b	crt_shift	shared
+10010432	467ea8	crt_malloc	shared
+10010444	467eba	crt_nh_malloc	shared
+10010470	467ee6	crt_heap_alloc	shared
+100104e4	46c6d4	crt_GetLinkerVersion	shared
+10010511	46c701	crt_heap_select	shared
+10010659	46c849	crt_heap_init	shared
+100106b6			d3d.vd only (src/crt, #if CRT_VD)
+1001075e	46c29c	crt_setenvp	shared
+10010817	46c355	crt_setargv	shared
+100108b0	46c3ee	crt_parse_cmdline	shared
+10010a64	46c5a2	crt_GetEnvironmentStringsA	shared
+10010b96	46c8a6	crt_FF_MSGBANNER	shared
+10010bcf	46c8df	crt_NMSG_WRITE	shared
+10010d22	469f28	crt_realloc	shared
+10010fc2	46a1c8	crt_msize	shared
+10011023	46d12a	crt_commit	shared
+1001107a	468074	crt_calloc	shared
+1001112b	46f7af	crt_fcloseall	shared
+10011190	46f810	crt_strcmp	shared
+10011214	469640		not decompiled (SEH/C++ EH, FP exceptions)
+100112af	4696db		not decompiled (SEH/C++ EH, FP exceptions)
+10011456	469882		not decompiled (SEH/C++ EH, FP exceptions)
+100114fe	46992a		not decompiled (SEH/C++ EH, FP exceptions)
+1001155b	469987		not decompiled (SEH/C++ EH, FP exceptions)
+1001160f	469a25		not decompiled (SEH/C++ EH, FP exceptions)
+1001168a	469aa0		not decompiled (SEH/C++ EH, FP exceptions)
+10011726	469b3c		not decompiled (SEH/C++ EH, FP exceptions)
+10011730	469b46		not decompiled (SEH/C++ EH, FP exceptions)
+10011748	469b5e		not decompiled (SEH/C++ EH, FP exceptions)
+10011750	469b66		not decompiled (SEH/C++ EH, FP exceptions)
+10011796	469bac		not decompiled (SEH/C++ EH, FP exceptions)
+100117c0	469bd6		not decompiled (SEH/C++ EH, FP exceptions)
+10011978	469d8e		not decompiled (SEH/C++ EH, FP exceptions)
+1001197c	469d92		not decompiled (SEH/C++ EH, FP exceptions)
+10011984	469d9a		not decompiled (SEH/C++ EH, FP exceptions)
+100119da	469df0		not decompiled (SEH/C++ EH, FP exceptions)
+100119e3	469df9		not decompiled (SEH/C++ EH, FP exceptions)
+100119eb	469e01		not decompiled (SEH/C++ EH, FP exceptions)
+10011a10	469e30		not decompiled (SEH/C++ EH, FP exceptions)
+10011a5c	469e7c		not decompiled (SEH/C++ EH, FP exceptions)
+10011ab2	469ed2		not decompiled (SEH/C++ EH, FP exceptions)
+10011b08	46f894	crt_dosmaperr	shared
+10011b6f	46fa07	crt_free_osfhnd	shared
+10011be9	46fa81	crt_get_osfhandle	shared
+10011c26	46d19c	crt_sbh_heap_init	shared
+10011c6e	46d1e4	crt_sbh_find_block	shared
+10011c99	46d20f	crt_sbh_free_block	shared
+10011fc2	46d538	crt_sbh_alloc_block	shared
+100122cb	46d841	crt_sbh_alloc_new_region	shared
+1001237c	46d8f2	crt_sbh_alloc_new_group	shared
+10012477	46d9ed	crt_sbh_resize_block	shared
+1001276d	46dce3	crt_old_sbh_new_region	shared
+100128b1	46de27	crt_old_sbh_release_region	shared
+10012907	46de7d	crt_old_sbh_decommit_pages	shared
+100129c9	46df3f	crt_old_sbh_find_block	shared
+10012a20	46df96	crt_old_sbh_free_block	shared
+10012a65	46dfdb	crt_old_sbh_alloc_block	shared
+10012c6d	46e1e3	crt_old_sbh_alloc_block_from_page	shared
+10012d91	46e307	crt_old_sbh_resize_block	shared
+10012e3a	46fc04	crt_control87	shared
+10012e6f	46fc39	crt_controlfp	shared
+10012e85	46fc4f	crt_abstract_cw	shared
+10012f17	46fce1	crt_hw_cw	shared
+10012fa0	46c04b	crt_isctype	shared
+10013015	46fd6a	crt_tolower	shared
+100130e0	46fe35	crt_ZeroTail	shared
+10013129	46fe7e	crt_IncMan	shared
+1001317f	46fed4	crt_RoundMan	shared
+1001320b	46ff60	crt_CopyMan	shared
+10013226	46ff7b	crt_ZeroMan	shared
+10013232	46ff87	crt_IsZeroMan	shared
+1001324d	46ffa2	crt_ShrMan	shared
+100132da	47002f	crt_ld12cvt	shared
+10013446	47019b	crt_ld12tod	shared
+1001345c	4701b1	crt_ld12tof	shared
+10013472	4701c7	crt_atodbl	shared
+1001349f	4701f4	crt_atoflt	shared
+100134d0	470230	crt_strcpy	shared
+100134e0	470240	crt_strcat	shared
+100135c0	470320	crt_fptostr	shared
+10013637	470397	crt_fltout	shared
+1001369b	4703fb	crt_dtold	shared
+10013760	467e50	crt_memset	shared
+100137b8	4704b1		not decompiled (SEH/C++ EH, FP exceptions)
+100137c1	46d181	crt_callnewh	shared
+100137dc	471251	crt_strtol	shared
+100137f3	471268	crt_strtoxl	shared
+10013a10	46a240	crt_strchr	shared
+10013ad0	466b20	crt_strstr	shared
+10013b50	4673e0	crt_strncmp	shared
+10013b90	466f20	crt_chkstk	shared
+10013bbf	470e71	crt_setmbcp	shared
+10013d58	47100a	crt_getSystemCP	shared
+10013da2	471054	crt_CPtoLCID	shared
+10013dd5	471087	crt_setSBCS	shared
+10013dfe	4710b0	crt_setSBUpLow	shared
+10013f83	471235	crt_initmbctable	shared
+10013f9f	471470	crt_MessageBoxA	shared
+10014030	471500	crt_strncpy	shared
+1001412e	467493	crt_fclose	shared
+10014184	4704ba		not decompiled (SEH/C++ EH, FP exceptions)
+100141ca	470500		not decompiled (SEH/C++ EH, FP exceptions)
+100141db	470511		not decompiled (SEH/C++ EH, FP exceptions)
+100141e8	47051e		not decompiled (SEH/C++ EH, FP exceptions)
+10014204	47053a		not decompiled (SEH/C++ EH, FP exceptions)
+10014220	470556		not decompiled (SEH/C++ EH, FP exceptions)
+10014238	47056e		not decompiled (SEH/C++ EH, FP exceptions)
+1001424f	470ce6	crt_GetStringTypeA	shared
+10014398	471cb7	crt_LCMapStringA	shared
+100145bc	471a43	crt_strncnt	shared
+100145e7	471edb	crt_addl	shared
+10014608	471efc	crt_add_12	shared
+10014666	471f5a	crt_shl_12	shared
+10014694	471f88	crt_shr_12	shared
+100146c1	471fb5	crt_mtold12	shared
+10014788	470815	crt_strgtold12	shared
+10014c59	47207c	crt_I10_OUTPUT	shared
+10014eec	47271d	crt_toupper	shared
+10014fb8	46ca32	crt_freebuf	shared
+10014fe3	47230f		not decompiled (SEH/C++ EH, FP exceptions)
+10015110	47243c		not decompiled (SEH/C++ EH, FP exceptions)
+10015155	472481	crt_ld12mul	shared
+10015375	4726a1	crt_multtenpow12	shared
+100160d6	473130	crt_itoa	shared
+10016103	47315d	crt_xtoa	shared
+10016160	470730	crt_aulldiv	shared
+100161d0	4707a0	crt_aullrem	shared
+10016248			C++ EH funclet or handler stub (not decompiled)
+10016262			C++ EH funclet or handler stub (not decompiled)
+1001626c			C++ EH funclet or handler stub (not decompiled)
+10016286			C++ EH funclet or handler stub (not decompiled)
+10016290			C++ EH funclet or handler stub (not decompiled)
+1001629a			C++ EH funclet or handler stub (not decompiled)
+100162a4			C++ EH funclet or handler stub (not decompiled)
+100162ac			C++ EH funclet or handler stub (not decompiled)

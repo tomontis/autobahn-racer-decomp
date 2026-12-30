@@ -1,0 +1,250 @@
+# Compiled functions that are not in the linked programs (made by tools/matching/unlinked.py -w, which explains the verdicts)
+# program	object	function	bytes	name linked from	verdict	found at	note
+ar.bin	alibiapp.obj	??_GWinNode@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	alibiapp.obj	??_GListNode@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	alibiddraw.obj	??_GObject@@UAEPAXI@Z	32	other object	same	ar.bin 42BC10	
+ar.bin	alibiddraw.obj	?Release@Display@@UAEXXZ	1	nowhere	empty	ar.bin 401D40	
+ar.bin	alibiddraw.obj	?WaitVSync@Display@@UAEXXZ	1	nowhere	empty	ar.bin 401D40	
+ar.bin	alibiddraw.obj	??_GMode@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	alibiddraw.obj	??_GListNode@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	alibijoy.obj	??_GObject@@UAEPAXI@Z	32	other object	same	ar.bin 42BC10	
+ar.bin	alibikey.obj	??_GObject@@UAEPAXI@Z	32	other object	same	ar.bin 42BC10	
+ar.bin	alibilstream.obj	??_GFileInfo@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	alibilstream.obj	??_GListNode@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	alibimouse.obj	??_GObject@@UAEPAXI@Z	32	other object	same	ar.bin 42BC10	
+ar.bin	bounds3dge.obj	??_I@YGXPAXIHP6EX0@Z@Z	49	other object	same	ar.bin 45B110	
+ar.bin	bounds3dge.obj	??_H@YGXPAXIHP6EX0@Z@Z	42	other object	same	ar.bin 45B150	
+ar.bin	bounds3dge.obj	??1Vec2@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	camera3dge.obj	??_I@YGXPAXIHP6EX0@Z@Z	49	other object	same	ar.bin 45B110	
+ar.bin	camera3dge.obj	??_H@YGXPAXIHP6EX0@Z@Z	42	other object	same	ar.bin 45B150	
+ar.bin	camera3dge.obj	??1Vec2@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	car.obj	??1Vec3@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	car.obj	??HVec3@@QBE?AU0@ABU0@@Z	45	other object	same	ar.bin 401C60	
+ar.bin	car.obj	??DVec3@@QBE?AU0@M@Z	45	other object	same	ar.bin 401CC0	
+ar.bin	car.obj	??0Vec3@@QAE@XZ	3	nowhere	same	ar.bin 409470	
+ar.bin	car.obj	??GVec3@@QBE?AU0@ABU0@@Z	45	other object	same	ar.bin 401C90	
+ar.bin	car.obj	??1SVec@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	car.obj	??0CarHullPoint@@QAE@XZ	3	nowhere	same	ar.bin 409470	
+ar.bin	car.obj	??1CarHullPoint@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	car.obj	??1Color@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	car.obj	??0Vec2@@QAE@XZ	3	nowhere	same	ar.bin 409470	
+ar.bin	car.obj	??1Vec2@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	car.obj	??1EulerMatrix@@QAE@XZ	1	nowhere	empty	ar.bin 401D40	
+ar.bin	car.obj	??1DVec@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	car.obj	?Pad@?$FoldPad@$00@@QAEXXZ	1	nowhere	stand-in		placeholder of this project
+ar.bin	car.obj	?Pad@?$FoldPad@$01@@QAEXXZ	1	nowhere	stand-in		placeholder of this project
+ar.bin	car.obj	?Pad@?$FoldPad@$02@@QAEXXZ	1	nowhere	stand-in		placeholder of this project
+ar.bin	car.obj	?Pad@?$FoldPad@$03@@QAEXXZ	1	nowhere	stand-in		placeholder of this project
+ar.bin	car.obj	?Pad@?$FoldPad@$04@@QAEXXZ	1	nowhere	stand-in		placeholder of this project
+ar.bin	car.obj	?Pad@?$FoldPad@$05@@QAEXXZ	1	nowhere	stand-in		placeholder of this project
+ar.bin	car.obj	?Pad@?$FoldPad@$06@@QAEXXZ	1	nowhere	stand-in		placeholder of this project
+ar.bin	car.obj	?Pad@?$FoldPad@$07@@QAEXXZ	1	nowhere	stand-in		placeholder of this project
+ar.bin	car.obj	?Pad@?$FoldPad@$08@@QAEXXZ	1	nowhere	stand-in		placeholder of this project
+ar.bin	car.obj	?Pad@?$FoldPad@$09@@QAEXXZ	1	nowhere	stand-in		placeholder of this project
+ar.bin	car.obj	?Pad@?$FoldPad@$0L@@@QAEXXZ	1	nowhere	stand-in		placeholder of this project
+ar.bin	codecs.obj	??_GBmpCodec@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	codecs.obj	??_GListNode@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	codecs.obj	??_GPpmCodec@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	codecs.obj	??_GIffCodec@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	codecs.obj	??_GTgaCodec@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	codecs.obj	??_GPcxCodec@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	codecs.obj	??6ostream@@QAEAAV0@P6AAAV0@AAV0@@Z@Z	17	other object	same	ar.bin 409310	
+ar.bin	codecs.obj	?flush@@YAAAVostream@@AAV1@@Z	9	other object	same	ar.bin 409330	
+ar.bin	codecs.obj	??_GCelCodec@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	codecs.obj	??_GXbmCodec@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	codecs.obj	??_GXpmCodec@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	codecs.obj	??_GXwdCodec@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	font.obj	??1Rect@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	font3d.obj	??0Vec2@@QAE@XZ	3	nowhere	same	ar.bin 409470	
+ar.bin	font3d.obj	??1Vec2@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	frustum3dge.obj	??_EFrustumPlane@@QAEPAXI@Z	59	nowhere	compiler		
+ar.bin	frustum3dge.obj	??_H@YGXPAXIHP6EX0@Z@Z	42	other object	same	ar.bin 45B150	
+ar.bin	frustum3dge.obj	??_I@YGXPAXIHP6EX0@Z@Z	49	other object	same	ar.bin 45B110	
+ar.bin	game.obj	??6ostream@@QAEAAV0@P6AAAV0@AAV0@@Z@Z	17	other object	same	ar.bin 409310	
+ar.bin	game.obj	?flush@@YAAAVostream@@AAV1@@Z	9	other object	same	ar.bin 409330	
+ar.bin	game.obj	??0Vec3@@QAE@XZ	3	nowhere	same	ar.bin 409470	
+ar.bin	game.obj	??1Vec3@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	game.obj	??_EVec3@@QAEPAXI@Z	77	nowhere	compiler		
+ar.bin	game.obj	??0GVertex@@QAE@XZ	78	other object	same	ar.bin 409420	
+ar.bin	game.obj	??0Vec2@@QAE@XZ	3	nowhere	same	ar.bin 409470	
+ar.bin	game.obj	??1Vec2@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	game.obj	??1Color@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	game.obj	??1GVertex@@QAE@XZ	67	other object	same	ar.bin 4093D0	
+ar.bin	game.obj	??GVec3@@QBE?AU0@ABU0@@Z	45	other object	same	ar.bin 401C90	
+ar.bin	game.obj	??DVec3@@QBE?AU0@M@Z	45	other object	same	ar.bin 401CC0	
+ar.bin	game.obj	??HVec3@@QBE?AU0@ABU0@@Z	45	other object	same	ar.bin 401C60	
+ar.bin	game.obj	??1MatrixV@@QAE@XZ	1	nowhere	empty	ar.bin 401D40	
+ar.bin	game.obj	??1Vec3c@@QAE@XZ	1	nowhere	empty	ar.bin 401D40	
+ar.bin	game.obj	??1EulerMatrix@@QAE@XZ	1	nowhere	empty	ar.bin 401D40	
+ar.bin	game.obj	??1FrameMatrix@@QAE@XZ	1	nowhere	empty	ar.bin 401D40	
+ar.bin	game.obj	??1GVec@@QAE@XZ	1	nowhere	empty	ar.bin 401D40	
+ar.bin	game.obj	??1Vec3i@@QAE@XZ	1	nowhere	empty	ar.bin 401D40	
+ar.bin	game.obj	??1DirLight@@UAE@XZ	11	nowhere	same	ar.bin 420B70	
+ar.bin	game.obj	??1Params@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	gifcodec.obj	??_GGifCodec@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	gifcodec.obj	??_GListNode@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	intro.obj	??6ostream@@QAEAAV0@P6AAAV0@AAV0@@Z@Z	17	other object	same	ar.bin 409310	
+ar.bin	intro.obj	?flush@@YAAAVostream@@AAV1@@Z	9	other object	same	ar.bin 409330	
+ar.bin	jpegcodec.obj	??_GJpegCodec@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	jpegcodec.obj	??_GListNode@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	lights3dge.obj	??_GLight@@UAEPAXI@Z	36	other object	same	ar.bin 460420	
+ar.bin	lights3dge.obj	??_GDirLight@@UAEPAXI@Z	36	nowhere	same	ar.bin 460420	
+ar.bin	lists3dge.obj	??_H@YGXPAXIHP6EX0@Z@Z	42	other object	same	ar.bin 45B150	
+ar.bin	lists3dge.obj	??_I@YGXPAXIHP6EX0@Z@Z	49	other object	same	ar.bin 45B110	
+ar.bin	lists3dge.obj	??0Vec2@@QAE@XZ	3	nowhere	same	ar.bin 409470	
+ar.bin	lists3dge.obj	??1Vec2@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	load3ds.obj	??_EVec3@@QAEPAXI@Z	59	nowhere	compiler		
+ar.bin	load3ds.obj	??_EVec2@@QAEPAXI@Z	59	nowhere	compiler		
+ar.bin	load3ds.obj	??_I@YGXPAXIHP6EX0@Z@Z	49	other object	same	ar.bin 45B110	
+ar.bin	load3ds.obj	??_H@YGXPAXIHP6EX0@Z@Z	42	other object	same	ar.bin 45B150	
+ar.bin	load3dskeys.obj	??_GSceneLoader@@UAEPAXI@Z	205	other object	UNVERIFIED		ar.bin has sceneloader3dge.cpp's; this file declares LoaderBase differently, for Loader3DS's own destructor
+ar.bin	load3dskeys.obj	??_GLoader3DS@@UAEPAXI@Z	30	other object	same	ar.bin 464130	
+ar.bin	load3dskeys.obj	?Remove@?$PtrList@UObjectNode@@@@QAEXPAUObjectNode@@@Z	106	nowhere	same	ar.bin 4651E0	
+ar.bin	load3dskeys.obj	?Remove@?$PtrList@ULight@@@@QAEXPAULight@@@Z	106	nowhere	same	ar.bin 4651E0	
+ar.bin	load3dskeys.obj	?Remove@?$PtrList@UMaterial@@@@QAEXPAUMaterial@@@Z	106	nowhere	same	ar.bin 4651E0	
+ar.bin	load3dskeys.obj	??_G?$PtrLink@UObjectNode@@@@QAEPAXI@Z	25	other object	same	ar.bin 4616D0	
+ar.bin	load3dskeys.obj	?FindLink@?$PtrList@UObjectNode@@@@QAEPAU?$PtrLink@UObjectNode@@@@PAUObjectNode@@@Z	26	other object	same	ar.bin 4616F0	
+ar.bin	mainmenu.obj	??1Rect@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	mainmenu.obj	??6ostream@@QAEAAV0@P6AAAV0@AAV0@@Z@Z	17	other object	same	ar.bin 409310	
+ar.bin	mainmenu.obj	?flush@@YAAAVostream@@AAV1@@Z	9	other object	same	ar.bin 409330	
+ar.bin	mesh3dge.obj	??_I@YGXPAXIHP6EX0@Z@Z	49	other object	same	ar.bin 45B110	
+ar.bin	mesh3dge.obj	?UnreferencedAsin@@YAMM@Z	9	nowhere	stand-in		placeholder of this project
+ar.bin	mesh3dge.obj	??_EMeshVertex@@QAEPAXI@Z	59	nowhere	compiler		
+ar.bin	mesh3dge.obj	??_H@YGXPAXIHP6EX0@Z@Z	42	other object	same	ar.bin 45B150	
+ar.bin	mesh3dge.obj	??_EMeshFace@@QAEPAXI@Z	98	nowhere	compiler		
+ar.bin	mesh3dge.obj	??1MeshVertex@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	nodes3dge.obj	??6ostream@@QAEAAV0@P6AAAV0@AAV0@@Z@Z	17	other object	same	ar.bin 409310	
+ar.bin	nodes3dge.obj	?flush@@YAAAVostream@@AAV1@@Z	9	other object	same	ar.bin 409330	
+ar.bin	nodes3dge.obj	??1Vec2@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	objectnode3dge.obj	??_H@YGXPAXIHP6EX0@Z@Z	42	other object	same	ar.bin 45B150	
+ar.bin	objectnode3dge.obj	??_I@YGXPAXIHP6EX0@Z@Z	49	other object	same	ar.bin 45B110	
+ar.bin	particles.obj	??0Vec3@@QAE@XZ	3	nowhere	same	ar.bin 409470	
+ar.bin	particles.obj	??1Vec3@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	particles.obj	??_EMaterial@@QAEPAXI@Z	84	nowhere	compiler		
+ar.bin	particles.obj	??_EVec3@@QAEPAXI@Z	77	nowhere	compiler		
+ar.bin	particles.obj	??GVec3@@QBE?AU0@ABU0@@Z	45	other object	same	ar.bin 401C90	
+ar.bin	particles.obj	??DVec3@@QBE?AU0@M@Z	45	other object	same	ar.bin 401CC0	
+ar.bin	particles.obj	??HVec3@@QBE?AU0@ABU0@@Z	45	other object	same	ar.bin 401C60	
+ar.bin	particles.obj	??0Vec2@@QAE@XZ	3	nowhere	same	ar.bin 409470	
+ar.bin	particles.obj	??1Vec2@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	particles.obj	??_EVec2@@QAEPAXI@Z	77	nowhere	compiler		
+ar.bin	pngcodec.obj	??_GPngCodec@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	pngcodec.obj	??_GListNode@@UAEPAXI@Z	32	nowhere	same	ar.bin 437B50	
+ar.bin	savedata.obj	??6ostream@@QAEAAV0@P6AAAV0@AAV0@@Z@Z	17	other object	same	ar.bin 409310	
+ar.bin	savedata.obj	?flush@@YAAAVostream@@AAV1@@Z	9	other object	same	ar.bin 409330	
+ar.bin	scene3dge.obj	?TranslationMatrix@@YA?AUMathMatrix@@ABUVec3@@@Z	33	nowhere	options	ar.bin 4098E0	with /Ox /Oa /GX
+ar.bin	scene3dge.obj	??_GLight@@UAEPAXI@Z	36	other object	same	ar.bin 460420	
+ar.bin	sceneloader3dge.obj	?Remove@?$PtrList@UCamera@@@@QAEXPAUCamera@@@Z	106	nowhere	same	ar.bin 4651E0	
+ar.bin	sceneloader3dge.obj	?Remove@?$PtrList@UMaterial@@@@QAEXPAUMaterial@@@Z	106	nowhere	same	ar.bin 4651E0	
+ar.bin	sceneloader3dge.obj	??_G?$PtrLink@ULight@@@@QAEPAXI@Z	25	nowhere	same	ar.bin 4616D0	
+ar.bin	sceneloader3dge.obj	?FindLink@?$PtrList@ULight@@@@QAEPAU?$PtrLink@ULight@@@@PAULight@@@Z	26	nowhere	same	ar.bin 4616F0	
+ar.bin	spritequad3dge.obj	??_H@YGXPAXIHP6EX0@Z@Z	42	other object	same	ar.bin 45B150	
+ar.bin	spritequad3dge.obj	??_I@YGXPAXIHP6EX0@Z@Z	49	other object	same	ar.bin 45B110	
+ar.bin	spritequad3dge.obj	??0Vec2@@QAE@XZ	3	nowhere	same	ar.bin 409470	
+ar.bin	spritequad3dge.obj	??1Vec2@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	sprites3dge.obj	??_H@YGXPAXIHP6EX0@Z@Z	42	other object	same	ar.bin 45B150	
+ar.bin	sprites3dge.obj	??0Vec2@@QAE@XZ	3	nowhere	same	ar.bin 409470	
+ar.bin	sprites3dge.obj	??_I@YGXPAXIHP6EX0@Z@Z	49	other object	same	ar.bin 45B110	
+ar.bin	sprites3dge.obj	??_ESpriteElem@@QAEPAXI@Z	97	nowhere	compiler		
+ar.bin	vec3.obj	??1Vec3@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+ar.bin	vec3.obj	??1Viewport@@QAE@XZ	1	nowhere	empty	ar.bin 401D40	
+ar.bin	vec3.obj	??1Ray@@QAE@XZ	1	nowhere	same	ar.bin 409480	
+d3d.vd	vdbase.obj	??0Vec2@@QAE@XZ	3	nowhere	same	d3d.vd 1000B390	
+d3d.vd	vdbase.obj	??1Vec2@@QAE@XZ	1	nowhere	same	d3d.vd 10002000	
+d3d.vd	vdbase.obj	??_H@YGXPAXIHP6EX0@Z@Z	42	other object	same	d3d.vd 10001040	
+d3d.vd	vdbase.obj	??_I@YGXPAXIHP6EX0@Z@Z	49	other object	same	d3d.vd 10001000	
+d3d.vd	vdbase.obj	??_GNode@@UAEPAXI@Z	31	nowhere	same	d3d.vd 10005E70	
+d3d.vd	vdbase.obj	?SetMaterial@DeviceBase@@UAEXPBUMaterial@@@Z	3	other object	same	d3d.vd 100063A0	
+d3d.vd	vdbase.obj	??_GDeviceBase@@UAEPAXI@Z	53	other object	same	d3d.vd 100063B0	
+d3d.vd	vdbody.obj	??_EVertex@@QAEPAXI@Z	107	nowhere	compiler		
+d3d.vd	vdbody.obj	??1Vec2@@QAE@XZ	1	nowhere	same	d3d.vd 10002000	
+d3d.vd	vdbody.obj	??_H@YGXPAXIHP6EX0@Z@Z	42	other object	same	d3d.vd 10001040	
+d3d.vd	vdbody.obj	??_I@YGXPAXIHP6EX0@Z@Z	49	other object	same	d3d.vd 10001000	
+d3d.vd	vdbody.obj	??0Vec2@@QAE@XZ	3	nowhere	same	d3d.vd 1000B390	
+d3d.vd	vdbody.obj	??1Vec3V@@QAE@XZ	1	nowhere	empty	d3d.vd 10001280	
+d3d.vd	vdbody.obj	?UnreferencedSeh@@YAXXZ	93	nowhere	stand-in		placeholder of this project
+d3d.vd	vdbody.obj	??1ClipHead@@QAE@XZ	1	nowhere	same	d3d.vd 10002000	
+d3d.vd	vdbody.obj	?UnusedRef_1002C634@@YAXXZ	5	nowhere	stand-in		placeholder of this project
+d3d.vd	vdbody.obj	??_GNode@@UAEPAXI@Z	31	nowhere	same	d3d.vd 10005E70	
+d3d.vd	vdbody.obj	??_GMode@@UAEPAXI@Z	31	nowhere	same	d3d.vd 10005E70	
+d3d.vd	vdbody.obj	?UnusedRef_MipChainPixels@@YAHH@Z	14	nowhere	stand-in		placeholder of this project
+d3d.vd	vdbody.obj	?Stub24@Device@@UAEHH@Z	5	nowhere	same	d3d.vd 100055B0	
+d3d.vd	vdbody.obj	?Stub2C@Device@@UAEHHHH@Z	5	nowhere	same	d3d.vd 100055C0	
+d3d.vd	vdbody.obj	?Stub30@Device@@UAEHH@Z	5	nowhere	same	d3d.vd 100055B0	
+d3d.vd	vdbody.obj	??_ESegVertex@@QAEPAXI@Z	107	nowhere	compiler		
+d3d.vd	vdbody.obj	??0SegVertex@@QAE@XZ	3	nowhere	same	d3d.vd 1000B390	
+d3d.vd	vdbody.obj	??0ClipUV@@QAE@XZ	3	nowhere	same	d3d.vd 1000B390	
+d3d.vd	vdbody.obj	??4Vec3@@QAEXABU0@@Z	23	nowhere	same	d3d.vd 100016D0	
+d3d.vd	vdbody.obj	?UnreferencedExit@@YAXXZ	7	nowhere	stand-in		placeholder of this project
+d3d.vd	vddropped1.obj	?Dropped_1002C634@@YAXXZ	15	nowhere	stand-in		placeholder of this project
+d3d.vd	vddropped2.obj	?UnusedRelocs_10042674@@YAXXZ	2601	nowhere	stand-in		placeholder of this project
+d3d.vd	vddropped3.obj	?Dropped_Unknown@@YAHH@Z	14	nowhere	stand-in		placeholder of this project
+d3d.vd	vddropped3.obj	?Dropped_Unknown_0@@YAHH@Z	16	nowhere	stand-in		placeholder of this project
+d3d.vd	vddropped3.obj	?Dropped_Unknown_1@@YAHH@Z	16	nowhere	stand-in		placeholder of this project
+d3d.vd	vddropped3.obj	?Dropped_Unknown_2@@YAHH@Z	16	nowhere	stand-in		placeholder of this project
+d3d.vd	vddropped3.obj	?Dropped_Unknown_3@@YAHH@Z	16	nowhere	stand-in		placeholder of this project
+d3d.vd	vddropped3.obj	?Dropped_Unknown_4@@YAHH@Z	16	nowhere	stand-in		placeholder of this project
+d3d.vd	vdexports.obj	?PrintMessage@@YAXPAD@Z	27	nowhere	stand-in		placeholder of this project
+d3d.vd	vdimgerr.obj	?Normalize@@YA?AURect@@U1@@Z	60	nowhere	UNVERIFIED		ar.bin's Rect has an out-of-line copy constructor, d3d.vd has none; with it declared the source gives ar.bin 42BC30
+d3d.vd	vdimgerr.obj	?Alibi_Copyright@@YAPBDXZ	6	nowhere	same	ar.bin 42BC70	
+d3d.vd	vdimgerr.obj	?Alibi_Rand@@YAHXZ	42	nowhere	same	ar.bin 42BC80	
+d3d.vd	vdimgerr.obj	?IsOk@Object@@QAEHXZ	39	nowhere	options	ar.bin 42BCD0	with /Ox /Oa
+d3d.vd	vdimgerr.obj	?IsError@Object@@QAEHXZ	39	nowhere	options	ar.bin 42BD00	with /Ox /Oa
+d3d.vd	vdimgerr.obj	?Cmd_NextToken@@YAIPBD@Z	89	nowhere	options	ar.bin 42BD30	with /Ox /Oa
+d3d.vd	vdimgerr.obj	?Cmd_Parse@@YAPAPADPAHPBD@Z	368	nowhere	options	ar.bin 42BD90	with /Ox /Oa
+d3d.vd	vdimgerr.obj	?Cpu_HasMMX@@YAHXZ	123	nowhere	code	ar.bin 42BF00	references not checked: $T43544 = 476858
+d3d.vd	vdimgerr.obj	?Alibi_InitConsole@@YAXXZ	43	nowhere	same	ar.bin 42BF80	
+d3d.vd	vdimgerr.obj	?Alibi_SetInstance@@YAXPAUAppInfo@@@Z	22	nowhere	same	ar.bin 42BFB0	
+d3d.vd	vdimgerr.obj	??0AppInfo@@QAE@XZ	408	nowhere	UNVERIFIED		the source is ar.bin's (42C2A0) but for the last statement (there the DirectX version, here 0), which changes the registers throughout
+d3d.vd	vdimgerr.obj	?Shutdown@AppInfo@@QAEXXZ	34	nowhere	same	ar.bin 42C420	
+d3d.vd	vdimgerr.obj	?TotalPhys@AppInfo@@QAEKXZ	30	nowhere	options	ar.bin 42C450	with /Ox /Oa
+d3d.vd	vdimgerr.obj	?AvailPhys@AppInfo@@QAEKXZ	30	nowhere	options	ar.bin 42C470	with /Ox /Oa
+d3d.vd	vdimgerr.obj	?TotalVirtual@AppInfo@@QAEKXZ	30	nowhere	options	ar.bin 42C490	with /Ox /Oa
+d3d.vd	vdimgerr.obj	?AvailVirtual@AppInfo@@QAEKXZ	30	nowhere	options	ar.bin 42C4B0	with /Ox /Oa
+d3d.vd	vdimgerr.obj	?SetConsoleTitleA@AppInfo@@QAEHPBD@Z	26	nowhere	same	ar.bin 42C4D0	
+d3d.vd	vdimgerr.obj	?Exit@AppInfo@@QAEXXZ	7	nowhere	same	ar.bin 42C4F0	
+d3d.vd	vdplanes.obj	??_EPlane@@QAEPAXI@Z	59	nowhere	compiler		
+d3d.vd	vdplanes.obj	??_H@YGXPAXIHP6EX0@Z@Z	42	other object	same	d3d.vd 10001040	
+d3d.vd	vdplanes.obj	??_I@YGXPAXIHP6EX0@Z@Z	49	other object	same	d3d.vd 10001000	
+d3d.vd	vdstring.obj	?Fatal3DGE@@YAXPBDZZ	86	nowhere	same	ar.bin 45B250	
+d3d.vd	vdstring.obj	??6ostream@@QAEAAV0@P6AAAV0@AAV0@@Z@Z	17	nowhere	same	ar.bin 409310	
+d3d.vd	vdstring.obj	?flush@@YAAAVostream@@AAV1@@Z	9	nowhere	same	ar.bin 409330	
+d3d.vd	vdstring.obj	?UnusedNumberOut@@YAXH@Z	16	nowhere	stand-in		placeholder of this project
+d3d.vd	vdtexture.obj	?MipChainPixels@@YAHH@Z	12	nowhere	stand-in		placeholder of this project
+d3d.vd	vdwindow.obj	?App_ClassNameA@@YAPBDXZ	275	nowhere	options	ar.bin 42C500	with /Ox /Oa
+d3d.vd	vdwindow.obj	?App_ClassNameB@@YAPBDXZ	275	nowhere	options	ar.bin 42C600	with /Ox /Oa
+d3d.vd	vdwindow.obj	?WndProc_Helper@@YGJPAUHWND__@@IIJ@Z	182	nowhere	same	ar.bin 42C860	
+d3d.vd	vdwindow.obj	?App_GetPalette@@YAPAEXZ	22	nowhere	code	ar.bin 42CAE0	references not checked: ?AppWindow@@YAPAUHWND__@@XZ = 42CE90 (?App_GetWindow@@)
+d3d.vd	vdwindow.obj	?App_SetPalette@@YAXPBE@Z	31	nowhere	same	ar.bin 42CB00	
+d3d.vd	vdwindow.obj	?App_GetDither@@YAHXZ	22	nowhere	code	ar.bin 42CB20	references not checked: ?AppWindow@@YAPAUHWND__@@XZ = 42CE90 (?App_GetWindow@@)
+d3d.vd	vdwindow.obj	?App_SetDither@@YAHH@Z	30	nowhere	code	ar.bin 42CB40	references not checked: ?AppWindow@@YAPAUHWND__@@XZ = 42CE90 (?App_GetWindow@@)
+d3d.vd	vdwindow.obj	?App_RegisterClassA@@YAGXZ	69	nowhere	same	ar.bin 42CBF0	
+d3d.vd	vdwindow.obj	?App_RegisterClassB@@YAGXZ	69	nowhere	same	ar.bin 42CC40	
+d3d.vd	vdwindow.obj	?App_UnregisterClassB@@YAXXZ	39	nowhere	same	ar.bin 42CCE0	
+d3d.vd	vdwindow.obj	?AppWin_Create@@YAPAUHWND__@@XZ	203	nowhere	options	ar.bin 42CD10	with /Ox /Oa; references not checked: ?g_unused_list@@3U?$List@UNode@@@@A = 5B4F30 (?g_windows@@3UWinList@@A)
+d3d.vd	vdwindow.obj	??_GWinNode@@UAEPAXI@Z	31	nowhere	same	d3d.vd 10005E70	
+d3d.vd	vdwindow.obj	??_GNode@@UAEPAXI@Z	31	nowhere	same	d3d.vd 10005E70	
+d3d.vd	vdwindow.obj	?AppWin_CreateSmall@@YAPAUHWND__@@XZ	173	nowhere	options	ar.bin 42CDE0	with /Ox /Oa; references not checked: ?g_unused_list@@3U?$List@UNode@@@@A = 5B4F30 (?g_windows@@3UWinList@@A)
+d3d.vd	vdwindow.obj	?App_Splash@@YAXXZ	300	nowhere	options	ar.bin 42CEF0	with /Ox /Oa
+d3d.vd	vdwindow.obj	?WindowList_Destroy@@YAXXZ	169	nowhere	options	ar.bin 42D020	with /Ox /Oa; references not checked: ?g_unused_list@@3U?$List@UNode@@@@A = 5B4F30 (?g_windows@@3UWinList@@A)
+d3d.vd	vdwindow.obj	?Mem_Copy@@YAXPAXPBXI@Z	31	nowhere	same	ar.bin 42D0C0	
+d3d.vd	vdwindow.obj	?Pix_15to16@@YAXPAI0I@Z	43	nowhere	options	ar.bin 42D0E0	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_16to15@@YAXPAI0I@Z	82	nowhere	options	ar.bin 42D110	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_24to32@@YAXPAE0I@Z	77	nowhere	options	ar.bin 42D170	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_32to24@@YAXPAE0I@Z	43	nowhere	options	ar.bin 42D1C0	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_16to32@@YAXPAIPAGI@Z	76	nowhere	options	ar.bin 42D1F0	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_15to32@@YAXPAIPAGI@Z	84	nowhere	options	ar.bin 42D240	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_32to16@@YAXPAGPAII@Z	68	nowhere	options	ar.bin 42D2A0	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_32to15@@YAXPAGPAII@Z	80	nowhere	options	ar.bin 42D2F0	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_24to16@@YAXPAX0I@Z	84	nowhere	options	ar.bin 42D350	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_24to15@@YAXPAX0I@Z	89	nowhere	options	ar.bin 42D3A0	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_16to24@@YAXPAEPAGI@Z	57	nowhere	options	ar.bin 42D400	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_15to24@@YAXPAEPAGI@Z	57	nowhere	options	ar.bin 42D440	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_8to15@@YAXPAX0IPAE@Z	101	nowhere	options	ar.bin 42D480	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_8to16@@YAXPAX0IPAE@Z	94	nowhere	options	ar.bin 42D4E0	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_8to24@@YAXPAX0IPAE@Z	74	nowhere	options	ar.bin 42D540	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_8to32@@YAXPAX0IPAE@Z	102	nowhere	options	ar.bin 42D590	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_Double8@@YAXPAE0I@Z	70	nowhere	same	ar.bin 42D600	
+d3d.vd	vdwindow.obj	?Pix_Double16@@YAXPAG0I@Z	64	nowhere	same	ar.bin 42D650	
+d3d.vd	vdwindow.obj	?Pix_Double24@@YAXPAX0I@Z	70	nowhere	options	ar.bin 42D690	with /Ox /Oa
+d3d.vd	vdwindow.obj	?Pix_Double32@@YAXPAI0I@Z	37	nowhere	same	ar.bin 42D6E0	

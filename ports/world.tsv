@@ -1,0 +1,76 @@
+addr	name	verified_by	notes
+00410040	Track_LineDistXZ	both	cdecl, ST0 result; C3 equal-or-NaN branches
+004100C0	Track_ProjectXZ	both	cdecl; intercept spilled to float; returns out in EAX (fixed 10-21)
+00411FB0	Track_SideDelta	both	cdecl, ST0 result
+00410C00	Track_MidpointAt	both	cdecl; writes g_track_dir 0x5B3B98
+00410DF0	Track_GetAcross	both	cdecl; returns out in EAX (fixed 10-21)
+00412980	TrafficCar_LinePosAt	both	thiscall ret 0Ch; returns out in EAX (hidden Vec3 return; missing return hung races at frame ~500, fixed 10-21); caches (dist,line)
+00412B50	TrafficCar_PointAt	both	thiscall ret 4; line-1 search, point in section
+00412C20	TrafficCar_SectionAt	both	thiscall ret 4; line-1 search, section
+00411AF0	Rank_RadixSort	both	2-pass LSD radix sort of 32 rank records
+00411C50	TrafficCar_RankAll	both	race positions; ftol key clamp 0..0xFFFF
+00411CF0	TrafficCar_ctor	both	CRT rand + chaos seed 0x47B5B0; player cruise uninit in modes>=2 (kept)
+00411F50	TrafficCar_dtor	both	Node dtor only
+00415550	TrafficCar_ResetControls	both	car+0x71E0 7x(0,1,0)
+00415A60	Counter400_Init	both	*this = 400
+00412960	TrafficCar_UpdateDist	screenshot	calls orig 0x4122F0; returns unrounded ST0; race_start/race_10s 0.000% (per-frame AI update 0x4130C0)
+00412FE0	TrafficCar_UpdateIndicators	screenshot	Node attach/detach; race_start/race_10s 0.000% (per-frame AI update 0x4130C0)
+00414FB0	TrafficCar_KeyDrive	selftest	keyboard driving: forwards the cursor-key state bytes to 0x4148D0 (the race's player path, GameMain -> 0x4130C0); selftest test_world_keydrive; renamed from TrafficCar_JoyDrive 2026-10-25 (the bytes are key scan codes, the caller passes the key state)
+0040F970	Sky_ctor	screenshot	race_start/race_10s 0.000%; sky.3ds + ad texture; old texture ptr kept in +0xC before delete (quirk)
+0040FBC0	Sky_UploadAd	screenshot	race checkpoints 0.000%
+0040FC00	Sky_Render	screenshot	race checkpoints 0.000% (bisected separately)
+0040FCE0	Sun_ctor	screenshot	race checkpoints 0.000%; 0x4011B0 takes the flare TABLE 0x47F758 (8 x 0x34), not a file name
+0040FE10	Sun_Render	screenshot	race checkpoints 0.000%
+0040FB90	Sky_Release	selftest	race teardown only (not reached by checkpoints); verified by reading; selftest test_world_sky_release
+0040FE00	Sun_dtor	selftest	empty (ret); race teardown only; selftest test_world_sky_release
+0040F790	Section_Propagate	both	thiscall; walks prev chain; C3 compare stop
+0040F710	Section_Attach	both	thiscall ret 4; returns 0
+0040F820	Section_Rotate	both	thiscall ret 4; called from section placement 0x40E730
+0040E720	Section_IsFailed	both	thiscall
+0040E320	Section_Init	screenshot	thiscall ret 0Ch; race load, race_start/race_10s 0.000%; limiter entries a*=|d|xz*0.01, c*=20
+0040F6B0	Section_SetHeight	screenshot	thiscall ret 4; quirk: offset applied template+0x24 times to the same model
+0040F940	Section_UploadTextures	screenshot	thiscall ret 4; race checkpoints 0.000%
+0040E680	Section_Unload	selftest	no references in ar.bin (dead code); verified by reading; selftest test_world_section_unload
+00410E30	Scenery_ctor	screenshot	thiscall ret 20h, Vec3 args by value; Race_Rand flip + chaos distance; race checkpoints 0.000%; last arg unused
+00410E20	Scenery_Nop	screenshot	empty
+00411190	Scenery_IsFailed	selftest	getter +0x140; verified by reading; selftest test_world_scenery_dtor
+00411170	Scenery_dtor	selftest	race teardown only; verified by reading; selftest test_world_scenery_dtor
+00412030	TrafficCar_NearestPoints	both	thiscall ret 8, returns out; searches the TARGET line (+0x38); sets search_all=2 when nothing within 4000
+004101B0	Track_GroundHeight	both	cdecl, ST0; 24-entry cache, cubic B-spline over line-0 y, off-road slope + AI hint counters (+0x4C/+0x50), flag 0x5B4B78
+004122F0	TrafficCar_TrackDist	both	thiscall ret 4, ST0; reads uninitialised stack A/B (~2% of calls); entry thunk reproduces it exactly for the player (GameMain via 0x412960, 2026-10-22 13:09; selftest plants the words); ACCEPTED DEVIATION (owner 2026-10-22): traffic cars via 0x4130C0 read words the original's 0x4130C0 subtree leaves (0x4148D0, 0x412980, 0x4101B0, 0x402F20 frames, original registers), so race_10s car 2 from 1433, damage car 16 from 1595, Duel car 17 from 1407 and rain car 9 from 1302 differ slightly; Duel/rain races then drift visibly, so those checkpoints end before it (owner confirmed again 2026-10-22); only-this-port-live runs are exact; "T" lines in state dumps list these calls
+00415A80	Rain_Render	selftest	thiscall ret 0Ch; fake-device call log + chaos seed + static vertices identical (50 runs, up to 400 drops); rain weather only, not in checkpoints; reseeds chaos from frame counter 0x5B4B8C
+00415DD0	Rain_StaticDtor	selftest	atexit dtor of the static vertices; verified by reading; selftest test_world_rain_static_dtor
+0040FF80	StaticInit_Vec17	selftest	static-init: eh-vector ctor Vec3[17] 0x5B4AA0 + atexit(0x40FFC0); CRT helpers JMP-stubbed to recorders
+0040FF90	StaticVec17_ctor	selftest	eh-vector ctor (recorded)
+0040FFB0	StaticVec17_atexit	selftest	atexit recorded
+0040FFC0	StaticVec17_dtor	selftest	exit handler; eh-vector dtor recorded
+0040FFE0	StaticInit_HeightCache	selftest	static-init of height cache Vec3[24] 0x5B3BA8
+0040FFF0	HeightCache_ctor	selftest	eh-vector ctor (recorded)
+00410010	HeightCache_atexit	selftest	atexit recorded
+00410020	HeightCache_dtor	selftest	exit handler; eh-vector dtor recorded
+00410170	StaticInit_EmptyA	selftest	empty ctor + atexit(0x4101A0)
+00410180	StaticEmptyA_ctor	selftest	empty
+00410190	StaticEmptyA_atexit	selftest	atexit recorded
+004101A0	StaticEmptyA_dtor	selftest	empty
+00410BC0	StaticInit_EmptyB	selftest	empty ctor + atexit(0x410BF0)
+00410BD0	StaticEmptyB_ctor	selftest	empty
+00410BE0	StaticEmptyB_atexit	selftest	atexit recorded
+00410BF0	StaticEmptyB_dtor	selftest	empty
+00410BA0	DebugProjVerts_dtor	selftest	atexit dtor of 0x410830's static GVertex[2] 0x5B40E8 (eh-vector dtor recorded)
+00411AD0	DebugLaneVerts_dtor	selftest	atexit dtor of 0x411900's static GVertex[2] 0x5B4A20 (eh-vector dtor recorded)
+00415A70	Rain_dtor	selftest	empty thiscall dtor (game main's rain counter)
+00411180	Scenery_IsOk	selftest	dead; !failed
+004111A0	Scenery_UploadTextures	selftest	dead; thiscall ret 4; TexCache_UploadAll(loader+0x44) stubbed
+00411CD0	TrafficCar_SetDist	selftest	dead; thiscall ret 4; search_all=2, dist raw bits
+00415A50	World_Identity	selftest	dead; returns its stack arg (ret 4)
+0040FF20	Image_CopyPackedRows	selftest	dead; cdecl; forward rep movsd/movsb rows into a pitched image
+00410830	Track_DebugDrawNearest	selftest	dead; cdecl (dev, cam, obj matrix, Vec3 by value); recording device t3dev + fake sections; static guard/atexit kept
+00411900	Track_DebugDrawLanes	selftest	dead; cdecl (dev, cam, obj matrix); recording device + fake table
+00412CF0	TrafficCar_Recycle	both	thiscall; respawn outside window around g_cars[1]; 4000 random cases (Detach/env-map stubbed, Race_Rand + chaos seeds compared); race checkpoints
+004111D0	Track_Build	both	cdecl; lane-point table builder (race load); 300 fake-section cases incl. zero steps/NaN/inf, whole table compared; race checkpoints; quirks: first step uses pos - pts[0]*M, unrotated fallback
+004148D0	Player_ControlDigital	selftest	player.c; thiscall (4 float flags) ret 0x10; player car controller: engine sound, brake lights, target speed/steer/brake state, physics step; selftest 1200 cases bit-exact (ALIBI sound/mouse/joystick/front-end + 0x4101B0 JMP-stubbed and call-logged, GameParams object set); live since 2026-10-22 (player.c; check_all -r 23/23 with 0x4130C0 ported); the race only runs 0x4148D0 (keyboard -> 0x4130C0 -> 0x414FB0); with it live and the original 0x4130C0 the d3d_race trace differed from frame 1668 (last-bit object matrix, pixels pass; 0x4122F0 stack-garbage signature), mouse+joystick live alone were identical
+00415000	Player_ControlMouse	selftest	player.c; thiscall(input) ret 4; mouse buttons 1/2, cubic steering of (x-320)/320, tc->mouse_x; selftest 1200 cases bit-exact; live since 2026-10-22 (player.c; check_all -r 23/23 with 0x4130C0 ported); the race only runs 0x4148D0 (keyboard -> 0x4130C0 -> 0x414FB0); with it live and the original 0x4130C0 the d3d_race trace differed from frame 1668 (last-bit object matrix, pixels pass; 0x4122F0 stack-garbage signature), mouse+joystick live alone were identical
+00415590	Player_ControlJoystick	selftest	player.c; thiscall(joystick) ret 4; device 4 -> digital flags at +-0.2, device 2 cubes X; selftest 1200 cases bit-exact; live since 2026-10-22 (player.c; check_all -r 23/23 with 0x4130C0 ported); the race only runs 0x4148D0 (keyboard -> 0x4130C0 -> 0x414FB0); with it live and the original 0x4130C0 the d3d_race trace differed from frame 1668 (last-bit object matrix, pixels pass; 0x4122F0 stack-garbage signature), mouse+joystick live alone were identical
+00415DF0	Cars_Collide	both	collision.c; cdecl(a, b) returns 0/1/2; hull points of a's car (12, car-node x parent world) pushed out of b's footprint (Car_PushOut live), both cars moved apart (wheels ppos/pprev, node pos, prev_pos, Car +0x725C/+0x7268/+0x7274/+0x7280), drift + normal_hist blended, hit_phase 0..31, damage; selftest 3000 cases bit-exact (792 collisions, 311 hard), race checkpoints 23/23
+0040E730	Section_Place	both	placement.c; thiscall(dir in/out, h0, h1) ret 0Ch, returns 0; race-load section bending: checked-normalised dir x L=|end|xz, template+0x24 passes over mesh verts (+ sin height blend, Mesh_CalcNormals, Prepare), 40 centre pts, limiter pts (31337 marker skipped), offset +0x170; end rotated by the bent frame, Section_Rotate on prev; selftest 1500 fake sections bit-exact (mesh/pts/limiter/offset/end/prev/dir + call log; Mesh_CalcNormals stubbed, Prepare recorded); race checkpoints; the original's dead vertex min/max scan omitted; three point loops keep their different x87 row orders
+004130C0	TrafficCar_Update	both	carries the accepted deviation of 0x4122F0 (traffic cars read other leftover stack words, so long races differ); aiupdate.c; thiscall(keys, unused, camera, player_dist) ret 10h; per-frame traffic/AI update: drift cap, line repair, indicators/keyboard player (0x414FB0), scene attach <130 / nearby <122 (128 oncoming) / recycle, rail mode for far cars (LinePosAt+height, lane blend, dir smoothing, wheel spin, rotation, wheel points), near cars (rebuild from the rail, dir smoothing, speed control, lane blend, look-ahead steering + sin/cos weave, Car_PhysicsStep); selftest 6000 cases bit-exact (deferred 0x412980/0x4101B0/0x412960/0x414FB0 + attach/detach/env/reset/recycle/physics JMP-stubbed to recorders, TrafficCar/CarSpec/camera + call log compared); live, race checkpoints 23/23 (d3d_race trace identical); kept: rail height sampled at new x / old z, rail lane reset on bit-equal 1.0f, unrounded look-ahead z

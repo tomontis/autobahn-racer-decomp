@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Writes the data behind the project status page (status/README.md): every function of ar.bin and d3d.vd
-with its port state and matching result, the matching results, and the check suites.
+with its state and matching result, the matching results, and the check suites.
 
 usage: python3 tools/status/build_status.py [--no-compile]
   Compiles each matching target (matching/targets.tsv) with the game's compiler (tools/matching/cl6.sh, a
@@ -9,8 +9,8 @@ usage: python3 tools/status/build_status.py [--no-compile]
   sources' (their .done file holds the hash of the source, the headers, the options and the compile scripts).
 A file that doesn't compile ends the run with exit code 1, and no CSV file is written (AUDIT.md H1, 2026-12-29: the
 object of an earlier run had been compared instead).
-Inputs: analysis/inventory.tsv (ar.bin), analysis/export_d3d/bodies.tsv (d3d.vd), ports/*.tsv (live ports and
-how each was verified), analysis/vdcrt_pairs.tsv (d3d.vd's runtime functions), matching/targets.tsv,
+Inputs: analysis/inventory.tsv (ar.bin), analysis/export_d3d/bodies.tsv (d3d.vd), analysis/crt_libc_check.tsv (the
+runtime's functions and their names), matching/targets.tsv,
 status/checks.tsv and status/plan.tsv (kept by hand).
 Outputs: status/functions.csv, status/matching.csv, status/checks.csv (checks.tsv plus the relocation check
 and the whole-file comparison made here), status/plan.csv; prints a summary. The originals must be the known ones. Exit
@@ -30,16 +30,14 @@ def tsv(path):
 
 
 JOBS = 8
-VERIFIED = ('both', 'selftest', 'screenshot', 'checkpoints', 'none')      # ports/*.tsv, verified_by
 # the finished lists of the originals' functions; one changed on purpose gets its new SHA-256 here (shasum -a 256)
 LISTS = {'analysis/inventory.tsv': '24bd5ad2e5ce4de4ef26ea6e941d3d5569321cf6573511903266736751d7a14a',
          'analysis/export_d3d/bodies.tsv': '537371ce296bf43a0a4a6e2ac1fe877dff822c83e84ed7a8c119e9c501a96e6f',
-         'analysis/vdcrt_pairs.tsv': 'b4d707c2ab38825b7b6269d3f4acaa770088d179bbdf938fa5851d5a09c36185'}
-STATES = {('ar.bin', 'byte-identical'): 1502, ('ar.bin', 'rebuilt'): 272, ('ar.bin', 'kept original'): 134, ('ar.bin', 'compiler-generated'): 669,
-          ('d3d.vd', 'byte-identical'): 269, ('d3d.vd', 'rebuilt'): 187, ('d3d.vd', 'kept original'): 56, ('d3d.vd', 'compiler-generated'): 4}
+         'analysis/crt_libc_check.tsv': '1db2b970b4152b67fb39407a64852be36ec2918a05a7037b1a8de99b5e1b86a1'}
+STATES = {('ar.bin', 'byte-identical'): 1502, ('ar.bin', 'runtime library'): 406, ('ar.bin', 'compiler-generated'): 669,
+          ('d3d.vd', 'byte-identical'): 269, ('d3d.vd', 'runtime library'): 243, ('d3d.vd', 'compiler-generated'): 4}
 UNCHECKED = 65      # references of functions whose name cmpfn.py finds in no table
 NAMES = {'symbols.tsv': 2134, 'symbols_vd.tsv': 498}      # rows of the tables of names: one lost by accident is an error
-PORTS = '25e186f0f4f11740a72397c1b95c49c9c8c95d3e8615343217ccda1e7aaa6dcf'      # SHA-256 of ports/*.tsv in the order of their names (finished: the C port is frozen)
 COMMENTS = 2500      # addresses in the source's comments that comments() must at least find to compare (about 2,660 on 2026-12-30)
 ROWS = {'ar.bin': 1502, 'd3d.vd': 269}      # functions in matching/targets.tsv: a row lost by accident is an error
 
@@ -289,10 +287,6 @@ def run_targets(compile_):
         said = [s for _, s in g if s]
         if said and not set.intersection(*said): odd.append('%s %s (one object, but %s)' % (os.path.basename(o), ' '.join(sorted({n for n, _ in g})), ' and '.join(sorted(set.union(*said)))))
     if odd: raise SystemExit('build_status: FAILED: the text column of matching/symbols.tsv or symbols_vd.tsv names something else: ' + '; '.join(odd[:8]))
-    port = {l.split('\t')[1] for f in glob.glob(os.path.join(ROOT, 'ports', '*.tsv')) for l in open(f) if l.count('\t') > 1}
-    odd = ['%s %s' % (t['addr'], n) for t in ts for n in re.findall(r'(?<![\w:])[A-Za-z]\w*(?!\w|::)', t['name'])
-           if '_' in n and re.search('[a-z]', n) and n not in words | port]
-    if odd: raise SystemExit('build_status: FAILED: matching/targets.tsv has names that neither the source nor ports/ has: ' + '; '.join(odd[:8]))
     n, odd = comments(at, full)
     if n < COMMENTS: raise SystemExit('build_status: FAILED: only %d addresses in comments of matching/ compared, not %d (COMMENTS)' % (n, COMMENTS))
     if odd: raise SystemExit('build_status: FAILED: addresses in comments of matching/ that are not those of the code or variable beside them: ' + '; '.join(odd[:8]))
@@ -315,45 +309,24 @@ def main():
     if twice: raise SystemExit('build_status: FAILED: matching/targets.tsv has %d rows with an address that another row has' % twice)
     odd = [f for f, want in LISTS.items() if hashlib.sha256(open(os.path.join(ROOT, f), 'rb').read()).hexdigest() != want]
     if odd: raise SystemExit('build_status: FAILED: changed (if on purpose, see LISTS): ' + ' '.join(odd))
-    if hashlib.sha256(b''.join(open(f, 'rb').read() for f in sorted(glob.glob(os.path.join(ROOT, 'ports', '*.tsv'))))).hexdigest() != PORTS:
-        raise SystemExit('build_status: FAILED: a table in ports/ changed (if on purpose, see PORTS)')
     n = {f: sum(1 for l in open(os.path.join(ROOT, 'matching', f)) if l.strip() and not l.startswith('#')) for f in NAMES}
     if n != NAMES: raise SystemExit('build_status: FAILED: rows of the tables of names: %s, not %s (NAMES)' % (n, NAMES))
     matching = run_targets(compile_)
     mby = {m['addr']: m for m in matching}
 
-    ports = {}
-    for f in glob.glob(os.path.join(ROOT, 'ports', '*.tsv')):
-        for p in tsv(os.path.relpath(f, ROOT)):
-            if p['addr'].lower() in ports: raise SystemExit('build_status: FAILED: %s is in ports/ twice (%s)' % (p['addr'], os.path.relpath(f, ROOT)))
-            ports[p['addr'].lower()] = p
-    vdcrt = {r['vd_addr'].lower() for r in tsv('analysis/vdcrt_pairs.tsv')}
+    library = {r['addr'].lower(): r['name'] for r in tsv('analysis/crt_libc_check.tsv')}      # the runtime's functions, with the linker's names
 
     rows = []
-    def add(module, addr, size, system, kind, name, port_state, verified):
+    def add(module, addr, size, system, kind, name):
         m = mby.get(addr)
-        state = port_state
-        if m and port_state in ('rebuilt', 'written, not live'):   # a matching source counts whether or not the port is live
-            state = 'byte-identical' if m['result'] == 'byte-identical' else 'matching'
-        p = ports.get(addr)
-        rows.append(dict(module=module, addr=addr, size=size, system=system, kind=kind,
-                         name=m['name'] if m else p['name'] if p else name, state=state,     # the source's name before the C port's
-                         verified=verified,
-                         match_pct=m['same_pct'] if m else ''))
+        if m: state = 'byte-identical' if m['result'] == 'byte-identical' else 'matching'
+        else: state = {'runtime': 'runtime library', 'compiler EH': 'compiler-generated'}.get(kind, 'no source')
+        rows.append(dict(module=module, addr=addr, size=size, system=system, kind=kind, name=m['name'] if m else library.get(addr, name),
+                         state=state, match_pct=m['same_pct'] if m else ''))
 
-    for r in tsv('analysis/inventory.tsv'):
-        a, p = r['addr'].lower(), ports.get(r['addr'].lower())
-        if r['kind'] in ('unwind', 'eh-handler'):
-            st, kind = 'compiler-generated', 'compiler EH'
-        elif r['kind'] in ('seh-filter', 'seh-handler'):
-            st, kind = 'compiler-generated', 'compiler EH'  # the __except filter and handler of 0x42BF00 (compiled with it)
-        elif p or r['ported'].startswith('yes'):
-            st, kind = 'rebuilt', 'runtime' if r['kind'] == 'crt' else 'game code'
-        elif r['kind'] == 'crt':
-            st, kind = 'kept original', 'runtime'
-        else:
-            st, kind = 'written, not live', 'game code'
-        add('ar.bin', a, r['size'], r['system'], kind, r['name'], st, (p or {}).get('verified_by', '').strip())
+    for r in tsv('analysis/inventory.tsv'):      # seh-filter, seh-handler: the __except filter and handler of 0x42BF00, compiled with it
+        kind = {'code': 'game code', 'crt': 'runtime'}.get(r['kind'], 'compiler EH')
+        add('ar.bin', r['addr'].lower(), r['size'], r['system'], kind, r['name'])
 
     for line in open(os.path.join(ROOT, 'analysis', 'export_d3d', 'bodies.tsv')):
         w = line.rstrip('\n').split('\t')
@@ -363,16 +336,9 @@ def main():
             if lo in mby:
                 n = int(hi, 16) - int(lo, 16) + 1
                 size -= n
-                add('d3d.vd', lo, n, 'D3D driver', 'game code', mby[lo]['name'], 'rebuilt', (ports.get(lo) or {}).get('verified_by', '').strip())
-        p = ports.get(a)
-        if name.startswith('Unwind@'):
-            st, kind, system = 'compiler-generated', 'compiler EH', 'compiler EH'
-        elif p:
-            runtime = a in vdcrt
-            st, kind, system = 'rebuilt', 'runtime' if runtime else 'game code', 'CRT' if runtime else 'D3D driver'
-        else:
-            st, kind, system = 'kept original', 'runtime', 'CRT'
-        add('d3d.vd', a, size, system, kind, name, st, (p or {}).get('verified_by', '').strip())
+                add('d3d.vd', lo, n, 'D3D driver', 'game code', name)
+        kind, system = ('compiler EH', 'compiler EH') if name.startswith('Unwind@') else ('runtime', 'CRT') if a in library else ('game code', 'D3D driver')
+        add('d3d.vd', a, size, system, kind, name)
 
     os.makedirs(OUT, exist_ok=True)
     def write(name, rs, cols):
@@ -380,7 +346,7 @@ def main():
             w = csv.DictWriter(f, fieldnames=cols, lineterminator='\n')
             w.writeheader()
             for r in rs: w.writerow({c: r.get(c, '') for c in cols})
-    write('functions.csv', rows, ['module', 'addr', 'size', 'system', 'kind', 'name', 'state', 'verified', 'match_pct'])
+    write('functions.csv', rows, ['module', 'addr', 'size', 'system', 'kind', 'name', 'state', 'match_pct'])
     for m in matching: m['module'] = 'd3d.vd' if m['addr'].startswith('1') else 'ar.bin'
     write('matching.csv', matching, ['addr', 'module', 'name', 'result', 'size', 'rebuilt', 'same_pct',
                                      'stackblind_pct', 'relocs', 'relocs_wrong', 'options', 'file', 'note'])
@@ -413,16 +379,11 @@ def main():
         write('plan.csv', tsv('status/plan.tsv'), ['step', 'work', 'state', 'date', 'result'])
 
     lost = set(mby) - {r['addr'] for r in rows if r['state'] in ('byte-identical', 'matching')}
-    if lost: raise SystemExit('build_status: FAILED: no row, or a wrong state, in functions.csv for ' + ' '.join(sorted(lost)) + ' (a row missing in ports/?)')
-    known = {r['addr'] for r in rows} | set(mby) | vdcrt      # and the launcher's, which has no list
-    odd = ['%s (%s)' % (a, p['verified_by']) for a, p in sorted(ports.items()) if a not in known and not a.startswith('launcher:') or p['verified_by'] not in VERIFIED]
-    if odd: raise SystemExit('build_status: FAILED: ports/ has an address that no list of functions has, or an unknown verified_by: ' + ' '.join(odd[:8]))
-    lost = set(mby) - set(ports) - {'0042bf80', '10015650'}      # the port has no row for these two
-    if lost: raise SystemExit('build_status: FAILED: no row in ports/ for ' + ' '.join(sorted(lost)))
+    if lost: raise SystemExit('build_status: FAILED: no row, or a wrong state, in functions.csv for ' + ' '.join(sorted(lost)))
     from collections import Counter
     c = Counter((r['module'], r['state']) for r in rows)
     if all(m['result'] == 'byte-identical' for m in matching):
-        if dict(c) != STATES: raise SystemExit('build_status: FAILED: functions.csv has %s, not %s (STATES; a row missing in ports/?)' % (dict(c), STATES))
+        if dict(c) != STATES: raise SystemExit('build_status: FAILED: functions.csv has %s, not %s (STATES)' % (dict(c), STATES))
         if left != UNCHECKED: raise SystemExit('build_status: FAILED: %d references with a name in no table, not %d (UNCHECKED; a row missing in symbols.tsv?)' % (left, UNCHECKED))
     for k in sorted(c): print('%-8s %-20s %5d' % (k[0], k[1], c[k]))
     for m in matching: print('%-26s %s %s%%' % (m['name'], m['result'], m['same_pct']))

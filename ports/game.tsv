@@ -1,9 +1,0 @@
-addr	name	verified_by	notes
-0040bae0	WinMain	screenshot	stdcall; menu frames 100/300/600 0.000%
-0040ba40	PassThrough	both	returns arg; wraps launcher HWND
-00416720	Game_GetVoodooAvailable	selftest	cdecl; reads 0x5B4B88 (set when voodoo.vd has a device)
-00416730	Game_GetD3DAvailable	selftest	cdecl; reads 0x47B5A8 (set when d3d.vd has a device)
-00416740	Game_GetBestTime	selftest	cdecl, float in ST0; SaveData_GetBestTime or 0.0 without save data
-00416760	Hud_DrawMap	selftest	cdecl; race map + debug text; differential test on a recording device (debug text path verified by reading only)
-00417AB0	HudVertex_atexit_dtor	selftest	exit handler of Hud_DrawMap's static GVertex 0x49E0F0; GVertex dtor JMP-stubbed to a recorder
-00417AC0	GameMain	screenshot	no self-test; gamemain.c + gm_setup/gm_race/gm_hud/gm_results.c; thiscall(App); live 2026-10-22 (253/253, check_all -r 23/23); race_10s state dump to 2000: three accepted deviations (owner 2026-10-22): car 2 from 1433 (0x4122F0 stack words via 0x4130C0, world.tsv; exact fix for that case alone in analysis/patches/20261022_car2_exact_4122F0.diff, not applied), car 0 pointers to GameMain locals hold the static Gm addresses, car 29 heap garbage from get_dht (libjpeg.tsv); calls at the original stack depths via gm_call_at (0x411C50, 0x412960, 0x40D6F0, 0x415A80)

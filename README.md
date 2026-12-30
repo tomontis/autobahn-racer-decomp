@@ -96,7 +96,6 @@ The first command ends with "NOT READY" until the second has run. The last one p
 | [`tools/`](tools) | set-up, build and comparison scripts |
 | [`status/`](status) | the results of the comparison, function by function |
 | [`analysis/`](analysis) | how the original's layout was found, and tables the tools read |
-| [`ports/`](ports) | function lists of an unpublished C version, read by the status script |
 | [`UNPUBLISHED.md`](UNPUBLISHED.md) | names in comments and notes that refer to files not published here |
 
 To read the game's code, start with `GameMain` in [`matching/game.cpp`](matching/game.cpp), the race itself; [`mainmenu.cpp`](matching/mainmenu.cpp) has the menus,

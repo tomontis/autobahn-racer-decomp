@@ -83,7 +83,7 @@ exit code 1 when it finds one that isn't the original's code and isn't a listed 
 
 Also optionally, `python3 tools/matching/uncalled.py -c` checks the list of the functions that `ar.bin` never uses (`analysis/uncalled.tsv`; under a second). It prints the two counts and nothing else when the list is right.
 
-`python3 tools/status/build_status.py` compares function by function instead, and writes the tables in `status/`. It also needs `ports/` and `analysis/`.
+`python3 tools/status/build_status.py` compares function by function instead, and writes the tables in `status/`. It also needs `analysis/`.
 
 To see how one function differs, use `tools/matching/cmpfn.py` (the next section has an example); it needs `i686-w64-mingw32-objdump` (Homebrew: `mingw-w64`). So does `build_status.py` when a function differs. The build and the other checks don't.
 

@@ -12,7 +12,7 @@ section), and every placed unit defines its own symbols. Placements that are uni
 address with several candidates the one that agrees with the anchors (and contradicts nothing) is kept. A runtime
 function is identical when its whole range lies in kept placements that contradict nothing (one section, or
 consecutive ones with padding between: the inventory sometimes merges two). Writes one line per
-runtime function (module, address, inventory name and size, state, result, library member and symbol at that address)
+runtime function (module, address, name and size as in functions.csv, result, library member and symbol at that address)
 and prints the counts and the relocation checks. Nothing but names and results is written out.
 Results: identical, conflict (the bytes match but a relocation points elsewhere), partial (a unit starts there but the
 function runs past its end, other than padding), not-found. The exit code is 1 when an original isn't the known file;
@@ -179,7 +179,7 @@ def main():
             a, size = int(r['addr'], 16), int(r['size'] or 0)
             cover = [(s, e, ui) for (s, e, ui) in spans if s <= a < e]
             if not cover:
-                res.append([mod, r['addr'], r['name'], str(size), r['state'], 'not-found', '', '']); continue
+                res.append([mod, r['addr'], r['name'], str(size), 'not-found', '', '']); continue
             s, e, ui = max(cover, key=lambda t: t[1] - t[0])
             # past this section's end: padding, or the next placed section (the inventory may merge two)
             pos, over, conflict = e, False, s in bad
@@ -192,14 +192,14 @@ def main():
                     pos += 1; continue
                 over = True; break
             kind = 'partial' if over else ('conflict' if conflict else 'identical')
-            res.append([mod, r['addr'], r['name'], str(size), r['state'], kind, us[ui][0], us[ui][5].get(a - s, '')])
+            res.append([mod, r['addr'], r['name'], str(size), kind, us[ui][0], us[ui][5].get(a - s, '')])
         report[(mod, 'placed')] = len(chosen)
         report[(mod, 'anchors')] = len(anchors)
     with open(outp, 'w') as f:
-        f.write('module\taddr\tname\tsize\tstate\tresult\tlibrary member\tlibrary symbol\n')
+        f.write('module\taddr\tname\tsize\tresult\tlibrary member\tlibrary symbol\n')
         for x in res: f.write('\t'.join(x) + '\n')
-    c = Counter((x[0], x[4], x[5]) for x in res)
-    for k in sorted(c): print('%-7s %-14s %-10s %4d' % (k[0], k[1], k[2], c[k]))
+    c = Counter((x[0], x[4]) for x in res)
+    for k in sorted(c): print('%-7s %-10s %4d' % (k[0], k[1], c[k]))
     for mod in sorted(by_mod):
         print('%s: %d sections placed (%d anchors), relocation targets %d consistent, %d not' % (
             mod, report[(mod, 'placed')], report[(mod, 'anchors')], report[(mod, 'ok')], report[(mod, 'wrong')]))

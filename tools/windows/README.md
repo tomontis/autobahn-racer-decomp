@@ -1,8 +1,8 @@
 # Building on Windows
 
 These scripts build the project on Windows without Wine, zsh or `unshield`. They were written for commit 72340f4 and tested on Windows 11 with MSYS2's Python 3.14,
-on 2 January 2027: both programs came out identical to the originals. One check was added to `winbuild.py` since (it stops when the linker writes no program)
-and tested on macOS only, with Wine in place of Windows.
+on 2 January 2027: both programs came out identical to the originals. A second test the same day, from a new
+clone of commit faff2c4 and the disc images alone, gave the same result. `winbuild.py` also stops when the linker writes no program; that failure itself was only tried on macOS.
 
 | Script | Does the work of |
 |---|---|
@@ -27,7 +27,16 @@ python3 tools/matching/wholefile.py
 
 - **The empty `wine` file** is only there because `setup.py` looks for one. Nothing runs it.
 - **`setup.py` ends with "NOT READY"** when zsh is missing, which doesn't matter here. What counts is "105 of 105 files correct" for the compilers and "6 of 6" for the game.
-- **`is5.py` needs `DATA1.CAB` as a file:** open the disc image in Windows, or unpack it, first.
+- **`is5.py` needs `DATA1.CAB` as a file:** open the disc image in Windows, or unpack it, first. Windows can't open a raw image (often a `.bin` or `.mdf` file). This makes an ordinary one of it,
+  `C:/ar/plain.iso`, and unpacks that; the file is then `C:/ar/disc/DATA1.CAB` (these three commands were tried on macOS only):
+
+  ```bash
+  mkdir -p C:/ar/disc
+  python3 -c "import sys; sys.path.insert(0, 'tools'); import setup; print(setup.plain_iso(*sys.argv[1:]))" /path/to/game-disc.bin C:/ar
+  bsdtar -C C:/ar/disc -xf C:/ar/plain.iso
+  ```
+
+  When it prints the name of your own image instead, that one is an ordinary image already: unpack it in place of `plain.iso`.
 - **`wholefile.py` must print `IDENTICAL`** for both programs. It doesn't notice a change to `winbuild.py` itself: build again after one.
 
 Optional checks:
@@ -39,7 +48,7 @@ python3 tools/windows/winrun.py . tools/status/build_status.py
 
 ## Running the game on Windows 11
 
-The same test also started the game. These are results from one PC with a virtual display:
+The first test also started the game. These are results from one PC with a virtual display:
 
 - **It crashed in the intro,** at `ar.bin`+0xB3CB, with the disc's own files too. The game needs a 640x480 display mode with 16-bit colour. When Windows doesn't offer one, it carries on
   without a picture to draw into (`FeScreen::Create` in `matching/mainmenu.cpp`).

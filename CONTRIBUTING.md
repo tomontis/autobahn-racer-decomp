@@ -7,7 +7,7 @@ Corrections are welcome, whether you write code or not. There is no promise of a
 - **Names:** a function, variable or type whose name doesn't fit what it does. Say how you know.
 - **Comments and documents:** anything wrong, unclear or missing.
 - **Plainer code:** source that gives the same bytes with fewer empty loops, dummy declarations or stand-in types.
-- **Build reports:** another edition of the compilers or of the game, or a run on Linux.
+- **Build reports:** another edition of the compilers or of the game, or another Linux than Ubuntu.
 
 You don't need to build anything to report a mistake: open an issue with the file, the function's address (`orig 0x...` in the comment above it) and what is wrong.
 

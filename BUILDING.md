@@ -3,6 +3,8 @@
 How to build and check this project from nothing. Written and tested on 2026-12-29, on macOS 26 with an Apple silicon Mac: a copy in a new
 folder, set up from the discs alone, gave both programs identical to the originals.
 
+**On Linux** the same steps work: tested on 2 January 2027 on Ubuntu 26.04.1 in WSL2 (64-bit x86) with Wine 11.0, from a new clone and the disc images. Both programs came out identical.
+
 **On Windows** the steps differ: see [tools/windows/README.md](tools/windows/README.md) (tested on Windows 11, 2 January 2027).
 
 The build compiles `matching/` with the original compilers and links it with Microsoft's runtime libraries. The result is `ar.bin` and `d3d.vd`, identical to
@@ -15,11 +17,17 @@ the originals. What that covers, and what it doesn't, is in `matching/README.md`
 
 - **Wine** 11 (WineHQ's "Wine Stable" app), in `~/Applications` or `/Applications`, or a `wine` on the PATH. Apple silicon also needs Rosetta 2.
   A Wine anywhere else: set `AR_WINE_HOME` to the folder that holds `bin/wine`.
-- **zsh, bsdtar**: part of macOS.
+- **zsh, bsdtar**: part of macOS. On Linux they are packages.
 - **Python 3.9 or newer**: macOS has only a stand-in that needs Apple's Command Line Tools (`xcode-select --install`); any other Python 3 will do.
 - **unshield** (`brew install unshield`): only to unpack the game from its disc.
 
-Linux is untested. The build uses nothing specific to macOS that we know of.
+**On Ubuntu**, add WineHQ's package source first ([WineHQ's instructions](https://gitlab.winehq.org/wine/wine/-/wikis/Debian-Ubuntu)). Then this installs everything but Python, which Ubuntu has already:
+
+```bash
+sudo apt install --install-recommends winehq-stable zsh libarchive-tools unshield
+```
+
+`bsdtar` is in `libarchive-tools`. The compilers are 32-bit programs, but WineHQ's 64-bit package was enough for them. Other distributions, a Linux outside WSL and other versions of Wine are untested.
 
 ## 2. The game and the compilers
 
@@ -29,6 +37,8 @@ Give the setup script disc images or folders. It finds the files by name and acc
 ```bash
 python3 tools/setup.py --game /path/to/game-disc.iso
 ```
+
+Raw images work too, for the game (often a `.bin` file) and for the compilers (the `.mdf` below).
 
 This ends with "NOT READY" and exit code 1 as long as the compilers are missing; the game's part is done when it says "6 of 6 files correct".
 
@@ -81,13 +91,13 @@ d3d.vd IDENTICAL 176128 bytes, SHA-256 78e2cadc635b84a4908c2b545bf89a02eecf31127
 ```
 
 Optionally, `python3 tools/matching/unlinked.py` checks the compiled functions that aren't in the finished programs (about 6 seconds). It ends with
-exit code 1 when it finds one that isn't the original's code and isn't a listed exception, when a listed exception no longer applies, or when there is no build of the current sources to look at.
+exit code 1 when it finds one that isn't the original's code and isn't a listed exception, when a listed exception no longer applies, or when there is no build of the current sources to look at. The few functions it prints as `UNVERIFIED` are listed exceptions as long as the exit code is 0.
 
 Also optionally, `python3 tools/matching/uncalled.py -c` checks the list of the functions that `ar.bin` never uses (`analysis/uncalled.tsv`; under a second). It prints the two counts and nothing else when the list is right.
 
-`python3 tools/status/build_status.py` compares function by function instead, and writes the tables in `status/`. It also needs `analysis/`.
+`python3 tools/status/build_status.py` compares function by function instead, and writes the tables in `status/`: `functions.csv`, which is part of the project, and two more that git ignores (`status/README.md` describes them). It also needs `analysis/`.
 
-To see how one function differs, use `tools/matching/cmpfn.py` (the next section has an example); it needs `i686-w64-mingw32-objdump` (Homebrew: `mingw-w64`). So does `build_status.py` when a function differs. The build and the other checks don't.
+To see how one function differs, use `tools/matching/cmpfn.py` (the next section has an example); it needs `i686-w64-mingw32-objdump` (Homebrew: `mingw-w64`; Ubuntu: `binutils-mingw-w64-i686`, not tried). So does `build_status.py` when a function differs. The build and the other checks don't.
 
 Some things no check looks at: addresses in the running text of comments, most of the numbers in the documents, and a placeholder function whose code changes but not its size. A changed `LIBC.LIB` that gives the same programs is noticed by `setup.py` only.
 

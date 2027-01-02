@@ -25,6 +25,9 @@
 /status/build/
 /status/build.out
 /status/build.time
+# written by tools/status/build_status.py, not part of the release
+/status/matching.csv
+/status/checks.csv
 *.obj
 *.cod
 *.o

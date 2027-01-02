@@ -101,7 +101,7 @@ def install(need, sources, cab):
                 for dp, _, fs in list(os.walk(d)):
                     for f in fs:
                         if f.upper() != 'DATA1.CAB': continue
-                        if not shutil.which('unshield'): raise SystemExit('setup: unshield is needed for DATA1.CAB (brew install unshield)')
+                        if not shutil.which('unshield'): raise SystemExit('setup: unshield is needed for DATA1.CAB (BUILDING.md, section 1)')
                         x = os.path.join(tmp, 'cab%d' % len(places)); os.makedirs(x); places.append(x)
                         subprocess.run(['unshield', '-d', x, 'x', os.path.join(dp, f)], check=True, stdout=subprocess.DEVNULL)
             for place in places:

@@ -3,6 +3,8 @@
 How to build and check this project from nothing. Written and tested on 2026-12-29, on macOS 26 with an Apple silicon Mac: a copy in a new
 folder, set up from the discs alone, gave both programs identical to the originals.
 
+**On Windows** the steps differ: see [tools/windows/README.md](tools/windows/README.md) (tested on Windows 11, 2 January 2027).
+
 The build compiles `matching/` with the original compilers and links it with Microsoft's runtime libraries. The result is `ar.bin` and `d3d.vd`, identical to
 the originals. What that covers, and what it doesn't, is in `matching/README.md`, "What this is".
 

@@ -61,7 +61,9 @@ You need:
 **The set-up accepts only the exact compiler files that were tested:** those of the German Visual C++ 6.0 Professional disc, of Service Pack 4 (German or English/French/Spanish), and of the English
 part of the Visual Studio 97 discs. Other editions are refused, though they may well work.
 
-It was built and tested on macOS with an Apple silicon Mac; Linux is untested. You also need Wine 11, Rosetta 2 on such a Mac, Python 3.9 or newer, and `unshield` to unpack the game's disc.
+It was built and tested on macOS with an Apple silicon Mac, and on Windows 11, where it needs no Wine but a few other steps: see **[tools/windows/README.md](tools/windows/README.md)**. Linux is untested.
+
+On a Mac you also need Wine 11, Rosetta 2 on Apple silicon, Python 3.9 or newer, and `unshield` to unpack the game's disc.
 With your discs or disc images at hand:
 
 ```bash

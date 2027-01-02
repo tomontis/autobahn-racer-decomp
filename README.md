@@ -78,7 +78,7 @@ The first command ends with "NOT READY" until the second has run. The last one p
 
 ## Limits
 
-- **Names and comments are ours.** The last check, also made by Claude, read 240 of the 1,317 functions outside the free libraries, drawn at random: no name or type was wrong, and 9 comments were
+- **Names and comments are ours.** The last check, also made by Claude, read 240 functions outside the free libraries, drawn at random (there are 1,320): no name or type was wrong, and 9 comments were
   imprecise (corrected since). Expect a few dozen more like them. Earlier checks did find wrong names.
 - **Much of the code steers the compiler.** There are 2,954 empty loops, 3,292 dummy declarations and several stand-in types that only make the old compilers choose the same instructions.
 - **The build does more than compile and link.** The object files are adjusted before the link (symbols renamed, references redirected, no code inserted), the linker runs with one byte

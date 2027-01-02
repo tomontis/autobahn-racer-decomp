@@ -10,7 +10,7 @@ with + to every file's compile options, =/OLD=/NEW replaces a compile option in 
 Prints the linker's messages; the map is build/link6/<module>/<name>.map. Each output then gets the original's link
 time (tools/matching/stamp.py).
 The old program and map are deleted first, and any failed step (compile, objalias, link, stamp) stops that program and
-makes the exit code 1, so a broken build leaves nothing that could pass for a result (AUDIT.md H1, 2026-12-29).
+makes the exit code 1, so a broken build leaves nothing that could pass for a result.
 build/link6/<module>/build.json records the SHA-256 of what was compiled, of the objects, the map and the program, the options, and anything
 that isn't the standard build (added options, CL6, CL6_C2, LINKBUILD_NOLIBS); wholefile.py checks it and refuses the
 latter. Every run compiles everything: a link of objects already there (once -n) can't be shown to belong to the

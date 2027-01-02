@@ -5,6 +5,7 @@ b=open(sys.argv[1],'rb').read(); out=sys.argv[2]
 u=lambda o:struct.unpack_from('<I',b,o)[0]
 D=u(12); T=D+u(D+12); nd=u(D+0x1c); nf=u(D+0x28)
 s=lambda o:b[T+o:b.index(b'\0',T+o)].decode('latin-1')
+bad=0
 for i in range(nf):
     p=T+u(T+4*(nd+i))
     name,di=struct.unpack_from('<II',b,p); fl,=struct.unpack_from('<H',b,p+8); ex,cs=struct.unpack_from('<II',b,p+10); off=u(p+38)
@@ -15,5 +16,7 @@ for i in range(nf):
         while q<cs:
             l,=struct.unpack_from('<H',d,q); r.append(zlib.decompressobj(-15).decompress(d[q+2:q+2+l])); q+=2+l
         d=b''.join(r)
-    ok=len(d)==ex; print(n,ex,'ok' if ok else 'BAD %d'%len(d))
+    if len(d)!=ex: print(n,ex,'BAD %d, not written'%len(d)); bad+=1; continue
+    print(n,ex,'ok')
     open(os.path.join(out,os.path.basename(n.replace('\\','/'))),'wb').write(d)
+sys.exit(1 if bad else 0)

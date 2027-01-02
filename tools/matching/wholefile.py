@@ -3,7 +3,7 @@
 bytes per section with the first addresses. The originals must be the known ones (SHA-256 in tools/setup_files.tsv). A program is only compared when it belongs to the current sources:
 linkbuild.py's build.json must hold the hashes of matching/'s sources and headers, of the tables and scripts the link
 uses, and of the program itself, and it must be the standard build with targets.tsv's options; otherwise STALE or NOT
-BUILT, whatever its bytes (AUDIT.md H1: timestamps of the .c and
+BUILT, whatever its bytes (timestamps of the .c and
 .cpp files alone had let a broken header pass). Exit code 0 only when both are current and identical.
 Build with tools/matching/linkbuild.py first. Runs from any folder."""
 import collections, hashlib, json, os, struct, sys

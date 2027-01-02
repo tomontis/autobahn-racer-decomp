@@ -7,7 +7,7 @@ through a unique ?Name@Class@@ prefix. A name whose address is known but defined
 once tied the track array (0x49E298; game.cpp's g_route, then called ?g_track@@3PAUTrackPoint@@A) to load3ds.cpp's g_track.
 Code and data bytes stay as the compiler wrote them, but more than names changes: symbols are renamed and added, relocations are
 pointed at other symbols (retarget, fold_keep) and duplicate sections are marked pick-any (select_any). The original's
-addresses decide all of it, and the programs neither link nor get the original's layout without it (AUDIT.md M1).
+addresses decide all of it, and the programs neither link nor get the original's layout without it.
 An address that the original linker folded (identical functions) resolves to the copy defined here, as the
 original's references do. Where an address has a regular definition and inline functions' out-of-line copies
 (pick-any COMDATs), references go to the regular one, also a reference whose name only another object's inline copy

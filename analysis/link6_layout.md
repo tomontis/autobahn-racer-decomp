@@ -2,7 +2,7 @@
 
 These are working notes, kept in the order they were written: later entries correct earlier ones, and both programs have been identical since. Paths under
 `build/exp/`, `compare/` and "scratchpad" were experiments that weren't kept, and the tools named in `tools/variants/`, `tools/check_all.sh`, `linkrun` and `src/` aren't
-part of the byte-matching release (`README.md`, "Names that aren't here").
+part of the byte-matching release (`UNPUBLISHED.md`).
 
 First complete links (tools/matching/linkbuild.py, targets.tsv options, `/OPT:REF` default):
 

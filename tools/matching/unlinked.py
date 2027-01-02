@@ -2,7 +2,7 @@
 """unlinked.py [-w]: the compiled functions the linked programs don't contain, compared with the originals (2026-12-29).
 
 wholefile.py says nothing about them: a function whose identical copy the linker kept from another object, or which
-nothing calls, can be wrong and both programs still come out identical (AUDIT.md M3). For each one this looks for its
+nothing calls, can be wrong and both programs still come out identical. For each one this looks for its
 code in the originals, first at the address its name has (symbols.tsv, symbols_vd.tsv, targets.tsv), then at every
 function start of its own program, then (d3d.vd's) of ar.bin, which has the same ALIBI sources. A name with a known
 address must have its code there (but for the compiler's deleting destructors, of which the linker keeps one for many):

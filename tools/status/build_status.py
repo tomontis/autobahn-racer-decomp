@@ -7,7 +7,7 @@ usage: python3 tools/status/build_status.py [--no-compile]
   copy per option set in status/build/) and compares it with the original (tools/matching/cmpfn.py -q, and -s
   for the stack-blind score). --no-compile reuses the objects already in status/build/, if they are the current
   sources' (their .done file holds the hash of the source, the headers, the options and the compile scripts).
-A file that doesn't compile ends the run with exit code 1, and no CSV file is written (AUDIT.md H1, 2026-12-29: the
+A file that doesn't compile ends the run with exit code 1, and no CSV file is written (the
 object of an earlier run had been compared instead).
 Inputs: analysis/inventory.tsv (ar.bin), analysis/export_d3d/bodies.tsv (d3d.vd), analysis/crt_libc_check.tsv (the
 runtime's functions and their names), matching/targets.tsv,

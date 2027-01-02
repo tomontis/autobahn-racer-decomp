@@ -2,7 +2,8 @@
 
 These scripts build the project on Windows without Wine, zsh or `unshield`. They were written for commit 72340f4 and tested on Windows 11 with MSYS2's Python 3.14,
 on 2 January 2027: both programs came out identical to the originals. A second test the same day, from a new
-clone of commit faff2c4 and the disc images alone, gave the same result. `winbuild.py` also stops when the linker writes no program; that failure itself was only tried on macOS.
+clone of commit faff2c4 and the disc images alone, gave the same result. Two error checks were only tried on macOS: `winbuild.py` stops when the linker writes
+no program, and `is5.py` ends with exit code 1, without writing the file, when an unpacked file has the wrong size.
 
 | Script | Does the work of |
 |---|---|

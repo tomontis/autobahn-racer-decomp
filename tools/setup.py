@@ -165,9 +165,9 @@ def main():
         print('  no bin/wine in %s (AR_WINE_HOME)' % wine); wine = None
     for name, where, use in ([('wine', wine and os.path.join(wine, 'bin', 'wine'), True)]
                              + [(n, shutil.which(n), True) for n in ('zsh', 'python3', 'bsdtar')]
-                             + [(n, shutil.which(n), False) for n in ('unshield', 'swiftc', 'cmake', 'i686-w64-mingw32-gcc')]):
-        why = {'unshield': 'only for --game from a disc', 'swiftc': 'only for the checkpoints'}.get(name, 'only for the C port and the checkpoints')
-        print('  %-22s %s' % (name, where or 'MISSING' + ('' if use else ' (%s)' % why))); bad |= use and not where
+                             + [(n, shutil.which(n), False) for n in ('unshield', 'i686-w64-mingw32-objdump')]):
+        why = {'unshield': 'only for --game from a disc'}.get(name, 'only to show how a function differs: cmpfn.py')
+        print('  %-25s %s' % (name, where or 'MISSING' + ('' if use else ' (%s)' % why))); bad |= use and not where
     if a.compilers and msvcenv.DRIVE_C.startswith(msvcenv.BOTTLE): raise SystemExit('setup: --compilers fills the free Wine prefix; unset MSVC_WINE')
     if a.compilers and not wine: raise SystemExit('setup: install Wine first (BUILDING.md), or set AR_WINE_HOME')
 

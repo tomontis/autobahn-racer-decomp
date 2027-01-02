@@ -584,7 +584,7 @@ void Chunk_Keyframer(int end)
     Chunk_Walk(end);
 }
 
-int g_end_frame;            // orig 0x5D4508 the keyframer's last frame; never reset, a file without chunk B008 gets the last one's (nothing reads it)
+int g_end_frame;            // orig 0x5D4508 the keyframer's last frame; never reset, a file without chunk B008 gets the last one's (only Load reads it, for end_frame, which nothing reads)
 unsigned short g_parent_link; // orig 0x5D439C the parent's id of the node being read
 
 // orig 0x4632C0: chunk B008, the frame range
